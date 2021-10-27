@@ -95,10 +95,10 @@ module.exports = {
     editLinks: true,
     editLinkText: 'Suggest changes to this page',
 
-    algolia: {
-      apiKey: '***REDACTED-ALGOLIA-KEY***',
-      indexName: 'clark-cui-docs',
-    },
+    // algolia: {
+    //   apiKey: '***REDACTED-ALGOLIA-KEY***',
+    //   indexName: 'clark-cui-docs',
+    // },
 
     nav: [{
         text: 'Blog',
