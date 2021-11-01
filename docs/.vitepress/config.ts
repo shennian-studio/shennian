@@ -73,10 +73,9 @@ export default {
     editLinks: "https://github.com/clark-cui/homeSite/issues",
     editLinkText: "Edit this page in Github",
     lastUpdated: "Last Updated",
-
     algolia: {
-      apiKey: '***REDACTED-ALGOLIA-KEY***',
-      indexName: 'clark-cui-docs',
+      apiKey: "***REDACTED-ALGOLIA-KEY***",
+      indexName: "clark-cui-docs",
     },
 
     nav: [
