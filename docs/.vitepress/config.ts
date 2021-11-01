@@ -74,10 +74,10 @@ export default {
     editLinkText: "Edit this page in Github",
     lastUpdated: "Last Updated",
 
-    // algolia: {
-    //   apiKey: '***REDACTED-ALGOLIA-KEY***',
-    //   indexName: 'clark-cui-docs',
-    // },
+    algolia: {
+      apiKey: '***REDACTED-ALGOLIA-KEY***',
+      indexName: 'clark-cui-docs',
+    },
 
     nav: [
       { text: "blog", link: "/blog/why" },
