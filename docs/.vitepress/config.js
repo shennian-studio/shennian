@@ -49,10 +49,10 @@ async function config() {
       editLinkText: "Edit this page in Github",
       lastUpdated: "Last Updated",
       posts: await getPosts(),
-      algolia: {
-        apiKey: "***REDACTED-ALGOLIA-KEY***",
-        indexName: "clark-cui-docs",
-      },
+//       algolia: {
+//         apiKey: "***REDACTED-ALGOLIA-KEY***",
+//         indexName: "clark-cui-docs",
+//       },
 
       nav: [{
           text: "blog",
