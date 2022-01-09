@@ -46,8 +46,8 @@ async function config() {
       editLinkText: "Edit this page in Github",
       lastUpdated: "Last Updated",
       posts: await getPosts(),
-      pageSize: 2,//几个为一页
-      postLength:await getPostLength(),//博客有几篇
+      pageSize: 3, //几个为一页
+      postLength: await getPostLength(), //博客有几篇
 
       //       algolia: {
       //         apiKey: "***REDACTED-ALGOLIA-KEY***",
