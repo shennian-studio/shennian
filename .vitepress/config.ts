@@ -1,4 +1,4 @@
-import { getPosts } from "./theme/serverUtils";
+import { getPosts, getPostLength } from "./theme/serverUtils";
 
 async function config() {
   return {
@@ -46,6 +46,9 @@ async function config() {
       editLinkText: "Edit this page in Github",
       lastUpdated: "Last Updated",
       posts: await getPosts(),
+      pageSize: 2,//几个为一页
+      postLength:await getPostLength(),//博客有几篇
+
       //       algolia: {
       //         apiKey: "***REDACTED-ALGOLIA-KEY***",
       //         indexName: "clark-cui-docs",
@@ -53,8 +56,8 @@ async function config() {
 
       nav: [
         {
-          text: "Posts",
-          link: "./posts/",
+          text: "Home",
+          link: "/",
         },
         {
           text: "Tags",
