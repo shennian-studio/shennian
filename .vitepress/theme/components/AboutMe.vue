@@ -35,7 +35,7 @@
     <section class="about-section">
       <h2 class="section-title">关于这个博客</h2>
       <p class="section-text">
-        这里主要记录我在后端服务、系统运维、容器化部署和 AI 工具链上的实践过程。
+        这里主要记录我自己的折腾、踩坑与调试过程。
         内容以真实项目遇到的问题为主：怎么定位、怎么修复、踩了哪些坑、以及最后沉淀下来的结论。
       </p>
       <p class="section-text">
@@ -72,7 +72,7 @@ const siteName = computed(() => (theme.value as { siteName?: string }).siteName 
 const tagline = computed(
   () =>
     (theme.value as { tagline?: string }).tagline ??
-    '记录工程实践、系统设计与踩坑过程。',
+    '记录自己的折腾踩坑调试。',
 )
 
 const socialLinks = computed<SocialLink[]>(

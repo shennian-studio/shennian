@@ -59,7 +59,18 @@
       </a>
       <span v-else class="page-link disabled">上一页</span>
 
-      <span class="page-status">{{ currentPage }} / {{ totalPages }}</span>
+      <template v-for="(item, index) in pageItems" :key="index">
+        <span v-if="item === '…'" class="page-ellipsis">…</span>
+        <a
+          v-else
+          class="page-link page-number"
+          :class="{ active: item === currentPage }"
+          :href="pageHref(item)"
+          @click.prevent="goToPage(item)"
+        >
+          {{ item }}
+        </a>
+      </template>
 
       <a
         v-if="currentPage < totalPages"
@@ -70,6 +81,20 @@
         下一页
       </a>
       <span v-else class="page-link disabled">下一页</span>
+
+      <span class="page-jump">
+        跳至
+        <input
+          v-model.number="jumpInput"
+          class="page-jump-input"
+          type="number"
+          min="1"
+          :max="totalPages"
+          @keyup.enter="jumpToPage()"
+          @blur="jumpInput = ''"
+        />
+        页
+      </span>
     </nav>
   </div>
 </template>
@@ -107,6 +132,35 @@ const pageSize = computed(
 const activeTag = ref('')
 /** 当前页码，来自 URL 查询参数 ?page=N。 */
 const currentPage = ref(1)
+/** 跳页输入框的值。 */
+const jumpInput = ref<number | ''>('')
+
+/** 生成带省略号的页码序列，例如 1 … 4 5 [6] 7 8 … 12。 */
+const pageItems = computed<(number | '…')[]>(() => {
+  const total = totalPages.value
+  const current = safePage.value
+  if (total <= 7) return Array.from({ length: total }, (_, i) => i + 1)
+
+  const pages = new Set<number>([1, total, current - 1, current, current + 1])
+  const result: (number | '…')[] = []
+  let prev = 0
+  for (const p of [...pages].sort((a, b) => a - b)) {
+    if (p < 1 || p > total) continue
+    if (prev && p - prev > 1) result.push('…')
+    result.push(p)
+    prev = p
+  }
+  return result
+})
+
+/** 跳转到输入框指定的页码。 */
+function jumpToPage(): void {
+  const page = Number(jumpInput.value)
+  if (Number.isFinite(page) && page >= 1 && page <= totalPages.value) {
+    goToPage(page)
+  }
+  jumpInput.value = ''
+}
 
 function readQuery(): void {
   const params = new URLSearchParams(window.location.search)
@@ -357,6 +411,54 @@ function goToPage(page: number): void {
   font-size: 0.8125rem;
   color: var(--vp-c-text-3);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.page-number {
+  min-width: 34px;
+  text-align: center;
+}
+
+.page-number.active {
+  border-color: transparent;
+  background: var(--vp-c-brand-1);
+  color: var(--vp-c-white);
+}
+
+.page-ellipsis {
+  padding: 0 4px;
+  color: var(--vp-c-text-3);
+}
+
+.page-jump {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: var(--vp-c-text-3);
+}
+
+.page-jump-input {
+  width: 52px;
+  padding: 5px 8px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1);
+  font-size: 0.8125rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  text-align: center;
+}
+
+.page-jump-input:focus {
+  outline: none;
+  border-color: var(--vp-c-brand-1);
+}
+
+@media (max-width: 640px) {
+  .pagination {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
 }
 
 @media (max-width: 640px) {

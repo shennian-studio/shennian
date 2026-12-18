@@ -18,7 +18,7 @@ const AUTHOR = {
 
 const FEED_OPTIONS: FeedOptions = {
   title: '深念',
-  description: '记录后端服务、系统运维、容器化部署与 AI 工具链的工程实践。',
+  description: '记录自己的折腾、踩坑与调试过程。',
   id: `${SITE_URL}/`,
   link: `${SITE_URL}/`,
   copyright: 'MIT License',

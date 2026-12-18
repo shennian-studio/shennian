@@ -41,7 +41,7 @@ const siteName = computed(() => (theme.value as { siteName?: string }).siteName 
 const tagline = computed(
   () =>
     (theme.value as { tagline?: string }).tagline ??
-    '记录工程实践、系统设计与踩坑过程。',
+    '记录自己的折腾踩坑调试。',
 )
 
 const allPosts = posts as Post[]
@@ -75,6 +75,8 @@ const latestDate = computed(() => {
 }
 
 .hero-avatar {
+  display: block;
+  margin: 0 auto;
   width: 96px;
   height: 96px;
   border-radius: 50%;

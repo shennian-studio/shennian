@@ -21,7 +21,7 @@ export default defineConfigWithTheme<BlogThemeConfig>({
   lang: 'zh-CN',
   title: '深念',
   titleTemplate: ':title | 深念',
-  description: '记录后端服务、系统运维、容器化部署与 AI 工具链的工程实践。',
+  description: '记录自己的折腾、踩坑与调试过程。',
   base: process.env.VITEPRESS_BASE || '/',
 
   head: [
@@ -30,7 +30,7 @@ export default defineConfigWithTheme<BlogThemeConfig>({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: '深念' }],
     ['meta', { property: 'og:title', content: '深念' }],
-    ['meta', { property: 'og:description', content: '记录后端服务、系统运维、容器化部署与 AI 工具链的工程实践。' }],
+    ['meta', { property: 'og:description', content: '记录自己的折腾、踩坑与调试过程。' }],
     ['meta', { name: 'twitter:card', content: 'summary' }],
   ],
 
@@ -79,7 +79,7 @@ export default defineConfigWithTheme<BlogThemeConfig>({
 
   themeConfig: {
     siteName: '深念',
-    tagline: '记录工程实践、系统设计与踩坑过程。',
+    tagline: '记录自己的折腾踩坑调试。',
     logo: '/horse.svg',
     nav: [
       { text: '首页', link: '/' },
@@ -105,7 +105,7 @@ export default defineConfigWithTheme<BlogThemeConfig>({
       text: '在 GitHub 上编辑此页',
     },
     footer: {
-      message: '记录工程实践、系统设计与踩坑过程。',
+      message: '记录自己的折腾踩坑调试。',
       copyright: 'Copyright © 2026 深念 · MIT License',
     },
     docFooter: {
