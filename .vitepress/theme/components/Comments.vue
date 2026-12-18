@@ -14,7 +14,7 @@ import { useData } from 'vitepress'
 
 /**
  * 评论使用 utterances（基于 GitHub Issues），不需要在前端暴露任何密钥。
- * 与旧的 Gitalk 不同，utterances 只用仓库坐标 + issue 标签，无需 clientSecret。
+ * utterances 只用仓库坐标 + issue 标签，无需 clientSecret。
  */
 const REPO = 'shennian-studio/shennian'
 const LABEL = 'comment'
