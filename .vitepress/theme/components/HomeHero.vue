@@ -65,7 +65,7 @@ const latestDate = computed(() => {
 
 <style scoped>
 .home-hero {
-  padding: 56px 24px 40px;
+  padding: 48px 24px 36px;
   text-align: center;
 }
 
@@ -77,26 +77,29 @@ const latestDate = computed(() => {
 .hero-avatar {
   display: block;
   margin: 0 auto;
-  width: 96px;
-  height: 96px;
+  width: 88px;
+  height: 88px;
   border-radius: 50%;
-  border: 3px solid var(--vp-c-brand-1);
+  border: 2px solid var(--vp-c-brand-1);
+  box-shadow: 0 0 0 6px var(--vp-c-brand-soft);
   object-fit: cover;
 }
 
 .hero-title {
-  margin: 20px 0 8px;
-  font-size: clamp(2rem, 5vw, 2.75rem);
+  margin: 22px 0 6px;
+  font-size: clamp(1.875rem, 4vw, 2.375rem);
   font-weight: 700;
+  line-height: 1.2;
   letter-spacing: -0.02em;
   color: var(--vp-c-text-1);
 }
 
 .hero-subtitle {
   margin: 0 auto;
-  max-width: 480px;
-  font-size: 1rem;
+  max-width: 420px;
+  font-size: 0.9375rem;
   line-height: 1.7;
+  text-wrap: pretty;
   color: var(--vp-c-text-2);
 }
 
@@ -104,40 +107,48 @@ const latestDate = computed(() => {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 28px;
+  gap: 10px;
+  margin-top: 24px;
 }
 
 .hero-button {
-  padding: 9px 20px;
+  padding: 9px 22px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 10px;
+  background: var(--vp-c-bg-soft);
   font-size: 0.875rem;
   font-weight: 500;
   color: var(--vp-c-text-1);
   text-decoration: none;
-  transition: border-color 0.2s, background-color 0.2s, transform 0.2s;
+  transition: border-color 0.2s, background-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
 
 .hero-button:hover {
   border-color: var(--vp-c-brand-1);
   text-decoration: none;
   transform: translateY(-1px);
+  box-shadow: var(--shen-shadow-sm);
 }
 
 .hero-button.primary {
   border-color: transparent;
   background: var(--vp-c-brand-1);
   color: var(--vp-c-white);
+  box-shadow: 0 2px 8px color-mix(in srgb, var(--vp-c-brand-1) 24%, transparent);
+}
+
+.hero-button.primary:hover {
+  background: var(--vp-c-brand-2);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--vp-c-brand-1) 30%, transparent);
 }
 
 .hero-stats {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 32px;
-  margin: 36px 0 0;
-  padding-top: 24px;
+  gap: 44px;
+  margin: 32px 0 0;
+  padding-top: 20px;
   border-top: 1px solid var(--vp-c-divider);
 }
 
@@ -147,13 +158,15 @@ const latestDate = computed(() => {
 
 .stat dt {
   font-size: 0.75rem;
+  letter-spacing: 0.02em;
   color: var(--vp-c-text-3);
 }
 
 .stat dd {
-  margin: 4px 0 0;
+  margin: 3px 0 0;
   font-size: 1.125rem;
   font-weight: 600;
+  font-variant-numeric: tabular-nums;
   color: var(--vp-c-text-1);
 }
 </style>

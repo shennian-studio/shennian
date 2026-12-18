@@ -107,9 +107,9 @@ const stack = [
 }
 
 .about-card {
-  padding: 36px 28px;
+  padding: 32px 28px;
   border: 1px solid var(--vp-c-divider);
-  border-radius: 18px;
+  border-radius: 16px;
   background: var(--vp-c-bg-soft);
   text-align: center;
 }
@@ -117,17 +117,19 @@ const stack = [
 .about-avatar {
   display: block;
   margin: 0 auto;
-  width: 104px;
-  height: 104px;
+  width: 96px;
+  height: 96px;
   border-radius: 50%;
-  border: 3px solid var(--vp-c-brand-1);
+  border: 2px solid var(--vp-c-brand-1);
+  box-shadow: 0 0 0 6px var(--vp-c-brand-soft);
   object-fit: cover;
 }
 
 .about-name {
-  margin: 18px 0 8px;
-  font-size: 1.875rem;
+  margin: 16px 0 6px;
+  font-size: 1.75rem;
   font-weight: 700;
+  line-height: 1.25;
   letter-spacing: -0.02em;
   color: var(--vp-c-text-1);
 }
@@ -145,7 +147,7 @@ const stack = [
   justify-content: center;
   gap: 40px;
   margin-top: 24px;
-  padding-top: 20px;
+  padding-top: 18px;
   border-top: 1px solid var(--vp-c-divider);
 }
 
@@ -158,6 +160,7 @@ const stack = [
 .stat-value {
   font-size: 1.25rem;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
   color: var(--vp-c-text-1);
 }
 
@@ -171,7 +174,7 @@ const stack = [
   justify-content: center;
   flex-wrap: wrap;
   gap: 10px;
-  margin-top: 22px;
+  margin-top: 18px;
 }
 
 .about-link {
@@ -181,23 +184,25 @@ const stack = [
   font-size: 0.8125rem;
   color: var(--vp-c-text-2);
   text-decoration: none;
-  transition: border-color 0.2s, color 0.2s;
+  transition: border-color 0.2s, color 0.2s, background-color 0.2s;
 }
 
 .about-link:hover {
   border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
   color: var(--vp-c-brand-1);
   text-decoration: none;
 }
 
 .about-section {
-  margin-top: 40px;
+  margin-top: 36px;
 }
 
 .section-title {
-  margin: 0 0 12px;
-  font-size: 1.125rem;
+  margin: 0 0 10px;
+  font-size: 1.0625rem;
   font-weight: 600;
+  line-height: 1.4;
   color: var(--vp-c-text-1);
 }
 
@@ -205,6 +210,7 @@ const stack = [
   margin: 0 0 12px;
   font-size: 0.9375rem;
   line-height: 1.8;
+  text-wrap: pretty;
   color: var(--vp-c-text-2);
 }
 
@@ -221,9 +227,9 @@ const stack = [
   align-items: baseline;
   justify-content: space-between;
   gap: 16px;
-  padding: 10px 14px;
+  padding: 11px 16px;
   border: 1px solid var(--vp-c-divider);
-  border-radius: 10px;
+  border-radius: 12px;
   background: var(--vp-c-bg-soft);
 }
 

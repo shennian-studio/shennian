@@ -18,7 +18,7 @@
 
     <!-- 首页：最近文章；博客列表页：完整列表 + 分页 + 年份侧边时间轴 -->
     <template #home-features-after>
-      <PostList v-if="isHome" :limit="6" :show-filters="false" :show-pagination="false" />
+      <PostList v-if="isHome" heading="最新文章" :limit="6" :show-filters="false" :show-pagination="false" />
       <PostList v-else show-year-sidebar />
     </template>
   </Layout>

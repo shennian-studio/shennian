@@ -2,8 +2,8 @@
   <div class="post-list">
     <header class="list-header">
       <div class="list-title-row">
-        <h2 class="list-title">文章</h2>
-        <span class="list-count">{{ filteredPosts.length }} 篇</span>
+        <h2 class="list-title">{{ heading }}</h2>
+        <span class="list-count">共 {{ filteredPosts.length }} 篇</span>
       </div>
     </header>
 
@@ -51,6 +51,7 @@
       <!-- 右侧：标签筛选 + 卡片列表 + 分页 -->
       <div class="card-area">
         <div v-if="showFilters && tagOptions.length" class="tag-filter">
+          <span class="tag-filter-label">标签</span>
           <button
             class="tag-chip"
             :class="{ active: activeTag === '' }"
@@ -160,8 +161,10 @@ const props = withDefaults(
     showPagination?: boolean
     /** 是否显示年份侧边时间轴（博客列表页显示，首页不显示） */
     showYearSidebar?: boolean
+    /** 列表标题（首页用"最新文章"，其余页面用"文章"） */
+    heading?: string
   }>(),
-  { showFilters: true, showPagination: true, showYearSidebar: false },
+  { showFilters: true, showPagination: true, showYearSidebar: false, heading: '文章' },
 )
 
 const { theme } = useData()
@@ -329,6 +332,8 @@ const pagePosts = computed(() => {
 function pageHref(page: number): string {
   const params = new URLSearchParams()
   if (activeTag.value) params.set('tag', activeTag.value)
+  if (activeYear.value) params.set('year', activeYear.value)
+  if (activeMonth.value) params.set('month', activeMonth.value)
   if (page > 1) params.set('page', String(page))
   const query = params.toString()
   return withBase(`/blogs/${query ? `?${query}` : ''}`)
@@ -351,20 +356,20 @@ function goToPage(page: number): void {
 <style scoped>
 .post-list {
   width: 100%;
-  max-width: 1280px;
+  max-width: 1200px;
   margin: 0 auto;
   padding: 28px 24px 64px;
 }
 
 .list-header {
-  margin-bottom: 28px;
+  margin-bottom: 24px;
 }
 
 .list-title-row {
   display: flex;
-  align-items: center;
+  align-items: baseline;
   justify-content: center;
-  gap: 12px;
+  gap: 10px;
 }
 
 .list-body {
@@ -376,7 +381,7 @@ function goToPage(page: number): void {
 /* 年份侧边时间轴：贯穿整个内容区左侧 */
 .year-sidebar {
   flex-shrink: 0;
-  width: 168px;
+  width: 172px;
   position: sticky;
   top: 88px;
   align-self: flex-start;
@@ -385,14 +390,14 @@ function goToPage(page: number): void {
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: 14px;
+  padding: 14px 12px;
   border: 1px solid var(--vp-c-divider);
-  border-radius: var(--shen-radius);
+  border-radius: 14px;
   background: var(--vp-c-bg-soft);
 }
 
 .year-sidebar-title {
-  margin: 0 4px 10px;
+  margin: 2px 8px 10px;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.08em;
@@ -403,13 +408,14 @@ function goToPage(page: number): void {
 .year-item {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
+  justify-content: flex-start;
+  gap: 6px;
   width: 100%;
   padding: 7px 10px;
   border: none;
   border-radius: 8px;
   background: transparent;
+  color: var(--vp-c-text-2);
   cursor: pointer;
   font-family: inherit;
   transition: background-color 0.2s, color 0.2s;
@@ -432,8 +438,10 @@ function goToPage(page: number): void {
 }
 
 .year-count {
+  margin-left: auto;
   font-size: 0.75rem;
   opacity: 0.7;
+  font-variant-numeric: tabular-nums;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -444,28 +452,28 @@ function goToPage(page: number): void {
   gap: 2px;
 }
 
-.year-toggle::after {
+.year-toggle::before {
   content: '';
-  margin-left: auto;
-  width: 6px;
-  height: 6px;
+  order: -1;
+  width: 5px;
+  height: 5px;
   border-right: 1.5px solid currentColor;
   border-bottom: 1.5px solid currentColor;
-  transform: rotate(45deg);
-  opacity: 0.6;
+  transform: rotate(-45deg);
+  opacity: 0.55;
   transition: transform 0.2s;
   flex-shrink: 0;
 }
 
-.year-toggle.expanded::after {
-  transform: rotate(225deg);
+.year-toggle.expanded::before {
+  transform: rotate(45deg);
 }
 
 .month-list {
   display: flex;
   flex-direction: column;
   gap: 1px;
-  margin: 2px 0 4px;
+  margin: 2px 0 6px;
   padding-left: 10px;
   border-left: 2px solid var(--vp-c-divider);
 }
@@ -474,7 +482,7 @@ function goToPage(page: number): void {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 8px;
+  gap: 6px;
   width: 100%;
   padding: 5px 8px;
   border: none;
@@ -502,8 +510,10 @@ function goToPage(page: number): void {
 }
 
 .month-count {
+  margin-left: auto;
   font-size: 0.6875rem;
   opacity: 0.7;
+  font-variant-numeric: tabular-nums;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -516,32 +526,71 @@ function goToPage(page: number): void {
 @media (max-width: 768px) {
   .list-body {
     flex-direction: column;
-    gap: 20px;
+    gap: 18px;
   }
 
+  /* 移动端把年-月时间轴变成会自动换行的筛选标签，避免高块和溢出 */
   .year-sidebar {
     width: 100%;
     position: static;
     max-height: none;
-    overflow-y: visible;
+    overflow: visible;
     flex-direction: row;
     flex-wrap: wrap;
+    align-items: center;
     gap: 6px;
+    padding: 12px;
   }
 
   .year-sidebar-title {
     width: 100%;
+    margin: 0 4px 4px;
+  }
+
+  .year-group {
+    display: contents;
+  }
+
+  .month-list {
+    display: contents;
+  }
+
+  .year-item,
+  .month-item {
+    width: auto;
+    background: var(--vp-c-bg-alt);
+    color: var(--vp-c-text-2);
   }
 
   .year-item {
-    width: auto;
+    padding: 6px 11px;
+    border-radius: 999px;
+  }
+
+  .month-item {
+    padding: 5px 10px;
+    border-radius: 999px;
+  }
+
+  .year-item .year-name {
+    font-size: 0.8125rem;
+  }
+
+  .year-count {
+    margin-left: 0;
+  }
+
+  .month-count {
+    margin-left: 2px;
   }
 }
 
 .list-title {
   margin: 0;
-  font-size: 1.5rem;
+  font-size: 1.75rem;
   font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
   color: var(--vp-c-text-1);
 }
 
@@ -553,23 +602,31 @@ function goToPage(page: number): void {
 .tag-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 16px;
+  align-items: center;
+  gap: 6px;
+}
+
+.tag-filter-label {
+  margin-right: 4px;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  color: var(--vp-c-text-3);
 }
 
 .tag-chip {
-  padding: 4px 12px;
-  border: 1px solid var(--vp-c-divider);
+  padding: 4px 10px;
+  border: 1px solid transparent;
   border-radius: 999px;
   background: transparent;
-  font-size: 0.8125rem;
+  font-size: 0.75rem;
+  line-height: 1.5;
   color: var(--vp-c-text-2);
   cursor: pointer;
   transition: border-color 0.2s, color 0.2s, background-color 0.2s;
 }
 
 .tag-chip:hover {
-  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
   color: var(--vp-c-brand-1);
 }
 
@@ -581,26 +638,27 @@ function goToPage(page: number): void {
 
 .post-items {
   list-style: none;
-  margin: 0;
+  margin: 16px 0 0;
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
 }
 
 .post-link {
   display: block;
-  padding: 18px 20px;
+  padding: 18px 22px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 14px;
   background: var(--vp-c-bg-soft);
   text-decoration: none;
-  transition: border-color 0.2s, transform 0.2s;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
 
 .post-link:hover {
   border-color: var(--vp-c-brand-1);
-  transform: translateY(-2px);
+  transform: translateY(-1px);
+  box-shadow: var(--shen-shadow);
   text-decoration: none;
 }
 
@@ -615,21 +673,34 @@ function goToPage(page: number): void {
   margin: 0;
   font-size: 1.0625rem;
   font-weight: 600;
-  line-height: 1.45;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  text-wrap: balance;
   color: var(--vp-c-text-1);
+  transition: color 0.2s;
+}
+
+.post-link:hover .post-title {
+  color: var(--vp-c-brand-1);
 }
 
 .post-date {
   flex-shrink: 0;
   font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
   color: var(--vp-c-text-3);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 .post-description {
-  margin: 10px 0 0;
+  margin: 8px 0 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
   font-size: 0.875rem;
-  line-height: 1.7;
+  line-height: 1.65;
+  text-wrap: pretty;
   color: var(--vp-c-text-2);
 }
 
@@ -637,8 +708,8 @@ function goToPage(page: number): void {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  margin-top: 12px;
+  gap: 6px 8px;
+  margin-top: 10px;
 }
 
 .post-meta {
@@ -650,6 +721,7 @@ function goToPage(page: number): void {
   padding: 1px 8px;
   border-radius: 999px;
   font-size: 0.6875rem;
+  line-height: 1.6;
   color: var(--vp-c-brand-1);
   background: var(--vp-c-brand-soft);
 }
@@ -662,14 +734,19 @@ function goToPage(page: number): void {
 
 .pagination {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+  gap: 6px;
   margin-top: 32px;
 }
 
 .page-link {
-  padding: 6px 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 34px;
+  padding: 0 12px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
   font-size: 0.8125rem;
@@ -697,6 +774,7 @@ function goToPage(page: number): void {
 
 .page-number {
   min-width: 34px;
+  padding: 0 8px;
   text-align: center;
 }
 
@@ -707,7 +785,7 @@ function goToPage(page: number): void {
 }
 
 .page-ellipsis {
-  padding: 0 4px;
+  padding: 0 2px;
   color: var(--vp-c-text-3);
 }
 
@@ -715,13 +793,15 @@ function goToPage(page: number): void {
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  margin-left: 6px;
   font-size: 0.8125rem;
   color: var(--vp-c-text-3);
 }
 
 .page-jump-input {
-  width: 52px;
-  padding: 5px 8px;
+  width: 48px;
+  height: 34px;
+  padding: 0 8px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 8px;
   background: var(--vp-c-bg-soft);
@@ -729,6 +809,14 @@ function goToPage(page: number): void {
   font-size: 0.8125rem;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
   text-align: center;
+  -moz-appearance: textfield;
+  appearance: textfield;
+}
+
+.page-jump-input::-webkit-outer-spin-button,
+.page-jump-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
 }
 
 .page-jump-input:focus {
@@ -737,20 +825,31 @@ function goToPage(page: number): void {
 }
 
 @media (max-width: 640px) {
-  .pagination {
-    flex-wrap: wrap;
-    gap: 8px;
+  .post-list {
+    padding: 22px 16px 56px;
   }
-}
 
-@media (max-width: 640px) {
+  .list-title {
+    font-size: 1.5rem;
+  }
+
+  .pagination {
+    gap: 6px;
+  }
+
+  .page-jump {
+    margin-left: 0;
+  }
+
+  .post-link {
+    padding: 16px;
+  }
+
   .post-head {
     flex-direction: column;
-    gap: 4px;
+    gap: 2px;
   }
-}
 
-@media (max-width: 640px) {
   .list-title-row {
     flex-wrap: wrap;
   }

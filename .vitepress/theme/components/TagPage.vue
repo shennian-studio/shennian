@@ -55,19 +55,21 @@ const tagPosts = computed(() => {
 .tag-page {
   max-width: 760px;
   margin: 0 auto;
-  padding: 0 24px 64px;
+  padding: 40px 24px 64px;
 }
 
 .tag-header {
-  margin-bottom: 28px;
-  padding-bottom: 20px;
+  margin-bottom: 24px;
+  padding-bottom: 18px;
   border-bottom: 1px solid var(--vp-c-divider);
 }
 
 .tag-title {
   margin: 0;
-  font-size: clamp(1.6rem, 4vw, 2.1rem);
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
   font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
   color: var(--vp-c-text-1);
 }
 
@@ -76,7 +78,7 @@ const tagPosts = computed(() => {
 }
 
 .tag-count {
-  margin: 8px 0 0;
+  margin: 6px 0 0;
   font-size: 0.8125rem;
   color: var(--vp-c-text-3);
 }
@@ -87,22 +89,23 @@ const tagPosts = computed(() => {
   padding: 0;
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 12px;
 }
 
 .post-link {
   display: block;
-  padding: 18px 20px;
+  padding: 18px 22px;
   border: 1px solid var(--vp-c-divider);
   border-radius: 14px;
   background: var(--vp-c-bg-soft);
   text-decoration: none;
-  transition: border-color 0.2s, transform 0.2s;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
 
 .post-link:hover {
   border-color: var(--vp-c-brand-1);
-  transform: translateY(-2px);
+  transform: translateY(-1px);
+  box-shadow: var(--shen-shadow);
   text-decoration: none;
 }
 
@@ -117,21 +120,34 @@ const tagPosts = computed(() => {
   margin: 0;
   font-size: 1.0625rem;
   font-weight: 600;
-  line-height: 1.45;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  text-wrap: balance;
   color: var(--vp-c-text-1);
+  transition: color 0.2s;
+}
+
+.post-link:hover .post-title {
+  color: var(--vp-c-brand-1);
 }
 
 .post-date {
   flex-shrink: 0;
   font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
   color: var(--vp-c-text-3);
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 .post-description {
-  margin: 10px 0 0;
+  margin: 8px 0 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
   font-size: 0.875rem;
-  line-height: 1.7;
+  line-height: 1.65;
+  text-wrap: pretty;
   color: var(--vp-c-text-2);
 }
 
@@ -139,7 +155,7 @@ const tagPosts = computed(() => {
   display: flex;
   align-items: center;
   gap: 8px;
-  margin-top: 12px;
+  margin-top: 10px;
 }
 
 .post-meta {
@@ -157,7 +173,7 @@ const tagPosts = computed(() => {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-top: 28px;
+  margin-top: 32px;
   font-size: 0.875rem;
   color: var(--vp-c-brand-1);
   text-decoration: none;
@@ -173,9 +189,17 @@ const tagPosts = computed(() => {
 }
 
 @media (max-width: 640px) {
+  .tag-page {
+    padding: 32px 16px 56px;
+  }
+
+  .post-link {
+    padding: 16px;
+  }
+
   .post-head {
     flex-direction: column;
-    gap: 4px;
+    gap: 2px;
   }
 }
 </style>

@@ -85,6 +85,13 @@
   letter-spacing: -0.01em;
 }
 
+/* 标题区（ArticleHeader）自带分隔线，正文首个小节不再叠一条线 */
+.vp-doc > div > h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
 .vp-doc h3 {
   font-weight: 650;
   letter-spacing: -0.005em;
@@ -118,11 +125,12 @@
   background: var(--vp-c-bg-soft);
 }
 
-/* 表格：横向滚动而不是撑破布局 */
+/* 表格：宽表在自身容器内横向滚动，不把整页撑出横向滚动条 */
 .vp-doc table {
-  display: table;
+  display: block;
   width: 100%;
   overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .vp-doc th {
@@ -134,6 +142,89 @@
   border-left: 3px solid var(--vp-c-brand-1);
   padding-left: 16px;
   color: var(--vp-c-text-2);
+}
+
+:focus-visible {
+  outline: 2px solid var(--vp-c-brand-2);
+  outline-offset: 2px;
+}
+
+/* ==========================================================================
+   首页特性卡片：与文章列表同宽（1152px），统一左右边界与视觉节奏
+   ========================================================================== */
+
+.VPHome .VPFeatures.VPHomeFeatures {
+  padding: 0 24px;
+}
+
+.VPHome .VPFeatures .container {
+  max-width: 1152px;
+}
+
+.VPHome .VPFeatures .items {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+
+.VPHome .VPFeatures .items .item {
+  width: auto;
+  padding: 0;
+}
+
+.VPHome .VPFeatures .items .VPFeature {
+  height: 100%;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+}
+
+.VPHome .VPFeatures .items .VPFeature:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-1px);
+  box-shadow: var(--shen-shadow-sm);
+}
+
+.VPHome .VPFeatures .items .VPFeature .box {
+  padding: 20px 22px;
+}
+
+.VPHome .VPFeatures .items .VPFeature .box::before {
+  content: '';
+  width: 20px;
+  height: 3px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+  background: var(--vp-c-brand-1);
+  opacity: 0.75;
+}
+
+.VPHome .VPFeatures .items .VPFeature .title {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+}
+
+.VPHome .VPFeatures .items .VPFeature .details {
+  padding-top: 6px;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.7;
+  text-wrap: pretty;
+}
+
+@media (max-width: 767px) {
+  .VPHome .VPFeatures .items {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .VPHome .VPFeatures.VPHomeFeatures {
+    padding: 0 16px;
+  }
 }
 
 /* ==========================================================================

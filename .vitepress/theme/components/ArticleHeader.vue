@@ -73,6 +73,7 @@ const formattedDate = computed(() => {
   font-weight: 700;
   line-height: 1.25;
   letter-spacing: -0.02em;
+  text-wrap: balance;
   color: var(--vp-c-text-1);
 }
 
@@ -122,6 +123,7 @@ const formattedDate = computed(() => {
   margin: 16px 0 0;
   font-size: 0.9375rem;
   line-height: 1.7;
+  text-wrap: pretty;
   color: var(--vp-c-text-2);
 }
 </style>

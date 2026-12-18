@@ -69,13 +69,14 @@ const next = computed(() => {
   border-radius: 12px;
   background: var(--vp-c-bg-soft);
   text-decoration: none;
-  transition: border-color 0.2s, transform 0.2s;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
 }
 
 .article-nav-link:hover {
   border-color: var(--vp-c-brand-1);
   text-decoration: none;
-  transform: translateY(-2px);
+  transform: translateY(-1px);
+  box-shadow: var(--shen-shadow);
 }
 
 .article-nav-link.next {
