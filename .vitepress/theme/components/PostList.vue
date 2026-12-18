@@ -7,31 +7,45 @@
       </div>
     </header>
 
-    <!-- 双栏布局：左侧年份时间轴（贯穿全高）+ 右侧内容区 -->
+    <!-- 双栏布局：左侧年-月时间轴（贯穿全高）+ 右侧内容区 -->
     <div class="list-body">
-      <!-- 年份侧边时间轴 -->
-      <aside v-if="showYearSidebar && yearGroups.length" id="year-sidebar" class="year-sidebar" aria-label="年份时间轴">
-        <div class="year-sidebar-title">年份</div>
+      <!-- 年-月侧边时间轴 -->
+      <aside v-if="showYearSidebar && yearGroups.length" id="year-sidebar" class="year-sidebar" aria-label="年月时间轴">
+        <div class="year-sidebar-title">时间轴</div>
         <button
           type="button"
           class="year-item"
-          :class="{ active: activeYear === '' }"
-          @click="setYear('')"
+          :class="{ active: activeYear === '' && activeMonth === '' }"
+          @click="setPeriod('')"
         >
           <span class="year-name">全部</span>
           <span class="year-count">{{ allPosts.length }}</span>
         </button>
-        <button
-          v-for="group in yearGroups"
-          :key="group.year"
-          type="button"
-          class="year-item"
-          :class="{ active: activeYear === group.year }"
-          @click="setYear(group.year)"
-        >
-          <span class="year-name">{{ group.year }}</span>
-          <span class="year-count">{{ group.posts.length }}</span>
-        </button>
+
+        <div v-for="group in yearGroups" :key="group.year" class="year-group">
+          <button
+            type="button"
+            class="year-item year-toggle"
+            :class="{ active: activeYear === group.year && activeMonth === '', expanded: expandedYear === group.year }"
+            @click="setPeriod(group.year)"
+          >
+            <span class="year-name">{{ group.year }}</span>
+            <span class="year-count">{{ group.count }}</span>
+          </button>
+          <div v-if="expandedYear === group.year" class="month-list">
+            <button
+              v-for="month in group.months"
+              :key="month.month"
+              type="button"
+              class="month-item"
+              :class="{ active: activeYear === group.year && activeMonth === month.month }"
+              @click="setPeriod(group.year, month.month)"
+            >
+              <span class="month-name">{{ month.month }}月</span>
+              <span class="month-count">{{ month.posts.length }}</span>
+            </button>
+          </div>
+        </div>
       </aside>
 
       <!-- 右侧：标签筛选 + 卡片列表 + 分页 -->
@@ -165,10 +179,14 @@ const pageSize = computed(
 const activeTag = ref('')
 /** 当前激活的年份，来自 URL 查询参数 ?year=xxx（'' = 全部）。 */
 const activeYear = ref('')
+/** 当前激活的月份（如 '09'），来自 URL 查询参数 ?month=xxx（'' = 全年）。 */
+const activeMonth = ref('')
 /** 当前页码，来自 URL 查询参数 ?page=N。 */
 const currentPage = ref(1)
 /** 跳页输入框的值。 */
 const jumpInput = ref<number | ''>('')
+/** 当前展开月份的年份（'' = 都不展开）。 */
+const expandedYear = ref('')
 
 /** 生成带省略号的页码序列，例如 1 … 4 5 [6] 7 8 … 12。 */
 const pageItems = computed<(number | '…')[]>(() => {
@@ -201,17 +219,25 @@ function readQuery(): void {
   const params = new URLSearchParams(window.location.search)
   activeTag.value = params.get('tag') ?? ''
   activeYear.value = params.get('year') ?? ''
+  activeMonth.value = params.get('month') ?? ''
   const parsed = Number.parseInt(params.get('page') ?? '1', 10)
   currentPage.value = Number.isFinite(parsed) && parsed > 0 ? parsed : 1
 }
 
-/** 选择年份（'' = 全部），重置页码。 */
-function setYear(year: string): void {
+/** 选择年/月（'' = 全部；month 空 = 全年），重置页码，展开对应年份。 */
+function setPeriod(year: string, month = ''): void {
   activeYear.value = year
+  activeMonth.value = month
   currentPage.value = 1
+  // 点年份时展开其月份列表；再点一次收起
+  if (year && !month) expandedYear.value = expandedYear.value === year ? '' : year
+  else if (year) expandedYear.value = year
+  else expandedYear.value = ''
   const params = new URLSearchParams(window.location.search)
   if (year) params.set('year', year)
   else params.delete('year')
+  if (month) params.set('month', month)
+  else params.delete('month')
   params.delete('page')
   const qs = params.toString()
   const base = route.path
@@ -220,6 +246,8 @@ function setYear(year: string): void {
 
 onMounted(() => {
   readQuery()
+  // 默认展开当前激活年份（否则最新年份）
+  expandedYear.value = activeYear.value || yearGroups.value[0]?.year || ''
   window.addEventListener('popstate', readQuery)
 })
 
@@ -246,22 +274,37 @@ const tagOptions = computed(() => {
 const filteredPosts = computed(() => {
   return allPosts.filter((post) => {
     if (activeTag.value && !post.tags.includes(activeTag.value)) return false
-    if (activeYear.value && post.date.slice(0, 4) !== activeYear.value) return false
+    const y = post.date.slice(0, 4)
+    const m = post.date.slice(5, 7)
+    if (activeYear.value && y !== activeYear.value) return false
+    if (activeMonth.value && m !== activeMonth.value) return false
     return true
   })
 })
 
-/** 侧边栏年份分组：基于全部文章（新→旧），不受标签/年份筛选影响。 */
+/** 侧边栏年-月分组：基于全部文章（新→旧），年份下含月份。 */
 const yearGroups = computed(() => {
-  const groups = new Map<string, Post[]>()
+  const yearMap = new Map<string, Map<string, Post[]>>()
   for (const post of allPosts) {
     const year = post.date.slice(0, 4) || '未知'
-    const bucket = groups.get(year)
+    const month = post.date.slice(5, 7) || '??'
+    let months = yearMap.get(year)
+    if (!months) {
+      months = new Map()
+      yearMap.set(year, months)
+    }
+    const bucket = months.get(month)
     if (bucket) bucket.push(post)
-    else groups.set(year, [post])
+    else months.set(month, [post])
   }
-  return [...groups.entries()]
-    .map(([year, list]) => ({ year, posts: list }))
+  return [...yearMap.entries()]
+    .map(([year, months]) => ({
+      year,
+      count: [...months.values()].reduce((sum, list) => sum + list.length, 0),
+      months: [...months.entries()]
+        .map(([month, posts]) => ({ month, posts }))
+        .sort((a, b) => (a.month < b.month ? 1 : -1)),
+    }))
     .sort((a, b) => (a.year < b.year ? 1 : -1))
 })
 
@@ -390,6 +433,76 @@ function goToPage(page: number): void {
 
 .year-count {
   font-size: 0.75rem;
+  opacity: 0.7;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* 年-月嵌套 */
+.year-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.year-toggle::after {
+  content: '';
+  margin-left: auto;
+  width: 6px;
+  height: 6px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  opacity: 0.6;
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.year-toggle.expanded::after {
+  transform: rotate(225deg);
+}
+
+.month-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  margin: 2px 0 4px;
+  padding-left: 10px;
+  border-left: 2px solid var(--vp-c-divider);
+}
+
+.month-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 5px 8px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  color: var(--vp-c-text-2);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.month-item:hover {
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+}
+
+.month-item.active {
+  background: var(--vp-c-brand-1);
+  color: var(--vp-c-white);
+}
+
+.month-name {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.month-count {
+  font-size: 0.6875rem;
   opacity: 0.7;
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
