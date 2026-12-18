@@ -8,7 +8,7 @@
 
       <div class="hero-actions">
         <a class="hero-button primary" :href="withBase('/blogs/')">浏览文章</a>
-        <a class="hero-button" :href="withBase('/blogs/')">时间轴</a>
+        <a class="hero-button" :href="withBase('/blogs/#year-sidebar')">时间轴</a>
       </div>
 
       <dl class="hero-stats">

@@ -10,7 +10,7 @@
     <!-- 双栏布局：左侧年份时间轴（贯穿全高）+ 右侧内容区 -->
     <div class="list-body">
       <!-- 年份侧边时间轴 -->
-      <aside v-if="showYearSidebar && yearGroups.length" class="year-sidebar" aria-label="年份时间轴">
+      <aside v-if="showYearSidebar && yearGroups.length" id="year-sidebar" class="year-sidebar" aria-label="年份时间轴">
         <div class="year-sidebar-title">年份</div>
         <button
           type="button"
@@ -307,8 +307,9 @@ function goToPage(page: number): void {
 
 <style scoped>
 .post-list {
-  max-width: 100%;
-  margin: 0;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
   padding: 0 24px 64px;
 }
 
