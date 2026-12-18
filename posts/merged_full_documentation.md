@@ -400,7 +400,7 @@ uncertain -> 不确定，不要强行判断
       },
       "npm": "@ai-sdk/openai-compatible",
       "options": {
-        "apiKey": "***REDACTED-API-KEY***",
+        "apiKey": "<REDACTED>",
         "baseURL": "http://127.0.0.1:8317/v1",
         "setCacheKey": true
       }
@@ -413,7 +413,7 @@ uncertain -> 不确定，不要强行判断
       },
       "npm": "@ai-sdk/openai-compatible",
       "options": {
-        "apiKey": "***REDACTED-API-KEY***",
+        "apiKey": "<REDACTED>",
         "baseURL": "https://api.iamhc.cn/v1",
         "setCacheKey": true
       }
@@ -426,7 +426,7 @@ uncertain -> 不确定，不要强行判断
       },
       "npm": "@ai-sdk/openai-compatible",
       "options": {
-        "apiKey": "***REDACTED-API-KEY***",
+        "apiKey": "<REDACTED>",
         "baseURL": "https://token.sensenova.cn/v1",
         "setCacheKey": true
       }
