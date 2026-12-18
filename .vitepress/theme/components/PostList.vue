@@ -307,8 +307,8 @@ function goToPage(page: number): void {
 
 <style scoped>
 .post-list {
-  max-width: 760px;
-  margin: 0 auto;
+  max-width: 100%;
+  margin: 0;
   padding: 0 24px 64px;
 }
 
