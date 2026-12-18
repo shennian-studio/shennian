@@ -5,33 +5,13 @@
         <h2 class="list-title">文章</h2>
         <span class="list-count">{{ filteredPosts.length }} 篇</span>
       </div>
-
-      <div v-if="showFilters && tagOptions.length" class="tag-filter">
-        <button
-          class="tag-chip"
-          :class="{ active: activeTag === '' }"
-          type="button"
-          @click="setTag('')"
-        >
-          全部
-        </button>
-        <button
-          v-for="tag in tagOptions"
-          :key="tag"
-          class="tag-chip"
-          :class="{ active: activeTag === tag }"
-          type="button"
-          @click="setTag(tag)"
-        >
-          {{ tag }}
-        </button>
-      </div>
     </header>
 
-    <!-- 双栏布局：左侧年份时间轴 + 右侧卡片列表 -->
+    <!-- 双栏布局：左侧年份时间轴（贯穿全高）+ 右侧内容区 -->
     <div class="list-body">
       <!-- 年份侧边时间轴 -->
       <aside v-if="showYearSidebar && yearGroups.length" class="year-sidebar" aria-label="年份时间轴">
+        <div class="year-sidebar-title">年份</div>
         <button
           type="button"
           class="year-item"
@@ -54,8 +34,29 @@
         </button>
       </aside>
 
-      <!-- 右侧：卡片列表 -->
+      <!-- 右侧：标签筛选 + 卡片列表 + 分页 -->
       <div class="card-area">
+        <div v-if="showFilters && tagOptions.length" class="tag-filter">
+          <button
+            class="tag-chip"
+            :class="{ active: activeTag === '' }"
+            type="button"
+            @click="setTag('')"
+          >
+            全部
+          </button>
+          <button
+            v-for="tag in tagOptions"
+            :key="tag"
+            class="tag-chip"
+            :class="{ active: activeTag === tag }"
+            type="button"
+            @click="setTag(tag)"
+          >
+            {{ tag }}
+          </button>
+        </div>
+
         <ul v-if="pagePosts.length" class="post-items">
           <li v-for="post in pagePosts" :key="post.url" class="post-item">
             <a class="post-link" :href="withBase(post.url)">
@@ -327,19 +328,31 @@ function goToPage(page: number): void {
   gap: 32px;
 }
 
-/* 年份侧边时间轴 */
+/* 年份侧边时间轴：贯穿整个内容区左侧 */
 .year-sidebar {
   flex-shrink: 0;
-  width: 148px;
+  width: 168px;
   position: sticky;
   top: 88px;
+  align-self: flex-start;
+  max-height: calc(100vh - 104px);
+  overflow-y: auto;
   display: flex;
   flex-direction: column;
   gap: 2px;
-  padding: 12px;
+  padding: 14px;
   border: 1px solid var(--vp-c-divider);
   border-radius: var(--shen-radius);
   background: var(--vp-c-bg-soft);
+}
+
+.year-sidebar-title {
+  margin: 0 4px 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vp-c-text-3);
 }
 
 .year-item {
@@ -379,7 +392,7 @@ function goToPage(page: number): void {
   font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
-/* 右侧卡片区 */
+/* 右侧内容区 */
 .card-area {
   flex: 1;
   min-width: 0;
@@ -394,9 +407,15 @@ function goToPage(page: number): void {
   .year-sidebar {
     width: 100%;
     position: static;
+    max-height: none;
+    overflow-y: visible;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 6px;
+  }
+
+  .year-sidebar-title {
+    width: 100%;
   }
 
   .year-item {
