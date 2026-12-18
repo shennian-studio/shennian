@@ -30,6 +30,10 @@
   --vp-font-family-mono: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Monaco, Consolas,
     'Liberation Mono', monospace;
 
+  /* 中文衬线：摘录页等偏古典的排版使用 */
+  --shen-serif: 'Noto Serif SC', 'Noto Serif CJK SC', 'Source Han Serif SC', 'Songti SC',
+    'STSong', SimSun, serif;
+
   --vp-layout-max-width: 1440px;
 
   /* 自定义令牌 */

@@ -38,7 +38,7 @@ export default defineConfigWithTheme<BlogThemeConfig>({
   ignoreDeadLinks: true,
   cleanUrls: false,
   // 这些 Markdown 是仓库内部文档，不作为站点页面发布
-  srcExclude: ['README.md', 'posts/README.md', 'posts/SKILL.md'],
+  srcExclude: ['README.md', 'posts/README.md', 'posts/SKILL.md', 'notes/quotes.md'],
 
   markdown: {
     theme: {
@@ -84,6 +84,7 @@ export default defineConfigWithTheme<BlogThemeConfig>({
     nav: [
       { text: '首页', link: '/' },
       { text: '文章', link: '/blogs/' },
+      { text: '摘录', link: '/notes/' },
       { text: '关于', link: '/about.html' },
     ],
     sidebar: [],

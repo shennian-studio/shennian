@@ -9,8 +9,9 @@
 ├── index.md                 首页（hero + 最近文章）
 ├── about.md                 关于页
 ├── blogs/index.md           文章列表（标签筛选 + 分页）
-├── archives.md              归档页
-├── notes/index.md           摘录页
+├── notes/
+│   ├── index.md             摘录页（页面壳）
+│   └── quotes.md            摘录数据（## 分类、> 句子 —— 出处）
 ├── tags/
 │   ├── [tag].md             标签页模板
 │   └── [tag].paths.ts       构建期生成每个标签的静态路由
@@ -25,9 +26,12 @@
         ├── types.ts         内容与主题类型
         ├── rss.ts           RSS / Atom / JSON Feed
         ├── usePosts.ts      文章数据入口
+        ├── useQuotes.ts     摘录数据入口
         ├── data/
         │   ├── posts.ts         文章元数据 loader 工厂
-        │   └── posts.data.ts    VitePress data loader
+        │   ├── posts.data.ts    VitePress data loader
+        │   ├── notes.data.ts    摘录解析 loader
+        │   └── ...
         └── components/      业务组件
 ```
 
@@ -60,6 +64,8 @@ tags: ["Go", "Linux"]
 - `description` 与 `tags` 可以由 `scripts/apply-frontmatter.py` 批量补齐。
 - 文章正文里的第一个 H1 如果与 `title` 一致，构建时会自动移除，避免标题重复。
 - `posts/README.md`、`posts/SKILL.md` 作为内部文档，不发布为站点页面。
+- 摘录写在 `notes/quotes.md`：用 `## 分类` 分组，每条写成 `> 句子 —— 出处`（出处可省略）。
+  `notes/quotes.md` 只作为数据源，不单独生成页面。
 
 ## 部署
 

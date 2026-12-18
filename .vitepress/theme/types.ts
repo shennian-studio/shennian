@@ -22,6 +22,16 @@ export interface Post {
   readingTime: number
 }
 
+/** 摘录页的一条句子。 */
+export interface Quote {
+  /** 句子正文 */
+  text: string
+  /** 作者/出处（可能为空） */
+  source: string
+  /** 分类名，来自 notes/quotes.md 的 ## 标题 */
+  category: string
+}
+
 /** 主题扩展配置。 */
 export interface BlogThemeConfig extends DefaultTheme.Config {
   /** 站点名称 */
