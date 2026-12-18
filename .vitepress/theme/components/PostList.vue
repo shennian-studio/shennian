@@ -310,11 +310,11 @@ function goToPage(page: number): void {
   width: 100%;
   max-width: 1280px;
   margin: 0 auto;
-  padding: 0 24px 64px;
+  padding: 28px 24px 64px;
 }
 
 .list-header {
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .list-title-row {
