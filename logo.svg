@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- 方案1：深念 · 印章/汉字 -->
+  <!-- 印章底 -->
+  <rect x="6" y="6" width="116" height="116" rx="22" fill="#0f766e"/>
+  <rect x="14" y="14" width="100" height="100" rx="16" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.35"/>
+  <!-- 深念 二字（放大，提升小尺寸可读性）-->
+  <text x="64" y="58" font-family="Noto Serif CJK SC, serif" font-weight="700" font-size="44" fill="#ffffff" text-anchor="middle">深</text>
+  <text x="64" y="106" font-family="Noto Serif CJK SC, serif" font-weight="700" font-size="44" fill="#ffffff" text-anchor="middle">念</text>
+</svg>

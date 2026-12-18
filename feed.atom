@@ -1,0 +1,3053 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+    <id>https://shennian-studio.github.io/shennian/</id>
+    <title>深念</title>
+    <updated>2026-12-18T14:06:11.309Z</updated>
+    <generator>https://github.com/jpmonette/feed</generator>
+    <author>
+        <name>深念</name>
+        <uri>https://shennian-studio.github.io/shennian/</uri>
+    </author>
+    <link rel="alternate" href="https://shennian-studio.github.io/shennian/"/>
+    <link rel="self" href="https://shennian-studio.github.io/shennian/feed.atom"/>
+    <subtitle>记录自己的折腾、踩坑与调试过程。</subtitle>
+    <logo>https://shennian-studio.github.io/shennian/logo.svg</logo>
+    <icon>https://shennian-studio.github.io/shennian/logo.svg</icon>
+    <rights>MIT License</rights>
+    <entry>
+        <title type="html"><![CDATA[Go 后端测试派发计划（第二轮）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Go后端测试派发计划二.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Go后端测试派发计划二.html"/>
+        <updated>2026-09-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[注意： go test ./... 的整体百分比会被 cmd/（main 入口，无测试）和生成代码（pb/ 9500 行）稀释，]]></summary>
+        <content type="html"><![CDATA[注意： go test ./... 的整体百分比会被 cmd/（main 入口，无测试）和生成代码（pb/ 9500 行）稀释，]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[工位 1 提示词 — core 模块：消灭 0% 覆盖包子包]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/工位1-core提示词.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/工位1-core提示词.html"/>
+        <updated>2026-09-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[你在 /home/a1/mybilibili 仓库，负责提升 services/core 模块（module mybilibili/core，go 1.26.5）的测试覆盖率。]]></summary>
+        <content type="html"><![CDATA[你在 /home/a1/mybilibili 仓库，负责提升 services/core 模块（module mybilibili/core，go 1.26.5）的测试覆盖率。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[工位 2 提示词 — shared/pkg：abstraction 全量补齐 + auth/repository 提升]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/工位2-sharedpkg提示词.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/工位2-sharedpkg提示词.html"/>
+        <updated>2026-09-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[你在 /home/a1/mybilibili 仓库，负责提升 shared/pkg（module mybilibili/pkg，go 1.26.5）的测试覆盖率。]]></summary>
+        <content type="html"><![CDATA[你在 /home/a1/mybilibili 仓库，负责提升 shared/pkg（module mybilibili/pkg，go 1.26.5）的测试覆盖率。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[工位 3 提示词 — msg-danmaku：message 包提升 + danmaku 补洞]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/工位3-msgdanmaku提示词.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/工位3-msgdanmaku提示词.html"/>
+        <updated>2026-09-17T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[你在 /home/a1/mybilibili 仓库，负责提升 services/msg-danmaku（module mybilibili/msg-danmaku，go 1.26.5）的测试覆盖率。]]></summary>
+        <content type="html"><![CDATA[你在 /home/a1/mybilibili 仓库，负责提升 services/msg-danmaku（module mybilibili/msg-danmaku，go 1.26.5）的测试覆盖率。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[前端测试派发计划]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/前端测试派发计划.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/前端测试派发计划.html"/>
+        <updated>2026-09-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[目标文件： 新建以下测试文件]]></summary>
+        <content type="html"><![CDATA[目标文件： 新建以下测试文件]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[测试基建派发计划]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/测试基建派发计划.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/测试基建派发计划.html"/>
+        <updated>2026-09-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[修改文件： .github/workflows/ci.yml]]></summary>
+        <content type="html"><![CDATA[修改文件： .github/workflows/ci.yml]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[测试覆盖率总览]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/测试覆盖率总览.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/测试覆盖率总览.html"/>
+        <updated>2026-09-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[测试覆盖率总览]]></summary>
+        <content type="html"><![CDATA[测试覆盖率总览]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[一张"魔改矿卡"RX570 显示故障的完整排查记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/RX570_魔改矿卡显示故障完整排查记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/RX570_魔改矿卡显示故障完整排查记录.html"/>
+        <updated>2026-09-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这是一块魔改矿卡（俗称"矿渣改卡"、"无头矿卡"）。原始形态是给挖矿用的，出厂时板上根本没有焊接任何显示输出接口（HDMI/DP/DVI 都是空焊盘），因为矿工不需要看画面。]]></summary>
+        <content type="html"><![CDATA[这是一块魔改矿卡（俗称"矿渣改卡"、"无头矿卡"）。原始形态是给挖矿用的，出厂时板上根本没有焊接任何显示输出接口（HDMI/DP/DVI 都是空焊盘），因为矿工不需要看画面。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[小米路由器 R3 (PandoraBox) 无线中继 + 双频合一 配置全流程]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/小米R3-PandoraBox-无线中继与双频合一配置全流程-20260910.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/小米R3-PandoraBox-无线中继与双频合一配置全流程-20260910.html"/>
+        <updated>2026-09-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[基本网络信息（恢复出厂后默认）：]]></summary>
+        <content type="html"><![CDATA[基本网络信息（恢复出厂后默认）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PVE LVM-Thin 存储 Trim/垃圾回收完整配置手册]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/PVE-LVMThin-TRIM垃圾回收配置手册.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/PVE-LVMThin-TRIM垃圾回收配置手册.html"/>
+        <updated>2026-09-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Proxmox 的 local-lvm 是 thin-provisioned(精简配置)逻辑卷:]]></summary>
+        <content type="html"><![CDATA[Proxmox 的 local-lvm 是 thin-provisioned(精简配置)逻辑卷:]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[iOS 模拟器在无 Metal 显卡环境下的可行性研究报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/iOS模拟器在无Metal的NVIDIA显卡环境下的可行性研究报告.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/iOS模拟器在无Metal的NVIDIA显卡环境下的可行性研究报告.html"/>
+        <updated>2026-09-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[macOS 对显卡的支持取决于驱动是否原生集成:]]></summary>
+        <content type="html"><![CDATA[macOS 对显卡的支持取决于驱动是否原生集成:]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黑苹果 P400 终极调优全记录（整合版）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/黑苹果P400-终极调优全记录-20260908.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/黑苹果P400-终极调优全记录-20260908.html"/>
+        <updated>2026-09-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[P400 在 macOS Sonoma 上的天花板 = 无 Metal。 所有卡顿、抽风、软件渲染都是这个根因的衍生。经过多轮排查，当前配置已经是 N 卡直通 macOS 能拿到的最优状态。]]></summary>
+        <content type="html"><![CDATA[P400 在 macOS Sonoma 上的天花板 = 无 Metal。 所有卡顿、抽风、软件渲染都是这个根因的衍生。经过多轮排查，当前配置已经是 N 卡直通 macOS 能拿到的最优状态。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FreeBSD Core Dump 清理与禁用笔记]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/FreeBSD-CoreDump-清理与防护.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/FreeBSD-CoreDump-清理与防护.html"/>
+        <updated>2026-09-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[GNOME 桌面里的浏览器（Epiphany）突然打不开，系统检查后一切正常（无进程阻塞、无僵尸进程），但磁盘空间被大量占用。]]></summary>
+        <content type="html"><![CDATA[GNOME 桌面里的浏览器（Epiphany）突然打不开，系统检查后一切正常（无进程阻塞、无僵尸进程），但磁盘空间被大量占用。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FreeBSD 15.1 驱动 + GNOME 桌面折腾全记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/FreeBSD-NVIDIA-桌面折腾全记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/FreeBSD-NVIDIA-桌面折腾全记录.html"/>
+        <updated>2026-09-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[FreeBSD 的 rc.conf 里正确变量名是 defaultrouter，不是 defrouter！]]></summary>
+        <content type="html"><![CDATA[FreeBSD 的 rc.conf 里正确变量名是 defaultrouter，不是 defrouter！]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黑苹果 P400 卡顿排查与优化全记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/黑苹果P400-卡顿排查与优化记录-20260907.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/黑苹果P400-卡顿排查与优化记录-20260907.html"/>
+        <updated>2026-09-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[开机后这些服务疯狂工作 → load 100+ → 系统假死。]]></summary>
+        <content type="html"><![CDATA[开机后这些服务疯狂工作 → load 100+ → 系统假死。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黑苹果 P400 直通显示折腾全记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/黑苹果P400-直通显示折腾全记录-20260907.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/黑苹果P400-直通显示折腾全记录-20260907.html"/>
+        <updated>2026-09-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Sonoma 不再认 amfigetoutofmyway=0x1 启动参数, kext 被拒:]]></summary>
+        <content type="html"><![CDATA[Sonoma 不再认 amfigetoutofmyway=0x1 启动参数, kext 被拒:]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[抖音网页 xdg-open 弹窗问题排查与修复文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/抖音xdg-open问题修复文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/抖音xdg-open问题修复文档.html"/>
+        <updated>2026-09-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在 Edge / Chrome 浏览器中访问抖音网页（https://www.douyin.com）时，]]></summary>
+        <content type="html"><![CDATA[在 Edge / Chrome 浏览器中访问抖音网页（https://www.douyin.com）时，]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黑苹果 P400 显卡驱动踩坑全记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/黑苹果N卡驱动踩坑记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/黑苹果N卡驱动踩坑记录.html"/>
+        <updated>2026-09-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[核心矛盾：NVIDIA WebDriver 官方最后支持到 macOS High Sierra 10.13，Sonoma 14 的 P400 只能靠 OCLP-Mod 的实验性 WebDriver 补丁，而补丁前验证有一堆槛。]]></summary>
+        <content type="html"><![CDATA[核心矛盾：NVIDIA WebDriver 官方最后支持到 macOS High Sierra 10.13，Sonoma 14 的 P400 只能靠 OCLP-Mod 的实验性 WebDriver 补丁，而补丁前验证有一堆槛。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[黑苹果 P400 显卡驱动 —— 成功记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/黑苹果P400驱动成功记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/黑苹果P400驱动成功记录.html"/>
+        <updated>2026-09-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[铁证（kextstat）：]]></summary>
+        <content type="html"><![CDATA[铁证（kextstat）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[联想小新 Air 14 开机启动优化记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/开机启动优化记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/开机启动优化记录.html"/>
+        <updated>2026-09-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Linux 开机启动是 systemd 串行 + 并行混合调度，任何一条长链路上有服务失败或超时，整条链路都会跟着卡住。排查顺序：]]></summary>
+        <content type="html"><![CDATA[Linux 开机启动是 systemd 串行 + 并行混合调度，任何一条长链路上有服务失败或超时，整条链路都会跟着卡住。排查顺序：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PVE VM 关机超时问题记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/PVE_VM关机超时问题记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/PVE_VM关机超时问题记录.html"/>
+        <updated>2026-09-03T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在 Proxmox VE (PVE) 上对 VM 执行 qm shutdown 或 qm reboot 时，长时间等待后报错：]]></summary>
+        <content type="html"><![CDATA[在 Proxmox VE (PVE) 上对 VM 执行 qm shutdown 或 qm reboot 时，长时间等待后报错：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PVE VM 数据丢失事故报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/PVE_VM数据丢失事故报告.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/PVE_VM数据丢失事故报告.html"/>
+        <updated>2026-09-03T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[PVE 的 qm destroy 命令默认行为：]]></summary>
+        <content type="html"><![CDATA[PVE 的 qm destroy 命令默认行为：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense NLI 方向判定模型测试报告（MiniLMv2-XNLI）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-L2-NLI模型测试报告.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-L2-NLI模型测试报告.html"/>
+        <updated>2026-09-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[为缓解 v2 混合检索的方向性硬伤（反义误报：熄灯→开灯、放大→调小），调研业界用 NLI（自然语言推理）模型做方向校准：判定 query 与候选意图是「蕴含 / 矛盾 / 中立」。]]></summary>
+        <content type="html"><![CDATA[为缓解 v2 混合检索的方向性硬伤（反义误报：熄灯→开灯、放大→调小），调研业界用 NLI（自然语言推理）模型做方向校准：判定 query 与候选意图是「蕴含 / 矛盾 / 中立」。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense L2 中文嵌入模型 — 完整复盘（试错 / 换思路 / 正确路径）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-L2-嵌入模型复盘.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-L2-嵌入模型复盘.html"/>
+        <updated>2026-09-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[决策 3：bge-small-zh-v1.5。体积最小、中文优化、手机可跑。（曾纠结 512 维不能和 768 维互查，后来放弃云端混查，全走本地。）单文件核对了 ONNX 各变体体积：INT8 23MB 反而是最小的（q4 50MB、q4f16 28MB、fp16 45MB），…]]></summary>
+        <content type="html"><![CDATA[决策 3：bge-small-zh-v1.5。体积最小、中文优化、手机可跑。（曾纠结 512 维不能和 768 维互查，后来放弃云端混查，全走本地。）单文件核对了 ONNX 各变体体积：INT8 23MB 反而是最小的（q4 50MB、q4f16 28MB、fp16 45MB），…]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense L2 混合检索（v2）测试数据报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-L2-混合检索测试报告.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-L2-混合检索测试报告.html"/>
+        <updated>2026-09-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[声明：此测试有水分。 测试短语大多直接写入了意图卡片的 intents，靠 fingerprint 精确命中（等于"背答案"），不代表真实泛化能力。]]></summary>
+        <content type="html"><![CDATA[声明：此测试有水分。 测试短语大多直接写入了意图卡片的 intents，靠 fingerprint 精确命中（等于"背答案"），不代表真实泛化能力。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[PVE 通过 Ventoy 安装失败问题记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/PVE_Ventoy_安装问题记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/PVE_Ventoy_安装问题记录.html"/>
+        <updated>2026-09-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在 FNOS 系统上使用 Ventoy 尝试从 ISO 启动安装 Proxmox VE (PVE) 时，安装失败或无法启动。]]></summary>
+        <content type="html"><![CDATA[在 FNOS 系统上使用 Ventoy 尝试从 ISO 启动安装 Proxmox VE (PVE) 时，安装失败或无法启动。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Cloudflare Workers AI 服务记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Cloudflare-Workers-AI-服务记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Cloudflare-Workers-AI-服务记录.html"/>
+        <updated>2026-09-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[项目路径: /cf-whisper-worker/]]></summary>
+        <content type="html"><![CDATA[项目路径: /cf-whisper-worker/]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lenovo XiaoXinAir 14 — 性能模式切换记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/XiaoXinAir-性能模式切换记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/XiaoXinAir-性能模式切换记录.html"/>
+        <updated>2026-09-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[支持三种性能模式切换，通过 ACPI platformprofile 控制：]]></summary>
+        <content type="html"><![CDATA[支持三种性能模式切换，通过 ACPI platformprofile 控制：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[fnOS + k3s 第二发：containerd 生成 resolv.conf 权限 700 导致全站 Go 服务 DNS 崩溃]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/fnOS-k3s-ResolvConf权限700-Bug分析.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/fnOS-k3s-ResolvConf权限700-Bug分析.html"/>
+        <updated>2026-09-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[上一篇记录了 fnOS 已知内核 Bug——/vol1 目录权限被系统内核锁死为 000，导致 k3s 节点 NotReady、14 个服务全部 Pending。官方确认是内核层面的 umount 冲突问题，给出的"修复方案"是手动 chmod + 开机自检脚本。]]></summary>
+        <content type="html"><![CDATA[上一篇记录了 fnOS 已知内核 Bug——/vol1 目录权限被系统内核锁死为 000，导致 k3s 节点 NotReady、14 个服务全部 Pending。官方确认是内核层面的 umount 冲突问题，给出的"修复方案"是手动 chmod + 开机自检脚本。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[fnOS 内核 Bug 导致 k3s 容器问题分析报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/fnos-k3s-container-issues.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/fnos-k3s-container-issues.html"/>
+        <updated>2026-09-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026-09-01]]></summary>
+        <content type="html"><![CDATA[2026-09-01]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[fnOS 内核 Bug 补丁实验记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/fnos-kernel-bug-experiment-2.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/fnos-kernel-bug-experiment-2.html"/>
+        <updated>2026-09-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026-09-01（第二轮）]]></summary>
+        <content type="html"><![CDATA[2026-09-01（第二轮）]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense v5 — 执行端开发任务书（A 线）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/v5-任务书-A-执行端.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/v5-任务书-A-执行端.html"/>
+        <updated>2026-09-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[把 v5/backend/cmd/executor 从"只有 executorinfo 的空壳"，做成一个封闭式能力仓库 MCP server——它跑在用户的 termux / 盒子上，承接云端下发的"能力调用"并本地执行，严禁裸 shell 权限。]]></summary>
+        <content type="html"><![CDATA[把 v5/backend/cmd/executor 从"只有 executorinfo 的空壳"，做成一个封闭式能力仓库 MCP server——它跑在用户的 termux / 盒子上，承接云端下发的"能力调用"并本地执行，严禁裸 shell 权限。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense v5 — 云大脑开发任务书（B 线）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/v5-任务书-B-云大脑.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/v5-任务书-B-云大脑.html"/>
+        <updated>2026-09-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[把 v5/backend 从"能编译的源码"变成一台真正跑起来的云端服务：gateway 起服务、开 WebSocket 面、能把家庭大脑（agent）的推理连上 MCP 执行端。这是"云端沙箱大脑"的第一个可运行版本。]]></summary>
+        <content type="html"><![CDATA[把 v5/backend 从"能编译的源码"变成一台真正跑起来的云端服务：gateway 起服务、开 WebSocket 面、能把家庭大脑（agent）的推理连上 MCP 执行端。这是"云端沙箱大脑"的第一个可运行版本。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GO 为什么"不能有下划线"——以及它跟内核的关系]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/GO为什么不能有下划线-与内核的关系.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/GO为什么不能有下划线-与内核的关系.html"/>
+        <updated>2026-08-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA["Go 不能有下划线"是个笼统说法，要分场合：]]></summary>
+        <content type="html"><![CDATA["Go 不能有下划线"是个笼统说法，要分场合：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MemoryNote 第二大脑 - 交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/MemoryNote-交接文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/MemoryNote-交接文档.html"/>
+        <updated>2026-08-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[创建时间: 2025-08-30]]></summary>
+        <content type="html"><![CDATA[创建时间: 2025-08-30]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[YL_MF601SL_D / UFI103_CT 移动物联网卡（IMSI 46024）4G 数据调试总结]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/UF103_4G_Mobile_IoT_Card_Debug_Summary.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/UF103_4G_Mobile_IoT_Card_Debug_Summary.html"/>
+        <updated>2026-08-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[修复 APN 后，日志出现：]]></summary>
+        <content type="html"><![CDATA[修复 APN 后，日志出现：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[fnOS `/vol1` 权限被锁 000 事件记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/fnOS-vol1-权限000问题记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/fnOS-vol1-权限000问题记录.html"/>
+        <updated>2026-08-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[官方技术团队定位（飞牛私有云论坛）：]]></summary>
+        <content type="html"><![CDATA[官方技术团队定位（飞牛私有云论坛）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense v3 交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-v3-交接文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-v3-交接文档.html"/>
+        <updated>2026-08-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[HomeSense = 云边协同的智能家居 AI 管家 SaaS。]]></summary>
+        <content type="html"><![CDATA[HomeSense = 云边协同的智能家居 AI 管家 SaaS。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[登录日志与管理员审计日志存储决策]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/登录日志与管理员审计日志存储决策.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/登录日志与管理员审计日志存储决策.html"/>
+        <updated>2026-08-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[标准分层（CNCF 推荐简化版）：]]></summary>
+        <content type="html"><![CDATA[标准分层（CNCF 推荐简化版）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[移动端竖屏短视频方案 — 设计与折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/移动端竖屏短视频方案-设计与折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/移动端竖屏短视频方案-设计与折腾记录.html"/>
+        <updated>2026-08-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[一个移动端视频平台，竖屏（9:16 短视频）是刚需 —— 手机上竖着看视频是自然习惯，]]></summary>
+        <content type="html"><![CDATA[一个移动端视频平台，竖屏（9:16 短视频）是刚需 —— 手机上竖着看视频是自然习惯，]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FnOS 缩小系统盘教程]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/fnos-缩小系统盘教程.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/fnos-缩小系统盘教程.html"/>
+        <updated>2026-08-24T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Win11 和 FnOS 共用 IP 192.168.31.225，必须用 HostKeyAlias 区分主机密钥，避免 knownhosts 冲突。]]></summary>
+        <content type="html"><![CDATA[Win11 和 FnOS 共用 IP 192.168.31.225，必须用 HostKeyAlias 区分主机密钥，避免 knownhosts 冲突。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Samsung PM981a NVMe 错误日志屏蔽方案实施记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/NVMe_Error_Suppression_Guide.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/NVMe_Error_Suppression_Guide.html"/>
+        <updated>2026-08-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[显示 1 ignored - 错误计数增长被 smartd 识别并忽略，不再触发邮件告警。]]></summary>
+        <content type="html"><![CDATA[显示 1 ignored - 错误计数增长被 smartd 识别并忽略，不再触发邮件告警。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux 浏览器硬件解码排查指南]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/06-Linux浏览器硬件解码排查指南.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/06-Linux浏览器硬件解码排查指南.html"/>
+        <updated>2026-08-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[浏览器看视频有两种方式：]]></summary>
+        <content type="html"><![CDATA[浏览器看视频有两种方式：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Waydroid X11 兼容性折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/waydroid-x11-折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/waydroid-x11-折腾记录.html"/>
+        <updated>2026-08-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Cage 是专门为 Waydroid 设计的轻量全屏合成器：]]></summary>
+        <content type="html"><![CDATA[Cage 是专门为 Waydroid 设计的轻量全屏合成器：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[GitHub 贡献图"只有一格"问题排查与邮箱绑定全记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/github-贡献图修复记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/github-贡献图修复记录.html"/>
+        <updated>2026-08-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[结论:昨天 23 个提交全部已推送,没有漏推。]]></summary>
+        <content type="html"><![CDATA[结论:昨天 23 个提交全部已推送,没有漏推。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[全套B站视频流获取方案 — 经验总结]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/B站视频流获取全套方案.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/B站视频流获取全套方案.html"/>
+        <updated>2026-08-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[重要提示: 商业使用B站视频流存在版权风险。本方案适用于个人学习/技术验证，生产环境请使用有授权的内容源。]]></summary>
+        <content type="html"><![CDATA[重要提示: 商业使用B站视频流存在版权风险。本方案适用于个人学习/技术验证，生产环境请使用有授权的内容源。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Makefile vs `go run`：Go 构建通配符的对比]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/make-vs-go-run-comparison.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/make-vs-go-run-comparison.html"/>
+        <updated>2026-08-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[用 Makefile。 它是 Go 行业的既定标准——Kubernetes、Docker、Prometheus、Hugo、etcd 等主流项目全部使用，而 go run 仅适合临时、一次性运行。]]></summary>
+        <content type="html"><![CDATA[用 Makefile。 它是 Go 行业的既定标准——Kubernetes、Docker、Prometheus、Hugo、etcd 等主流项目全部使用，而 go run 仅适合临时、一次性运行。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[微服务抽取路线图：从胖单体到 ARM 集群]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/microservice-extraction-roadmap.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/microservice-extraction-roadmap.html"/>
+        <updated>2026-08-16T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[一个二进制 core 装 21 域：core/video/search/social/live/admin/ai/analytics/moderation/meeting/profile/studio/subtitle/support。进程内广播器（danmaku/notific…]]></summary>
+        <content type="html"><![CDATA[一个二进制 core 装 21 域：core/video/search/social/live/admin/ai/analytics/moderation/meeting/profile/studio/subtitle/support。进程内广播器（danmaku/notific…]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-Switch + Claude/Codex 折腾教训记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ccswitch_lessons.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ccswitch_lessons.html"/>
+        <updated>2026-08-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[放在 /etc/systemd/system/claude-proxy-forward.service。fork 是关键参数（每个连接开子进程，互不阻塞）。]]></summary>
+        <content type="html"><![CDATA[放在 /etc/systemd/system/claude-proxy-forward.service。fork 是关键参数（每个连接开子进程，互不阻塞）。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[hi-box frpc 部署记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/hi-box-frpc.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/hi-box-frpc.html"/>
+        <updated>2026-08-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[/etc/systemd/system/frpc.service：]]></summary>
+        <content type="html"><![CDATA[/etc/systemd/system/frpc.service：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mybilibili-go 执行计划]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-go-执行计划.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-go-执行计划.html"/>
+        <updated>2026-08-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[逐文件对比 Java 全部 62 个 Controller，Go 版已覆盖所有路由前缀，仅缺：]]></summary>
+        <content type="html"><![CDATA[逐文件对比 Java 全部 62 个 Controller，Go 版已覆盖所有路由前缀，仅缺：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mybilibili 数据库层设计取舍]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-数据库层设计取舍.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-数据库层设计取舍.html"/>
+        <updated>2026-08-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Go 的 database/sql 只提供 $1、$2 参数化查询这一种传参方式，没有 ${} 拼接的逃生门。开发者不可能写出 SQL 注入代码。]]></summary>
+        <content type="html"><![CDATA[Go 的 database/sql 只提供 $1、$2 参数化查询这一种传参方式，没有 ${} 拼接的逃生门。开发者不可能写出 SQL 注入代码。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[局域网代理 502 问题排查文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/proxy-502-troubleshooting.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/proxy-502-troubleshooting.html"/>
+        <updated>2026-08-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[opencode 通过 cpa（http://192.168.31.82:8317）连接时报：]]></summary>
+        <content type="html"><![CDATA[opencode 通过 cpa（http://192.168.31.82:8317）连接时报：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-Switch OpenCode 会话发现机制 — 代码级解析]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ccswitch-opencode-path-analysis.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ccswitch-opencode-path-analysis.html"/>
+        <updated>2026-08-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CC-Switch 的 opencodeConfigDir 配置项无法控制 opencode 会话读取路径，设置后仍然看不到 opencode 会话。]]></summary>
+        <content type="html"><![CDATA[CC-Switch 的 opencodeConfigDir 配置项无法控制 opencode 会话读取路径，设置后仍然看不到 opencode 会话。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 项目总文档（交接 · 审计 · 源码级对齐）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-项目总文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-项目总文档.html"/>
+        <updated>2026-08-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本项目始于一个仿 B 站（哔哩哔哩）视频平台的完整实现。最初采用 Spring Cloud 微服务架构（mybilibili-cloud，Java 17 + Spring Boot 3.2 + Spring Cloud 2023），包含 12 个后端模块、3 套前端，覆盖视频投稿…]]></summary>
+        <content type="html"><![CDATA[本项目始于一个仿 B 站（哔哩哔哩）视频平台的完整实现。最初采用 Spring Cloud 微服务架构（mybilibili-cloud，Java 17 + Spring Boot 3.2 + Spring Cloud 2023），包含 12 个后端模块、3 套前端，覆盖视频投稿…]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Docker 桌面图标折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Docker桌面图标折腾记录_2026-08-12.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Docker桌面图标折腾记录_2026-08-12.html"/>
+        <updated>2026-08-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-12]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-12]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Bilibili WAP → Flutter 全平台迁移计划]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/FLUTTER_MIGRATION_PLAN.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/FLUTTER_MIGRATION_PLAN.html"/>
+        <updated>2026-08-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[结论：用 mediakit 做全平台播放内核，弹幕/DLNA/PiP 自研。]]></summary>
+        <content type="html"><![CDATA[结论：用 mediakit 做全平台播放内核，弹幕/DLNA/PiP 自研。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fork 仓库瘦身指南：从 90MB 到 11MB]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/FORK-SIZE-REDUCTION-GUIDE.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/FORK-SIZE-REDUCTION-GUIDE.html"/>
+        <updated>2026-08-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[目标：从当前 tree 中移除不需要的文件]]></summary>
+        <content type="html"><![CDATA[目标：从当前 tree 中移除不需要的文件]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[华为 WAS-AL00 微信数据库提取失败总结]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/wechat_selinux_bypass_总结.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/wechat_selinux_bypass_总结.html"/>
+        <updated>2026-08-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[通过临时 root (temproot) 提取微信聊天数据库 EnMicroMsg.db，规避解锁 BL 清数据的风险。]]></summary>
+        <content type="html"><![CDATA[通过临时 root (temproot) 提取微信聊天数据库 EnMicroMsg.db，规避解锁 BL 清数据的风险。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[临时 root (Temproot) 能力边界分析]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/临时root_能力边界_总结.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/临时root_能力边界_总结.html"/>
+        <updated>2026-08-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[临时 root 指通过内核漏洞（如 CVE-2019-2215）在不解锁 bootloader、不刷机、不修改系统分区的情况下，在当前运行会话中获得 root 权限。重启后恢复原状，不留持久痕迹。]]></summary>
+        <content type="html"><![CDATA[临时 root 指通过内核漏洞（如 CVE-2019-2215）在不解锁 bootloader、不刷机、不修改系统分区的情况下，在当前运行会话中获得 root 权限。重启后恢复原状，不留持久痕迹。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Docker 镜像拉取折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Docker折腾记录_2026-08-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Docker折腾记录_2026-08-11.html"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-11]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-11]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Flutter 升级记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Flutter升级记录_2026-08-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Flutter升级记录_2026-08-11.html"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-11]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-11]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Flutter 折腾记录（环境）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Flutter折腾记录_2026-08-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Flutter折腾记录_2026-08-11.html"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-11]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-11]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Waydroid 折腾记录（安卓兼容环境）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Waydroid折腾记录_2026-08-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Waydroid折腾记录_2026-08-11.html"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-11]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-11]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wine 容器化方案讨论]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Wine容器化讨论_2026-08-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Wine容器化讨论_2026-08-11.html"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-11]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-11]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[iOS 模拟器无 GPU 加速方案讨论]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/iOS模拟器无GPU加速方案讨论_2026-08-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/iOS模拟器无GPU加速方案讨论_2026-08-11.html"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-11]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-11]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[当前环境分析]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/环境分析_2026-08-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/环境分析_2026-08-11.html"/>
+        <updated>2026-08-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期: 2026-08-11]]></summary>
+        <content type="html"><![CDATA[日期: 2026-08-11]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NewAPI 全平台性能压测报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/NEWAPI_ALL_BENCHMARK.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/NEWAPI_ALL_BENCHMARK.html"/>
+        <updated>2026-08-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CM201-2（Hi3798MV300 4×A53 @ 1.5GHz）和 HaiNaSi（4×A53 @ 1.5GHz）的 CPU 完全相同，但 CM201-2 峰值 497/s（20t）比 HaiNaSi 的 566/s（50t）低约 15%。]]></summary>
+        <content type="html"><![CDATA[CM201-2（Hi3798MV300 4×A53 @ 1.5GHz）和 HaiNaSi（4×A53 @ 1.5GHz）的 CPU 完全相同，但 CM201-2 峰值 497/s（20t）比 HaiNaSi 的 566/s（50t）低约 15%。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC-Switch 会话日志聚合与同步机制]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ccswitch-会话日志聚合与同步机制.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ccswitch-会话日志聚合与同步机制.html"/>
+        <updated>2026-08-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[CC-Switch 内置三种级别的会话日志/使用数据同步机制，用于统一追踪各 AI 编码助手的 token 消耗和费用。]]></summary>
+        <content type="html"><![CDATA[CC-Switch 内置三种级别的会话日志/使用数据同步机制，用于统一追踪各 AI 编码助手的 token 消耗和费用。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wine 使用原生微软字体配置指南]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/wine-微软字体配置指南.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/wine-微软字体配置指南.html"/>
+        <updated>2026-08-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Wine 解析 Windows 字体名时按以下优先级：]]></summary>
+        <content type="html"><![CDATA[Wine 解析 Windows 字体名时按以下优先级：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Office 分页错位问题排查与解决记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Office分页错位排查记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Office分页错位排查记录.html"/>
+        <updated>2026-08-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期：2026-08-09]]></summary>
+        <content type="html"><![CDATA[日期：2026-08-09]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[字体问题排查与解决记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/字体问题排查记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/字体问题排查记录.html"/>
+        <updated>2026-08-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期：2026-08-09]]></summary>
+        <content type="html"><![CDATA[日期：2026-08-09]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 重构：职责划分与技术选型]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/01-refactoring-architecture.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/01-refactoring-architecture.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[当前 MyBilibili 微服务版本基于 Spring Cloud Alibaba 构建：]]></summary>
+        <content type="html"><![CDATA[当前 MyBilibili 微服务版本基于 Spring Cloud Alibaba 构建：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 重构执行计划]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/04-refactoring-execution-plan.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/04-refactoring-execution-plan.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[从 Spring Cloud Alibaba 微服务重构为云原生标准架构：]]></summary>
+        <content type="html"><![CDATA[从 Spring Cloud Alibaba 微服务重构为云原生标准架构：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 企业级部署方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/06-enterprise-deployment.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/06-enterprise-deployment.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在无云服务器、只有本地 12 台设备的环境下，构建一个接近企业级的部署体系，同时保持方案可迁移到真实云环境。]]></summary>
+        <content type="html"><![CDATA[在无云服务器、只有本地 12 台设备的环境下，构建一个接近企业级的部署体系，同时保持方案可迁移到真实云环境。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 技术选型最终决定]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/08-technology-selection.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/08-technology-selection.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[部署： 老电脑单节点即可；需要高可用时 3 节点]]></summary>
+        <content type="html"><![CDATA[部署： 老电脑单节点即可；需要高可用时 3 节点]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[微服务安全架构：零信任与网关职责分离]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/11-zero-trust-architecture.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/11-zero-trust-architecture.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[原 Java gateway 承担了过多职责：]]></summary>
+        <content type="html"><![CDATA[原 Java gateway 承担了过多职责：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Spring Cloud vs 云原生：两种架构对比]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/12-springcloud-vs-cloudnative.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/12-springcloud-vs-cloudnative.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[你当前 Spring Cloud 的架构放在云服务器上完全没问题，问题在于你要跑盒子：]]></summary>
+        <content type="html"><![CDATA[你当前 Spring Cloud 的架构放在云服务器上完全没问题，问题在于你要跑盒子：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 终极架构：从嵌入式到云]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/13-ultimate-architecture.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/13-ultimate-architecture.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[78 核总算力，月费 100 元电费，云服务器同等配置约 20000 元/月。]]></summary>
+        <content type="html"><![CDATA[78 核总算力，月费 100 元电费，云服务器同等配置约 20000 元/月。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 面试话术]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-interview.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-interview.html"/>
+        <updated>2026-08-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[MyBilibili 面试话术]]></summary>
+        <content type="html"><![CDATA[MyBilibili 面试话术]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Java GraalVM Native Image vs JRE 对比]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/10-java-native-vs-jre-comparison.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/10-java-native-vs-jre-comparison.html"/>
+        <updated>2026-08-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[结论： 硬盘体积相当（Native 反而小 90MB）。真正差距在 运行时内存（2.4GB → 240MB）和 启动速度（半分钟 → 瞬间）。]]></summary>
+        <content type="html"><![CDATA[结论： 硬盘体积相当（Native 反而小 90MB）。真正差距在 运行时内存（2.4GB → 240MB）和 启动速度（半分钟 → 瞬间）。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[魅族 M5 Note Debian Chroot 折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/魅族M5_Note_Debian_Chroot折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/魅族M5_Note_Debian_Chroot折腾记录.html"/>
+        <updated>2026-08-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[PC 从 GitHub raw 下载 Anlinux 的 Debian ARM64 rootfs (78MB), 速度只有 50-100KB/s,]]></summary>
+        <content type="html"><![CDATA[PC 从 GitHub raw 下载 Anlinux 的 Debian ARM64 rootfs (78MB), 速度只有 50-100KB/s,]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QQ 数据库解密与聊天记录导出 — 技术文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/QQ数据归档_完整文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/QQ数据归档_完整文档.html"/>
+        <updated>2026-08-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[魅族 M5 Note 手机 QQ 数据备份，包含多个 SQLite 数据库（数百 MB 级），覆盖全部消息记录、好友列表、群组信息等。]]></summary>
+        <content type="html"><![CDATA[魅族 M5 Note 手机 QQ 数据备份，包含多个 SQLite 数据库（数百 MB 级），覆盖全部消息记录、好友列表、群组信息等。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SSD 寿命洁癖(折腾原则与操作)]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/SSD寿命洁癖.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/SSD寿命洁癖.html"/>
+        <updated>2026-08-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[未动(可复用缓存,遵规):/.bun/install/cache、/.npm、/home/a1/tools/(原有工具)。]]></summary>
+        <content type="html"><![CDATA[未动(可复用缓存,遵规):/.bun/install/cache、/.npm、/home/a1/tools/(原有工具)。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[为什么选精简版 Claude(结论)]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/为什么选精简版claude.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/为什么选精简版claude.html"/>
+        <updated>2026-08-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[电脑上原本装了官方 @anthropic-ai/claude-code(v2.1.215)。在折腾配置、cloaking、接管方案时,逐步清理掉并按"精简优先"选型。]]></summary>
+        <content type="html"><![CDATA[电脑上原本装了官方 @anthropic-ai/claude-code(v2.1.215)。在折腾配置、cloaking、接管方案时,逐步清理掉并按"精简优先"选型。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Claude(MiniClaude)折腾结论文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/折腾文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/折腾文档.html"/>
+        <updated>2026-08-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[最终选择:MiniClaude。]]></summary>
+        <content type="html"><![CDATA[最终选择:MiniClaude。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenCode 用量同步与聚合机制分析]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/19_opencode用量同步与聚合机制分析.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/19_opencode用量同步与聚合机制分析.html"/>
+        <updated>2026-08-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[OpenCode 用量同步与聚合机制分析]]></summary>
+        <content type="html"><![CDATA[OpenCode 用量同步与聚合机制分析]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[华为手机 Termux 开机自启动 sshd 记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/华为手机Termux开机自启动sshd记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/华为手机Termux开机自启动sshd记录.html"/>
+        <updated>2026-08-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[chmod 755，目录 /.termux/boot/ 不存在需先 mkdir -p]]></summary>
+        <content type="html"><![CDATA[chmod 755，目录 /.termux/boot/ 不存在需先 mkdir -p]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 抽象层设计：基础设施可插拔]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/03-abstraction-layer-design.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/03-abstraction-layer-design.html"/>
+        <updated>2026-07-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[当前 MyBilibili 微服务版本直接依赖 Spring Cloud Alibaba 具体实现：]]></summary>
+        <content type="html"><![CDATA[当前 MyBilibili 微服务版本直接依赖 Spring Cloud Alibaba 具体实现：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 代码审查报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/05-code-review-report.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/05-code-review-report.html"/>
+        <updated>2026-07-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[位置： 多个服务直接注入 RocketMQTemplate]]></summary>
+        <content type="html"><![CDATA[位置： 多个服务直接注入 RocketMQTemplate]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 无状态与高并发设计]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/07-stateless-high-concurrency.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/07-stateless-high-concurrency.html"/>
+        <updated>2026-07-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在弱设备（盒子/手机）组成的集群上，实现：]]></summary>
+        <content type="html"><![CDATA[在弱设备（盒子/手机）组成的集群上，实现：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili API 规范（v1.0）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/09-api-specification.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/09-api-specification.html"/>
+        <updated>2026-07-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[写操作支持幂等（防止重复提交）：]]></summary>
+        <content type="html"><![CDATA[写操作支持幂等（防止重复提交）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZX296716 驱动开发寄存器手册]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/18_ZX296716驱动开发寄存器手册.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/18_ZX296716驱动开发寄存器手册.html"/>
+        <updated>2026-07-31T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[基于 kernelcode.bin（编译后的 aarch64 内核二进制），通过以下方法提取硬件信息：]]></summary>
+        <content type="html"><![CDATA[基于 kernelcode.bin（编译后的 aarch64 内核二进制），通过以下方法提取硬件信息：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Android 内核二进制补丁：绕过 CONFIG_ANDROID_PARANOID_NETWORK]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/15_Android内核二进制补丁绕过PARANOID_NETWORK.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/15_Android内核二进制补丁绕过PARANOID_NETWORK.html"/>
+        <updated>2026-07-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ZTE B860AV1.1-T2 (ZX296716) 的 Android 4.4.2 内核启用了 CONFIGANDROIDPARANOIDNETWORK，强制检查进程 GID：]]></summary>
+        <content type="html"><![CDATA[ZTE B860AV1.1-T2 (ZX296716) 的 Android 4.4.2 内核启用了 CONFIGANDROIDPARANOIDNETWORK，强制检查进程 GID：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[为什么 64 位内核跑 32 位用户态？]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/16_为什么64位内核跑32位用户态.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/16_为什么64位内核跑32位用户态.html"/>
+        <updated>2026-07-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ZTE B860AV1.1-T2 的 CPU (Cortex-A53) 是 64 位的，内核也编译成了 aarch64，但整个用户空间（Android + 工具链 + Debian chroot）全部跑在 32 位 ARM 模式下。]]></summary>
+        <content type="html"><![CDATA[ZTE B860AV1.1-T2 的 CPU (Cortex-A53) 是 64 位的，内核也编译成了 aarch64，但整个用户空间（Android + 工具链 + Debian chroot）全部跑在 32 位 ARM 模式下。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZX296716 硬件映射与主线 Linux 内核可行性评估]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/17_ZX296716硬件映射与主线内核评估.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/17_ZX296716硬件映射与主线内核评估.html"/>
+        <updated>2026-07-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[所有设备通过 GICv3 (phandle 0x07) 连接。]]></summary>
+        <content type="html"><![CDATA[所有设备通过 GICv3 (phandle 0x07) 连接。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Shell 脚本技巧笔记]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/shell-tips.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/shell-tips.html"/>
+        <updated>2026-07-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Shell 脚本技巧笔记]]></summary>
+        <content type="html"><![CDATA[Shell 脚本技巧笔记]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MyBilibili 日志问题与解决方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/02-logging-strategy.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/02-logging-strategy.html"/>
+        <updated>2026-07-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[MyBilibili 需要部署在弱设备上：]]></summary>
+        <content type="html"><![CDATA[MyBilibili 需要部署在弱设备上：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Android Chroot 网络权限问题完全解决指南]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/14_Android_Chroot网络权限解决方案.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/14_Android_Chroot网络权限解决方案.html"/>
+        <updated>2026-07-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在 Android 设备上 chroot 进入 Linux 发行版（如 Debian/Ubuntu）后，网络相关程序（apt-get、ping、curl 等）报错：]]></summary>
+        <content type="html"><![CDATA[在 Android 设备上 chroot 进入 Linux 发行版（如 Debian/Ubuntu）后，网络相关程序（apt-get、ping、curl 等）报错：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[JMS583 USB-NVMe 桥接芯片 LED 控制探索文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/JMS583_LED_探索文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/JMS583_LED_探索文档.html"/>
+        <updated>2026-07-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文档记录了对 ITGZ 品牌 JMS583 USB-NVMe 硬盘盒固件的分析过程，目标是实现：]]></summary>
+        <content type="html"><![CDATA[本文档记录了对 ITGZ 品牌 JMS583 USB-NVMe 硬盘盒固件的分析过程，目标是实现：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE B860AV1.1-T2 救砖记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ZTE_B860AV1.1-T2_救砖记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ZTE_B860AV1.1-T2_救砖记录.html"/>
+        <updated>2026-07-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在 Debian chroot 环境中误删了 /system/lib/ 下的关键 .so 文件：]]></summary>
+        <content type="html"><![CDATA[在 Debian chroot 环境中误删了 /system/lib/ 下的关键 .so 文件：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Agent 时代运维安全：rm 防误删方案对比]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ai-agent-rm-safety.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ai-agent-rm-safety.html"/>
+        <updated>2026-07-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AI 编程 Agent（OpenCode、Claude Code、Cursor、Codex 等）拥有 bash 执行权限。]]></summary>
+        <content type="html"><![CDATA[AI 编程 Agent（OpenCode、Claude Code、Cursor、Codex 等）拥有 bash 执行权限。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[系统内存与 Swap 优化记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/系统内存与Swap优化记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/系统内存与Swap优化记录.html"/>
+        <updated>2026-07-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期：2026年7月29日]]></summary>
+        <content type="html"><![CDATA[日期：2026年7月29日]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE B860AV1.1-T2 工作记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/zeb860_cleanup_log.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/zeb860_cleanup_log.html"/>
+        <updated>2026-07-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[工作站 /home/a1/ 被 ZTE 盒子的文件污染（1970年1月1日时间戳），是之前 adb push/rootfs 操作时意外带入的。]]></summary>
+        <content type="html"><![CDATA[工作站 /home/a1/ 被 ZTE 盒子的文件污染（1970年1月1日时间戳），是之前 adb push/rootfs 操作时意外带入的。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段一：初始探索与串口连接]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/01_初始探索与串口连接.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/01_初始探索与串口连接.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[设备有串口调试接口，使用 FTDI FT232R USB 转串口适配器连接。]]></summary>
+        <content type="html"><![CDATA[设备有串口调试接口，使用 FTDI FT232R USB 转串口适配器连接。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段二：恢复机制探索与破解]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/02_恢复机制探索与破解.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/02_恢复机制探索与破解.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[每次修改 system 分区后重启，所有修改都被还原。包括：]]></summary>
+        <content type="html"><![CDATA[每次修改 system 分区后重启，所有修改都被还原。包括：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段三：内核二进制分析与 Patch]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/03_内核二进制分析与Patch.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/03_内核二进制分析与Patch.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ARM64 使用 ADRP+ADD 指令对来加载字符串地址：]]></summary>
+        <content type="html"><![CDATA[ARM64 使用 ADRP+ADD 指令对来加载字符串地址：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段四：系统裁剪]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/04_系统裁剪.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/04_系统裁剪.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这些 APK 删除后会导致系统服务崩溃，触发恢复机制：]]></summary>
+        <content type="html"><![CDATA[这些 APK 删除后会导致系统服务崩溃，触发恢复机制：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段五：OTA 分析与签名]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/05_OTA分析与签名.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/05_OTA分析与签名.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Android OTA 使用 JAR 签名格式：]]></summary>
+        <content type="html"><![CDATA[Android OTA 使用 JAR 签名格式：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段六：init.rc 钩子与启动流程]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/06_init_rc钩子与启动流程.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/06_init_rc钩子与启动流程.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[启动时机：on boot → classstart core]]></summary>
+        <content type="html"><![CDATA[启动时机：on boot → classstart core]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段七：关键教训与踩坑记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/07_关键教训与踩坑记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/07_关键教训与踩坑记录.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在系统裁剪过程中，误删了 /system/lib/.so 动态链接库。]]></summary>
+        <content type="html"><![CDATA[在系统裁剪过程中，误删了 /system/lib/.so 动态链接库。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阶段八：下一步计划与 Alpine Linux]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/08_下一步计划与Alpine_Linux.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/08_下一步计划与Alpine_Linux.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Alpine 优势：]]></summary>
+        <content type="html"><![CDATA[Alpine 优势：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE Boot Image 逆向工程]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/09_ZTE_Boot_Image_逆向工程.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/09_ZTE_Boot_Image_逆向工程.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文档详细记录了 ZTE B860AV1.1-T2 机顶盒 boot.img 的逆向分析过程，包括 ZTE 特有格式解析、ARM64 内核分析、以及内核补丁技术。]]></summary>
+        <content type="html"><![CDATA[本文档详细记录了 ZTE B860AV1.1-T2 机顶盒 boot.img 的逆向分析过程，包括 ZTE 特有格式解析、ARM64 内核分析、以及内核补丁技术。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ARM64 内核逆向与 Patch 技术]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/10_ARM64_内核逆向与Patch技术.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/10_ARM64_内核逆向与Patch技术.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文档详细介绍了 ARM64 内核的逆向分析方法和二进制补丁技术，以 ZTE B860AV1.1-T2 机顶盒为例。]]></summary>
+        <content type="html"><![CDATA[本文档详细介绍了 ARM64 内核的逆向分析方法和二进制补丁技术，以 ZTE B860AV1.1-T2 机顶盒为例。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Android 系统裁剪与优化]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/11_Android_系统裁剪与优化.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/11_Android_系统裁剪与优化.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文档详细记录了 ZTE B860AV1.1-T2 机顶盒 Android 系统的裁剪过程，包括 APK 删除、服务禁用、系统优化等技术。]]></summary>
+        <content type="html"><![CDATA[本文档详细记录了 ZTE B860AV1.1-T2 机顶盒 Android 系统的裁剪过程，包括 APK 删除、服务禁用、系统优化等技术。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[网络持久化与启动脚本]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/12_网络持久化与启动脚本.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/12_网络持久化与启动脚本.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文档详细记录了 ZTE B860AV1.1-T2 机顶盒的网络配置持久化方法，包括 WiFi 驱动加载、wpasupplicant 配置、DHCP 获取 IP、以及启动脚本的创建和维护。]]></summary>
+        <content type="html"><![CDATA[本文档详细记录了 ZTE B860AV1.1-T2 机顶盒的网络配置持久化方法，包括 WiFi 驱动加载、wpasupplicant 配置、DHCP 获取 IP、以及启动脚本的创建和维护。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[完整工作流程与原理]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/13_完整工作流程与原理.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/13_完整工作流程与原理.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文档详细记录了将 ZTE B860AV1.1-T2 机顶盒改造为 Linux 服务器的完整工作流程，包括背景知识、技术原理、实施步骤和验证方法。]]></summary>
+        <content type="html"><![CDATA[本文档详细记录了将 ZTE B860AV1.1-T2 机顶盒改造为 Linux 服务器的完整工作流程，包括背景知识、技术原理、实施步骤和验证方法。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE B860AV1.1-T2 完整探索记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ZTE_B860AV1_T2_完整探索记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ZTE_B860AV1_T2_完整探索记录.html"/>
+        <updated>2026-07-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[退出 screen：Ctrl+A → K → Y]]></summary>
+        <content type="html"><![CDATA[退出 screen：Ctrl+A → K → Y]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE B860AV1.1-T2 硬件与分区分析]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/01_hardware_and_partitions.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/01_hardware_and_partitions.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[INI 格式，存储 safemode 监控数据：]]></summary>
+        <content type="html"><![CDATA[INI 格式，存储 safemode 监控数据：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WiFi 驱动调试与连接]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/02_wifi_driver_debugging.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/02_wifi_driver_debugging.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[加载后 dmesg 输出：]]></summary>
+        <content type="html"><![CDATA[加载后 dmesg 输出：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SSH 服务配置]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/03_ssh_setup.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/03_ssh_setup.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[系统自带 dropbear v0.52（2012年版本），路径 /system/xbin/dropbear。]]></summary>
+        <content type="html"><![CDATA[系统自带 dropbear v0.52（2012年版本），路径 /system/xbin/dropbear。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Android 服务裁剪与内存优化]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/04_android_service_stripping.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/04_android_service_stripping.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[将盒子从 Android 系统变为纯 Linux 服务器，释放被 Java 框架占用的内存。]]></summary>
+        <content type="html"><![CDATA[将盒子从 Android 系统变为纯 Linux 服务器，释放被 Java 框架占用的内存。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Boot.img 结构与 DTB 修改]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/05_boot_img_and_dtb.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/05_boot_img_and_dtb.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ZTE 自定义头 + Android 标准格式：]]></summary>
+        <content type="html"><![CDATA[ZTE 自定义头 + Android 标准格式：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[U-Boot 启动参数探索]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/06_uboot_bootargs_exploration.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/06_uboot_bootargs_exploration.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[通过 printenv 查看：]]></summary>
+        <content type="html"><![CDATA[通过 printenv 查看：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Init.rc 改造与 Ramdisk 解包]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/07_init_rc_modification.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/07_init_rc_modification.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[修改 init.rc，删除 Android 服务，添加纯 Linux 启动钩子。]]></summary>
+        <content type="html"><![CDATA[修改 init.rc，删除 Android 服务，添加纯 Linux 启动钩子。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[TFTP 刷机与 Recovery 恢复]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/08_tftp_and_recovery.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/08_tftp_and_recovery.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[通过 u-boot 的 tftpboot 命令从电脑下载 boot.img 到内存，然后写入 eMMC。]]></summary>
+        <content type="html"><![CDATA[通过 u-boot 的 tftpboot 命令从电脑下载 boot.img 到内存，然后写入 eMMC。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[总结：ZTE B860AV1.1-T2 改造成果]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/09_summary.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/09_summary.html"/>
+        <updated>2026-07-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[通过 /system/etc/install-recovery.sh 钩子，开机自动：]]></summary>
+        <content type="html"><![CDATA[通过 /system/etc/install-recovery.sh 钩子，开机自动：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[KDE代理配置踩坑记录 - 原来要写kioslaverc]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/KDE代理配置踩坑记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/KDE代理配置踩坑记录.html"/>
+        <updated>2026-07-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[给proxy.sh脚本添加KDE系统代理支持，结果折腾了半天都不生效。]]></summary>
+        <content type="html"><![CDATA[给proxy.sh脚本添加KDE系统代理支持，结果折腾了半天都不生效。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux脚本整合思路 - 从Windows转Linux的脚本折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Linux脚本整合思路.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Linux脚本整合思路.html"/>
+        <updated>2026-07-23T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[从Windows转到Linux，最大的感受就是：Windows开箱即用，Linux要写一大堆脚本。]]></summary>
+        <content type="html"><![CDATA[从Windows转到Linux，最大的感受就是：Windows开箱即用，Linux要写一大堆脚本。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Fcitx5 + Edge + KDE Wayland 输入法踩坑记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/fcitx5-edge-wayland-踩坑记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/fcitx5-edge-wayland-踩坑记录.html"/>
+        <updated>2026-07-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[现象：Edge 打不出中文，其他 App 正常。]]></summary>
+        <content type="html"><![CDATA[现象：Edge 打不出中文，其他 App 正常。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mihomo 订阅管理及节点过滤实践]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mihomo-订阅管理及节点过滤实践.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mihomo-订阅管理及节点过滤实践.html"/>
+        <updated>2026-07-22T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[创建 /usr/local/bin/proxy-switch，管理两套配置：]]></summary>
+        <content type="html"><![CDATA[创建 /usr/local/bin/proxy-switch，管理两套配置：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Mihomo 代理服务 - 机顶盒 (192.168.31.82)]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mihomo-setup.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mihomo-setup.html"/>
+        <updated>2026-07-21T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[WiFi / 有线网络设置代理为 192.168.31.82:7890 (HTTP/SOCKS5 混合端口)。]]></summary>
+        <content type="html"><![CDATA[WiFi / 有线网络设置代理为 192.168.31.82:7890 (HTTP/SOCKS5 混合端口)。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wine 运行 HiTool 完全指南：从安装到中文字体修复]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HiTool_Wine_折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HiTool_Wine_折腾记录.html"/>
+        <updated>2026-07-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[HiTool 是华为海思（Hisilicon）提供的 SoC 烧录/调试工具，仅支持 Windows。我们需要在 Linux 上通过 Wine 运行它，用于烧录 HI3798MV100 机顶盒。]]></summary>
+        <content type="html"><![CDATA[HiTool 是华为海思（Hisilicon）提供的 SoC 烧录/调试工具，仅支持 Windows。我们需要在 Linux 上通过 Wine 运行它，用于烧录 HI3798MV100 机顶盒。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[KVM/QEMU 虚拟机翻车全记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/VM翻车记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/VM翻车记录.html"/>
+        <updated>2026-07-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[AMD APU 的 IOMMU 分组极其不合理，几乎所有重要设备都捆在一起：]]></summary>
+        <content type="html"><![CDATA[AMD APU 的 IOMMU 分组极其不合理，几乎所有重要设备都捆在一起：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hi3798MV100 机顶盒刷机记录：TFTP + HiTool 完整过程]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/盒子刷机记录_TFTP.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/盒子刷机记录_TFTP.html"/>
+        <updated>2026-07-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[原厂固件 1.7GB rootfs，精简后需要重新分区以获得更多可用空间。目标是砍掉不需要的分区（logo、recovery、backup），把空间全部给 rootfs。]]></summary>
+        <content type="html"><![CDATA[原厂固件 1.7GB rootfs，精简后需要重新分区以获得更多可用空间。目标是砍掉不需要的分区（logo、recovery、backup），把空间全部给 rootfs。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Lenovo Lucienne (5500U) 单 GPU 直通记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/setup-notes.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/setup-notes.html"/>
+        <updated>2026-07-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[IOMMU Group 5 包含全部 9 个设备（需整体直通）:]]></summary>
+        <content type="html"><![CDATA[IOMMU Group 5 包含全部 9 个设备（需整体直通）:]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[失败记录 - 2026-07-19]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/失败记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/失败记录.html"/>
+        <updated>2026-07-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[失败记录 - 2026-07-19]]></summary>
+        <content type="html"><![CDATA[失败记录 - 2026-07-19]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[海思 HI3798MV100 盒子刷机记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/盒子刷机记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/盒子刷机记录.html"/>
+        <updated>2026-07-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[XML 文件: /home/a1/下载/emmcTTL-hi3798mv100-32-new.xml]]></summary>
+        <content type="html"><![CDATA[XML 文件: /home/a1/下载/emmcTTL-hi3798mv100-32-new.xml]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[海思 HI3798MV100 盒子调优记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/盒子调优记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/盒子调优记录.html"/>
+        <updated>2026-07-19T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[直接 dd 写 /dev/mmcblk0p2(bootargs 分区) 极其危险:]]></summary>
+        <content type="html"><![CDATA[直接 dd 写 /dev/mmcblk0p2(bootargs 分区) 极其危险:]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Linux 清理记录 — 血的教训]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Linux清理记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Linux清理记录.html"/>
+        <updated>2026-07-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[刚接触 Linux，以为删软件就像 Windows 一样，点卸载就完事了。]]></summary>
+        <content type="html"><![CDATA[刚接触 Linux，以为删软件就像 Windows 一样，点卸载就完事了。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WinSxS 是系统组件库，绝对不能删]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/血的教训-WinSxS.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/血的教训-WinSxS.html"/>
+        <updated>2026-07-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[WinSxS (Windows Side-by-Side) 是 Windows 的系统组件存储库。]]></summary>
+        <content type="html"><![CDATA[WinSxS (Windows Side-by-Side) 是 Windows 的系统组件存储库。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[对 U-Boot 启动分区直接 dd 写入是极度危险的操作]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/血的教训-盒子变砖.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/血的教训-盒子变砖.html"/>
+        <updated>2026-07-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[远程操作一台海思 HI3798MV100 电视盒子（Ubuntu 20.04 / ARM / 6.4G 存储）：]]></summary>
+        <content type="html"><![CDATA[远程操作一台海思 HI3798MV100 电视盒子（Ubuntu 20.04 / ARM / 6.4G 存储）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Windows 11「建议操作」——我用过最反人类的功能]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/windows11建议操作-最蠢的功能.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/windows11建议操作-最蠢的功能.html"/>
+        <updated>2026-07-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Windows 11 22H2 加入了「建议操作」(Suggested Actions)。当你复制一个电话号码、日期、时间、快递单号时，光标旁边会浮出一个微小的图标，提示你可以「用 Teams 拨打这个号码」或「在日历中添加这个日期」。]]></summary>
+        <content type="html"><![CDATA[Windows 11 22H2 加入了「建议操作」(Suggested Actions)。当你复制一个电话号码、日期、时间、快递单号时，光标旁边会浮出一个微小的图标，提示你可以「用 Teams 拨打这个号码」或「在日历中添加这个日期」。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[系统清理记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/系统清理记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/系统清理记录.html"/>
+        <updated>2026-07-15T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[记录日期: 2026-07-15]]></summary>
+        <content type="html"><![CDATA[记录日期: 2026-07-15]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[骚操作还是瞎折腾？破解IDM弹窗，改路由器Hosts真的更香吗？]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/IDM弹窗破解-路由器Hosts方案.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/IDM弹窗破解-路由器Hosts方案.html"/>
+        <updated>2026-07-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[如果你在使用IDM（Internet Download Manager）的"特别版"，那么对下面这个画面一定不陌生：]]></summary>
+        <content type="html"><![CDATA[如果你在使用IDM（Internet Download Manager）的"特别版"，那么对下面这个画面一定不陌生：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[木马清理记录 — 2025年5月感染]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/木马清理记录-2025年5月感染.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/木马清理记录-2025年5月感染.html"/>
+        <updated>2026-07-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026-07-14，清理 C:\ProgramData 时发现异常计划任务。]]></summary>
+        <content type="html"><![CDATA[2026-07-14，清理 C:\ProgramData 时发现异常计划任务。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Agent 架构迁移计划]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/agent-migration-plan.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/agent-migration-plan.html"/>
+        <updated>2026-07-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[ccswitch DB 结构 (proxyrequestlogs):]]></summary>
+        <content type="html"><![CDATA[ccswitch DB 结构 (proxyrequestlogs):]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenCode + R: RAM 盘 最终解决方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/opencode-ramdisk-solution.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/opencode-ramdisk-solution.html"/>
+        <updated>2026-07-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[opencode.exe 是用 Bun 打包的独立可执行文件。Bun 在 Windows 上编译独立 exe 时，会将 bunfs（Bun 虚拟文件系统）的根路径硬编码为 B:/BUN/root/。这是 Bun 的设计决策 —— Windows 上需要一个驱动器字母来挂载虚拟文件…]]></summary>
+        <content type="html"><![CDATA[opencode.exe 是用 Bun 打包的独立可执行文件。Bun 在 Windows 上编译独立 exe 时，会将 bunfs（Bun 虚拟文件系统）的根路径硬编码为 B:/BUN/root/。这是 Bun 的设计决策 —— Windows 上需要一个驱动器字母来挂载虚拟文件…]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Opencode 手术方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/opencode-surgery.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/opencode-surgery.html"/>
+        <updated>2026-07-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[processor.ts 里每个 LLM turn 至少 2 次 updateMessage:]]></summary>
+        <content type="html"><![CDATA[processor.ts 里每个 LLM turn 至少 2 次 updateMessage:]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Windows RAM Disk — 缓存与日志重定向方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ramdisk-cache-redirect.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ramdisk-cache-redirect.html"/>
+        <updated>2026-07-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[SSD 的写入寿命有限（通常 150–600 TBW）。浏览器、IDE、工具链的缓存和日志会持续写入 C 盘，]]></summary>
+        <content type="html"><![CDATA[SSD 的写入寿命有限（通常 150–600 TBW）。浏览器、IDE、工具链的缓存和日志会持续写入 C 盘，]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[R: RAM Disk 折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ramdisk-troubleshooting.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ramdisk-troubleshooting.html"/>
+        <updated>2026-07-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[开机后 R: 盘符存在但为 RAW，启动脚本 mkdir 静默失败。]]></summary>
+        <content type="html"><![CDATA[开机后 R: 盘符存在但为 RAW，启动脚本 mkdir 静默失败。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Windows 再见]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/why-i-quit-windows.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/why-i-quit-windows.html"/>
+        <updated>2026-07-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[一块 SSD、一个系统盘、一个只想好好写代码的人。]]></summary>
+        <content type="html"><![CDATA[一块 SSD、一个系统盘、一个只想好好写代码的人。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[我的开发环境转型计划]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/我的开发环境转型计划.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/我的开发环境转型计划.html"/>
+        <updated>2026-07-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[opencode.exe 是用 Bun 打包的独立可执行文件。Bun 在 Windows 上编译独立 exe 时，会将 bunfs（Bun 虚拟文件系统）的根路径硬编码为 B:/BUN/root/。这是 Bun 的设计决策 —— Windows 上需要一个驱动器字母来挂载虚拟文件…]]></summary>
+        <content type="html"><![CDATA[opencode.exe 是用 Bun 打包的独立可执行文件。Bun 在 Windows 上编译独立 exe 时，会将 bunfs（Bun 虚拟文件系统）的根路径硬编码为 B:/BUN/root/。这是 Bun 的设计决策 —— Windows 上需要一个驱动器字母来挂载虚拟文件…]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[USB 设备共享协议折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/USB协议折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/USB协议折腾记录.html"/>
+        <updated>2026-07-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[USB 设备共享协议折腾记录]]></summary>
+        <content type="html"><![CDATA[USB 设备共享协议折腾记录]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[QQ 机器人项目方案书]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/QQ机器人_项目方案书.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/QQ机器人_项目方案书.html"/>
+        <updated>2026-07-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[搭建一个能模仿廖建军说话风格的 QQ 群聊 AI 机器人，部署在 ARM64 机顶盒上，使用小号 QQ 接入。]]></summary>
+        <content type="html"><![CDATA[搭建一个能模仿廖建军说话风格的 QQ 群聊 AI 机器人，部署在 ARM64 机顶盒上，使用小号 QQ 接入。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[并发嵌入建库教程 —— 多 Worker 实战]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/并发嵌入建库教程_多Worker实战.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/并发嵌入建库教程_多Worker实战.html"/>
+        <updated>2026-07-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文档记录如何用 1 个本地 GPU worker + 3 个云端 API worker 并发跑嵌入，快速构建 SQLite-vec 向量库。]]></summary>
+        <content type="html"><![CDATA[本文档记录如何用 1 个本地 GPU worker + 3 个云端 API worker 并发跑嵌入，快速构建 SQLite-vec 向量库。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[转交文档 —— 全部资源清单]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/转交文档_全部资源清单.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/转交文档_全部资源清单.html"/>
+        <updated>2026-07-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[用廖建军（朋友）的 76 万条 QQ/微信聊天记录，训练一个能模仿他说话风格的 AI agent。部署在机顶盒上，可以在 QQ 群聊中以他的风格回复消息。]]></summary>
+        <content type="html"><![CDATA[用廖建军（朋友）的 76 万条 QQ/微信聊天记录，训练一个能模仿他说话风格的 AI agent。部署在机顶盒上，可以在 QQ 群聊中以他的风格回复消息。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[项目转交文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/转交文档_项目状态.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/转交文档_项目状态.html"/>
+        <updated>2026-07-10T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[注意: RX590 GME 报告显存为 4GB,不是 8GB。llama-server 在当前配置下可能 fallback 到系统内存。]]></summary>
+        <content type="html"><![CDATA[注意: RX590 GME 报告显存为 4GB,不是 8GB。llama-server 在当前配置下可能 fallback 到系统内存。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FLUX.2 Klein 转接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/FLUX2_Klein_转接文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/FLUX2_Klein_转接文档.html"/>
+        <updated>2026-07-09T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[主流程改为 Codex Skill + sd-cli 原子 stage。]]></summary>
+        <content type="html"><![CDATA[主流程改为 Codex Skill + sd-cli 原子 stage。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FLUX.2 Klein NSFW Inpainting — 方法论]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/FLUX2_KLEIN_NSFW_方法论.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/FLUX2_KLEIN_NSFW_方法论.html"/>
+        <updated>2026-07-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[文件: stable-diffusion.cpp, common.h, common.cpp, stable-diffusion.h]]></summary>
+        <content type="html"><![CDATA[文件: stable-diffusion.cpp, common.h, common.cpp, stable-diffusion.h]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[OpenCode SSD 写入优化方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/OpenCode写入优化方案.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/OpenCode写入优化方案.html"/>
+        <updated>2026-07-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在不影响正常使用体验的前提下，最大限度减少 OpenCode 对 SSD 的写入量。]]></summary>
+        <content type="html"><![CDATA[在不影响正常使用体验的前提下，最大限度减少 OpenCode 对 SSD 的写入量。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SSD 写入优化探索记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/SSD写入优化探索记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/SSD写入优化探索记录.html"/>
+        <updated>2026-07-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[使用 Codex 6 个月后发现 SSD 写入量异常，半年写入量相当于之前 3.5 年的总写入量，怀疑软件有严重的日志/缓存写入 Bug。]]></summary>
+        <content type="html"><![CDATA[使用 Codex 6 个月后发现 SSD 写入量异常，半年写入量相当于之前 3.5 年的总写入量，怀疑软件有严重的日志/缓存写入 Bug。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[sd-cli FLUX.2 Klein 管线拆分与缓存转交文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/sd-cli-flux2-管线拆分转交文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/sd-cli-flux2-管线拆分转交文档.html"/>
+        <updated>2026-07-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[目标是在 RX 590 8GB 上本地运行 FLUX.2 Klein 9B 做 NSFW 文本到图像/局部重绘（inpainting）。]]></summary>
+        <content type="html"><![CDATA[目标是在 RX 590 8GB 上本地运行 FLUX.2 Klein 9B 做 NSFW 文本到图像/局部重绘（inpainting）。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ComfyUI + DirectML + FLUX.2 Klein 失败总结]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ComfyUI_FLUX_DirectML_失败总结.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ComfyUI_FLUX_DirectML_失败总结.html"/>
+        <updated>2026-07-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026-07-07]]></summary>
+        <content type="html"><![CDATA[2026-07-07]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[FLUX.2 Klein 9B 分步管线方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/flux2-stepwise-pipeline.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/flux2-stepwise-pipeline.html"/>
+        <updated>2026-07-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[一次只加载一个模型，中间结果存内存，最后才写磁盘。]]></summary>
+        <content type="html"><![CDATA[一次只加载一个模型，中间结果存内存，最后才写磁盘。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CPA Auto API 池方案总结]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/CPA-Auto池方案总结.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/CPA-Auto池方案总结.html"/>
+        <updated>2026-07-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[所有启用的 provider 的 model 统一命名为同一个名字（如 split-agent），子代理只调这个名字：]]></summary>
+        <content type="html"><![CDATA[所有启用的 provider 的 model 统一命名为同一个名字（如 split-agent），子代理只调这个名字：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[小模型号池驱动的数据批量清洗与并行切分技术方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/merged_full_documentation.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/merged_full_documentation.html"/>
+        <updated>2026-07-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[思路： 写一个 Python 脚本扫描所有 job 的元数据字段（gapmin、说话人变化、剩余消息数），用硬规则批量写 decision，不读实际聊天内容。]]></summary>
+        <content type="html"><![CDATA[思路： 写一个 Python 脚本扫描所有 job 的元数据字段（gapmin、说话人变化、剩余消息数），用硬规则批量写 decision，不读实际聊天内容。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[小模型号池驱动的数据清洗技术]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/小模型号池驱动的数据清洗技术.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/小模型号池驱动的数据清洗技术.html"/>
+        <updated>2026-07-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[小模型号池驱动的数据清洗技术]]></summary>
+        <content type="html"><![CDATA[小模型号池驱动的数据清洗技术]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI Loop Engineering — 技术选型文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/AI循环工程Go技术选型.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/AI循环工程Go技术选型.html"/>
+        <updated>2026-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Loop Engineering 是一种 AI agent 工作流设计方法论。核心理念是：不再由人类手动逐轮 prompt agent，而是设计一个系统，让 agent 自行触发、循环迭代、直到达成目标。]]></summary>
+        <content type="html"><![CDATA[Loop Engineering 是一种 AI agent 工作流设计方法论。核心理念是：不再由人类手动逐轮 prompt agent，而是设计一个系统，让 agent 自行触发、循环迭代、直到达成目标。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[联想小新 Fn+Q 野兽模式无法开启 - 解决方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Fn+Q野兽模式修复方法.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Fn+Q野兽模式修复方法.html"/>
+        <updated>2026-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[按 Fn+Q 组合键无反应，无法切换野兽模式。]]></summary>
+        <content type="html"><![CDATA[按 Fn+Q 组合键无反应，无法切换野兽模式。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[密钥与提取快速参考]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/KEYS.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/KEYS.html"/>
+        <updated>2026-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[上次提取: 2026-07-04]]></summary>
+        <content type="html"><![CDATA[上次提取: 2026-07-04]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[私聊数据清洗与分流流程记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/chat-cleaning-pipeline.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/chat-cleaning-pipeline.html"/>
+        <updated>2026-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[更新时间：2026-07-04]]></summary>
+        <content type="html"><![CDATA[更新时间：2026-07-04]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Checkpoint: 微信 & QQ 聊天记录提取]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/checkpoint.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/checkpoint.html"/>
+        <updated>2026-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[创建时间： 2026-07-04]]></summary>
+        <content type="html"><![CDATA[创建时间： 2026-07-04]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[拟人化自动发言 Agent 架构理解]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/persona-agent-architecture.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/persona-agent-architecture.html"/>
+        <updated>2026-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[目标不是构造一个一问一答的聊天机器人，而是构造一个会在真实聊天流中自动出现、沉默、插话、连发、跳话题的拟人化 agent。]]></summary>
+        <content type="html"><![CDATA[目标不是构造一个一问一答的聊天机器人，而是构造一个会在真实聊天流中自动出现、沉默、插话、连发、跳话题的拟人化 agent。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[廖建军 AI 人格模拟项目 — 设计与架构文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/qwen-agent-design.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/qwen-agent-design.html"/>
+        <updated>2026-07-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[用一个 0.5B 参数的小模型，在 AMD RX 590 GME（8GB VRAM） 上运行，通过 QLoRA + Agent + RAG 三层架构，模拟微信好友"廖建军"的聊天风格（口癖、话题偏好、情绪反应），实现自然对话。]]></summary>
+        <content type="html"><![CDATA[用一个 0.5B 参数的小模型，在 AMD RX 590 GME（8GB VRAM） 上运行，通过 QLoRA + Agent + RAG 三层架构，模拟微信好友"廖建军"的聊天风格（口癖、话题偏好、情绪反应），实现自然对话。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Flyme 官方 root 开启 ADB TCP 方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Flyme_ADB_TCP方案.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Flyme_ADB_TCP方案.html"/>
+        <updated>2026-07-03T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Flyme 官方 root 的 su 运行在 u:r:shell:s0 上下文，无法直接控制 adbd：]]></summary>
+        <content type="html"><![CDATA[Flyme 官方 root 的 su 运行在 u:r:shell:s0 上下文，无法直接控制 adbd：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[hi-box 网络性能调优记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/hi-box_网络调优记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/hi-box_网络调优记录.html"/>
+        <updated>2026-07-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[hi-box 运行 mihomo 代理、aria2 下载、openlist 文件服务、easytier VPN、frp 内网穿透等。]]></summary>
+        <content type="html"><![CDATA[hi-box 运行 mihomo 代理、aria2 下载、openlist 文件服务、easytier VPN、frp 内网穿透等。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE UZ901 热点 + ADB 探索总结]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/hotspot-adb-research.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/hotspot-adb-research.html"/>
+        <updated>2026-07-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[二进制只能放 /tmp (RAM) 或 userdata (JFFS2, 244KB 空闲)]]></summary>
+        <content type="html"><![CDATA[二进制只能放 /tmp (RAM) 或 userdata (JFFS2, 244KB 空闲)]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[tcpfwd — TCP 端口转发 (nostdlib ARM)]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/tcpfwd-doc.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/tcpfwd-doc.html"/>
+        <updated>2026-07-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[单线程、同步阻塞 poll 模型。每个连接串行处理（接受 → 转发 → 关闭 → 下一个）。]]></summary>
+        <content type="html"><![CDATA[单线程、同步阻塞 poll 模型。每个连接串行处理（接受 → 转发 → 关闭 → 下一个）。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE UZ901 热点 NVRAM 经验总结]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ZTE_UZ901_NVRAM经验总结.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ZTE_UZ901_NVRAM经验总结.html"/>
+        <updated>2026-07-01T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[zteufi 守护进程管理这套机制。开机流程：]]></summary>
+        <content type="html"><![CDATA[zteufi 守护进程管理这套机制。开机流程：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[魅族 M5 Note 深度清理 + 救砖记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/M5 Note清理记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/M5 Note清理记录.html"/>
+        <updated>2026-06-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[一次性 pm uninstall -k --user 0 删除了 80+ 个 MIUI 系统包，包括 com.miui.daemon、com.miui.securitycenter、com.miui.powerkeeper、com.miui.sysopt 等核心组件。]]></summary>
+        <content type="html"><![CDATA[一次性 pm uninstall -k --user 0 删除了 80+ 个 MIUI 系统包，包括 com.miui.daemon、com.miui.securitycenter、com.miui.powerkeeper、com.miui.sysopt 等核心组件。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NewAPI Go Binary 性能测试汇总]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/NewAPI_性能汇总.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/NewAPI_性能汇总.html"/>
+        <updated>2026-06-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[测试环境: hi3798mv100 | 4×Cortex A53 @1.5GHz | 723MB RAM | Ubuntu 20.04]]></summary>
+        <content type="html"><![CDATA[测试环境: hi3798mv100 | 4×Cortex A53 @1.5GHz | 723MB RAM | Ubuntu 20.04]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[海思 hi3798mv100 机顶盒深度清理记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/机顶盒清理记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/机顶盒清理记录.html"/>
+        <updated>2026-06-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[一台跑着 Ubuntu 的机顶盒，被当作小型服务器使用，堆了各种服务。开机后内存占用 329MB/723MB，磁盘 3.1GB/6.4GB。]]></summary>
+        <content type="html"><![CDATA[一台跑着 Ubuntu 的机顶盒，被当作小型服务器使用，堆了各种服务。开机后内存占用 329MB/723MB，磁盘 3.1GB/6.4GB。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ZTE 4G LTE 随身 WiFi 探索记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/随身WiFi设备记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/随身WiFi设备记录.html"/>
+        <updated>2026-06-30T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这是一台 ZTE 4G LTE WiFi 热点棒（随身 WiFi / MIFI），不是 Android 设备。拆开就是一个小 U 盘大小的 4G 上网卡 + WiFi 热点。]]></summary>
+        <content type="html"><![CDATA[这是一台 ZTE 4G LTE WiFi 热点棒（随身 WiFi / MIFI），不是 Android 设备。拆开就是一个小 U 盘大小的 4G 上网卡 + WiFi 热点。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[One API Android APK 方案完整文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Android-Linux折腾记录2.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Android-Linux折腾记录2.html"/>
+        <updated>2026-06-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Android 原生二进制（通过 ProcessBuilder 启动）的 DNS 问题：]]></summary>
+        <content type="html"><![CDATA[Android 原生二进制（通过 ProcessBuilder 启动）的 DNS 问题：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[技术探索全过程记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/技术探索记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/技术探索记录.html"/>
+        <updated>2026-06-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在 Android 手机上运行 One API（AI API 中转站），要求：]]></summary>
+        <content type="html"><![CDATA[在 Android 手机上运行 One API（AI API 中转站），要求：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[折腾日志 2026-06-29]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/操作记录_20260629.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/操作记录_20260629.html"/>
+        <updated>2026-06-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[旧手机 A 预装软件太多，打算卸干净当服务器用。]]></summary>
+        <content type="html"><![CDATA[旧手机 A 预装软件太多，打算卸干净当服务器用。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Android 手机跑 Linux 服务折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Android-Linux折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Android-Linux折腾记录.html"/>
+        <updated>2026-06-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[public.easytier.top / public.easytier.cn DNS 解析失败，改用社区服务器：]]></summary>
+        <content type="html"><![CDATA[public.easytier.top / public.easytier.cn DNS 解析失败，改用社区服务器：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[EasyTier 组网折腾记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/EasyTier折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/EasyTier折腾记录.html"/>
+        <updated>2026-06-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[想用 EasyTier 做异地组网，电脑和手机之间互相访问，跑 Moonlight 串流。之前折腾了好几个竞品，最后才选了 EasyTier。]]></summary>
+        <content type="html"><![CDATA[想用 EasyTier 做异地组网，电脑和手机之间互相访问，跑 Moonlight 串流。之前折腾了好几个竞品，最后才选了 EasyTier。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[moonlight-host 开发结论]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/moonlight-host-结论.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/moonlight-host-结论.html"/>
+        <updated>2026-06-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[moonlight-host.exe — 10.5 MB，单文件，无外部 DLL 依赖]]></summary>
+        <content type="html"><![CDATA[moonlight-host.exe — 10.5 MB，单文件，无外部 DLL 依赖]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 开发 Harness 设计]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/AI开发框架共识与Harness设计.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/AI开发框架共识与Harness设计.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Harness 是套在 AI 脖子上的缰绳+验证器，解决“AI 写的东西怎么保证没错”。]]></summary>
+        <content type="html"><![CDATA[Harness 是套在 AI 脖子上的缰绳+验证器，解决“AI 写的东西怎么保证没错”。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Moonlight 一天落地大纲]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-一天落地大纲.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-一天落地大纲.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期：2026-06-27]]></summary>
+        <content type="html"><![CDATA[日期：2026-06-27]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Moonlight 交接文档（最新）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-交接文档-最新.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-交接文档-最新.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[已执行且与旧稿不一致的事实（以仓库为准）：]]></summary>
+        <content type="html"><![CDATA[已执行且与旧稿不一致的事实（以仓库为准）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Moonlight 先砍登录 改动说明]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-先砍登录-改动说明.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-先砍登录-改动说明.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[HomeSense Moonlight 先砍登录 改动说明]]></summary>
+        <content type="html"><![CDATA[HomeSense Moonlight 先砍登录 改动说明]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Moonlight 转接文档（2026-06-27）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-转接文档-2026-06-27.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-转接文档-2026-06-27.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[结论（体积）：本地 14.3MB vs 官方 36.8MB 不等于编译失败；target（MSVC vs GNU）+ release 链接/strip 策略不同。交接文档验收是 >10MB 且非 285KB mock——当前 streamer 达标。]]></summary>
+        <content type="html"><![CDATA[结论（体积）：本地 14.3MB vs 官方 36.8MB 不等于编译失败；target（MSVC vs GNU）+ release 链接/strip 策略不同。交接文档验收是 >10MB 且非 285KB mock——当前 streamer 达标。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense 子进程架构定调 & Moonlight 接续备忘]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-子进程架构与Moonlight接续.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-子进程架构与Moonlight接续.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期：2026-06-27]]></summary>
+        <content type="html"><![CDATA[日期：2026-06-27]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Moonlight 自研源码分析]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Moonlight自研源码分析.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Moonlight自研源码分析.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[moonlight-web-stream 不是一个单体程序，而是三层：]]></summary>
+        <content type="html"><![CDATA[moonlight-web-stream 不是一个单体程序，而是三层：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Windows 幽灵端口占用：HNS 如何无声地偷走你的端口]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Windows幽灵端口占用：HNS如何无声偷走你的端口.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Windows幽灵端口占用：HNS如何无声偷走你的端口.html"/>
+        <updated>2026-06-27T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[事情发生在调试一个本地 Python 代理服务（deepseek-web-agent）时。用 uvicorn 启动 FastAPI 服务，绑定 127.0.0.1:48391，结果报错：]]></summary>
+        <content type="html"><![CDATA[事情发生在调试一个本地 Python 代理服务（deepseek-web-agent）时。用 uvicorn 启动 FastAPI 服务，绑定 127.0.0.1:48391，结果报错：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 编程工具的 Shell 行为分析]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/AI 编程工具 Shell 行为分析.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/AI 编程工具 Shell 行为分析.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Claude Code 特殊：在 Windows 上永远用 bash，不用 PowerShell。]]></summary>
+        <content type="html"><![CDATA[Claude Code 特殊：在 Windows 上永远用 bash，不用 PowerShell。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[AI 编程 Agent 工具定义对比分析：Claude Code、OpenCode、Pi、Codex]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/AI编程Agent工具定义对比分析.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/AI编程Agent工具定义对比分析.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在开发 AI 编程代理（Agent）的过程中，工具定义（Tool Definition）是连接模型与执行环境的核心桥梁。不同的 Agent 框架对工具的定义方式各不相同，这给跨平台兼容性带来了挑战。]]></summary>
+        <content type="html"><![CDATA[在开发 AI 编程代理（Agent）的过程中，工具定义（Tool Definition）是连接模型与执行环境的核心桥梁。不同的 Agent 框架对工具的定义方式各不相同，这给跨平台兼容性带来了挑战。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Docker 数据丢失事故报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Docker 数据丢失事故报告.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Docker 数据丢失事故报告.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026-06-26]]></summary>
+        <content type="html"><![CDATA[2026-06-26]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Docker 目录迁移踩坑记录：符号链接的致命陷阱]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Docker 目录迁移踩坑记录：符号链接的致命陷阱.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Docker 目录迁移踩坑记录：符号链接的致命陷阱.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[想把 Docker Desktop 从 C 盘迁移到 D:\devtools\Docker，统一管理所有开发工具。目标结构：]]></summary>
+        <content type="html"><![CDATA[想把 Docker Desktop 从 C 盘迁移到 D:\devtools\Docker，统一管理所有开发工具。目标结构：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MSYS2 是什么，要不要装？]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/MSYS2 是什么，要不要装？.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/MSYS2 是什么，要不要装？.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[MSYS2 = Windows 上的迷你 Linux 环境，提供 bash、包管理器、gcc 编译器等 Unix 工具。]]></summary>
+        <content type="html"><![CDATA[MSYS2 = Windows 上的迷你 Linux 环境，提供 bash、包管理器、gcc 编译器等 Unix 工具。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[P2P 组记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/P2P组网选型与折腾记录.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/P2P组网选型与折腾记录.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[注册门槛 | GitHub/Google OAuth | 邮箱+密码（仅房主） | 无需注册 |]]></summary>
+        <content type="html"><![CDATA[注册门槛 | GitHub/Google OAuth | 邮箱+密码（仅房主） | 无需注册 |]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mybilibili 微服务基础设施恢复报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili 微服务基础设施恢复报告.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili 微服务基础设施恢复报告.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[2026-06-26]]></summary>
+        <content type="html"><![CDATA[2026-06-26]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[DeepSeek Web Agent Proxy - 工具调用解析修复记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/proxy-tool-call-fix.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/proxy-tool-call-fix.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[OpenCode 通过 cc-switch → proxy → Qwen 后端发送工具调用请求时，模型输出了正确的工具调用文本（如 工具 Write\nfilepath="..."\ncontent="..."），但 OpenCode 报错：]]></summary>
+        <content type="html"><![CDATA[OpenCode 通过 cc-switch → proxy → Qwen 后端发送工具调用请求时，模型输出了正确的工具调用文本（如 工具 Write\nfilepath="..."\ncontent="..."），但 OpenCode 报错：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense 开发工具链迁移 - 交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/开发工具链迁移交接文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/开发工具链迁移交接文档.html"/>
+        <updated>2026-06-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[User 环境变量：]]></summary>
+        <content type="html"><![CDATA[User 环境变量：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense 串流 & 网盘重构方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-AList-重构方案.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-AList-重构方案.html"/>
+        <updated>2026-06-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[HomeSense 是一个智能家居中枢系统，当前有两个外部依赖以 sidecar（子进程 exe）方式运行：]]></summary>
+        <content type="html"><![CDATA[HomeSense 是一个智能家居中枢系统，当前有两个外部依赖以 sidecar（子进程 exe）方式运行：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[开发工具链整理方案]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/开发工具链整理方案.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/开发工具链整理方案.html"/>
+        <updated>2026-06-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[﻿# 开发工具链 & SDK 全面审计 + 整理方案]]></summary>
+        <content type="html"><![CDATA[﻿# 开发工具链 & SDK 全面审计 + 整理方案]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[工具调用卡点复盘：心形 C 语言程序案例]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/工具调用卡点复盘-心形程序案例.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/工具调用卡点复盘-心形程序案例.html"/>
+        <updated>2026-06-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期：2026-06-20]]></summary>
+        <content type="html"><![CDATA[日期：2026-06-20]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio v2 近期交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense近期交接文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense近期交接文档.html"/>
+        <updated>2026-06-18T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[日期：2026-06-18]]></summary>
+        <content type="html"><![CDATA[日期：2026-06-18]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[CC Switch 显示错误模型名的排查与解决]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/ccswitch-model-name-bug.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/ccswitch-model-name-bug.html"/>
+        <updated>2026-06-14T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[我用 CC Switch + 自建代理（DeepSeek Web Agent Proxy）给 Claude Code 做中转，代理后端是通义千问（Qwen）。代理本身没问题 — 响应里每个 SSE chunk 都返回 "model": "qwen3.7-max"，但 CC Swi…]]></summary>
+        <content type="html"><![CDATA[我用 CC Switch + 自建代理（DeepSeek Web Agent Proxy）给 Claude Code 做中转，代理后端是通义千问（Qwen）。代理本身没问题 — 响应里每个 SSE chunk 都返回 "model": "qwen3.7-max"，但 CC Swi…]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mybilibili-live-obs 交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-live-obs-handoff-2026-06-13.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-live-obs-handoff-2026-06-13.html"/>
+        <updated>2026-06-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[放弃在 Streamlabs Desktop 上持续砍商业化代码 的修补路线。]]></summary>
+        <content type="html"><![CDATA[放弃在 Streamlabs Desktop 上持续砍商业化代码 的修补路线。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Harness 工程宣言]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Harness工程宣言.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Harness工程宣言.html"/>
+        <updated>2026-06-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[是的，这个项目是 Harness。]]></summary>
+        <content type="html"><![CDATA[是的，这个项目是 Harness。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense JARVIS — 架构讨论笔记]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-JARVIS-架构讨论.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-JARVIS-架构讨论.html"/>
+        <updated>2026-06-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[自用的智能家居自动化系统，形态为 NAS / 服务器，不是 SaaS，不是移动 App。]]></summary>
+        <content type="html"><![CDATA[自用的智能家居自动化系统，形态为 NAS / 服务器，不是 SaaS，不是移动 App。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mybilibili-live-desktop OBS 端启动问题交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-live-desktop-OBS启动问题交接.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-live-desktop-OBS启动问题交接.html"/>
+        <updated>2026-06-12T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[生成时间：2026-06-12]]></summary>
+        <content type="html"><![CDATA[生成时间：2026-06-12]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mybilibili-cloud 项目背景与未来方向交接]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-project-background-future-handoff-2026-06-11.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-project-background-future-handoff-2026-06-11.html"/>
+        <updated>2026-06-11T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[mybilibili-cloud 是一个仿 B 站的视频平台学习项目，目标不是只做一个静态页面，而是把“用户端、移动端、后台管理、投稿审核、播放、弹幕、评论、搜索推荐、直播、AI、对象存储、消息队列、微服务治理”等能力尽量串成一个能实际运行和演示的完整系统。]]></summary>
+        <content type="html"><![CDATA[mybilibili-cloud 是一个仿 B 站的视频平台学习项目，目标不是只做一个静态页面，而是把“用户端、移动端、后台管理、投稿审核、播放、弹幕、评论、搜索推荐、直播、AI、对象存储、消息队列、微服务治理”等能力尽量串成一个能实际运行和演示的完整系统。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[A 卡在 Windows Docker 下做 FFmpeg GPU 转码为什么这么难？]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/CSDN-AMD-Docker-FFmpeg-GPU.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/CSDN-AMD-Docker-FFmpeg-GPU.html"/>
+        <updated>2026-06-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[我最近在做一个类 B 站的视频系统，后端服务里有一条视频处理流水线：]]></summary>
+        <content type="html"><![CDATA[我最近在做一个类 B 站的视频系统，后端服务里有一条视频处理流水线：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hermes — Agent Loop 交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/handover-agent-loop.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/handover-agent-loop.html"/>
+        <updated>2026-06-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[构建一套 CC ↔ Codex 对证循环 基础设施，使两个独立 TUI agent 能通过 STATUS.md 协作，git commit 事件驱动，n8n 路由通知，simple-inject.ps1 完成窗口注入。Hermes 只做开头规划和结尾归档，不介入循环内部。]]></summary>
+        <content type="html"><![CDATA[构建一套 CC ↔ Codex 对证循环 基础设施，使两个独立 TUI agent 能通过 STATUS.md 协作，git commit 事件驱动，n8n 路由通知，simple-inject.ps1 完成窗口注入。Hermes 只做开头规划和结尾归档，不介入循环内部。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio v2 终端与设备控制台重构交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/终端开发交接文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/终端开发交接文档.html"/>
+        <updated>2026-06-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[本文件总结了当前终端重构的进展、核心设计思路、技术架构及后续接班开发计划。]]></summary>
+        <content type="html"><![CDATA[本文件总结了当前终端重构的进展、核心设计思路、技术架构及后续接班开发计划。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Docker Desktop 打不开容器了？Windows 上 `\\.\pipe\dockerDesktopEngine` ENOENT 的完整排查与修复]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/docker-desktop-pipe-enoent-fix.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/docker-desktop-pipe-enoent-fix.html"/>
+        <updated>2026-06-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[今天下午我在本机跑 new-api（Docker 容器，端口 3000），突然 docker compose 报了一个看起来很吓人的错：]]></summary>
+        <content type="html"><![CDATA[今天下午我在本机跑 new-api（Docker 容器，端口 3000），突然 docker compose 报了一个看起来很吓人的错：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ccswitch "应用 &lt;agent&gt; 配置" 写入策略是"整段追加",导致 YAML duplicate 键报错]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/hermes-ccswitch-config-bug-复盘.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/hermes-ccswitch-config-bug-复盘.html"/>
+        <updated>2026-06-07T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[启动 &lt;agent&gt; 时报:]]></summary>
+        <content type="html"><![CDATA[启动 &lt;agent&gt; 时报:]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense-Studio v2 交接文档 — 2026-06-06]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Studio-v2-HANDOFF-2026-06-06.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Studio-v2-HANDOFF-2026-06-06.html"/>
+        <updated>2026-06-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[当前开发服务已重启过：]]></summary>
+        <content type="html"><![CDATA[当前开发服务已重启过：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[微服务合并重构：从十几个服务收敛到六个服务的实践思考]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/微服务合并重构：从十几个服务收敛到六个服务的实践思考.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/微服务合并重构：从十几个服务收敛到六个服务的实践思考.html"/>
+        <updated>2026-06-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[很多人第一次做微服务项目时，很容易陷入一个误区：服务拆得越多，架构就越高级。]]></summary>
+        <content type="html"><![CDATA[很多人第一次做微服务项目时，很容易陷入一个误区：服务拆得越多，架构就越高级。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[阿里微服务体系与 Kubernetes：不是不能一起用，而是职责容易重叠]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/阿里微服务体系与Kubernetes：不是不能一起用，而是职责容易重叠.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/阿里微服务体系与Kubernetes：不是不能一起用，而是职责容易重叠.html"/>
+        <updated>2026-06-06T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[很多 Java 微服务项目都会采用一套典型的阿里微服务体系：Spring Cloud Alibaba、Nacos、Sentinel、RocketMQ、Seata，再加上网关、Feign、注册发现、配置中心、限流熔断等组件。]]></summary>
+        <content type="html"><![CDATA[很多 Java 微服务项目都会采用一套典型的阿里微服务体系：Spring Cloud Alibaba、Nacos、Sentinel、RocketMQ、Seata，再加上网关、Feign、注册发现、配置中心、限流熔断等组件。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense-Stdio 转交文档 - 2026-06-05]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Stdio-HANDOFF-2026-06-05.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Stdio-HANDOFF-2026-06-05.html"/>
+        <updated>2026-06-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[当前项目已经不适合作为继续堆功能的主线代码库。]]></summary>
+        <content type="html"><![CDATA[当前项目已经不适合作为继续堆功能的主线代码库。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense-Studio v2 交接文档 — 2026-06-05]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Studio-v2-HANDOFF-2026-06-05.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Studio-v2-HANDOFF-2026-06-05.html"/>
+        <updated>2026-06-05T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[apps/web/src/mock-server.ts：]]></summary>
+        <content type="html"><![CDATA[apps/web/src/mock-server.ts：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mybilibili-studio-web 交接文档（AI-to-AI）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/mybilibili-studio-web-handoff.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/mybilibili-studio-web-handoff.html"/>
+        <updated>2026-06-04T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[mybilibili-studio-web 是 mybilibili-cloud 中的独立前端项目。]]></summary>
+        <content type="html"><![CDATA[mybilibili-studio-web 是 mybilibili-cloud 中的独立前端项目。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[开发者如何清理和迁移 C 盘堆积的垃圾：一次回收 30GB+ 的实战记录]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/开发者如何清理和迁移C盘堆积的垃圾.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/开发者如何清理和迁移C盘堆积的垃圾.html"/>
+        <updated>2026-06-03T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[很多开发者都会遇到一个问题：电脑用着用着，C 盘突然爆红。]]></summary>
+        <content type="html"><![CDATA[很多开发者都会遇到一个问题：电脑用着用着，C 盘突然爆红。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Java老兵转型TypeScript：为什么我写惯Java觉得TS项目跟屎一样难受]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Java老兵转型TypeScript：为什么我写惯Java觉得TS项目跟屎一样难受.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Java老兵转型TypeScript：为什么我写惯Java觉得TS项目跟屎一样难受.html"/>
+        <updated>2026-06-02T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[我写了五年 Java。Spring Boot + Maven + MyBatis + JUnit 一把梭，团队里 50 个微服务井水不犯河水。新人入职第一天就能上手，因为结构是被工具强制约束的。]]></summary>
+        <content type="html"><![CDATA[我写了五年 Java。Spring Boot + Maven + MyBatis + JUnit 一把梭，团队里 50 个微服务井水不犯河水。新人入职第一天就能上手，因为结构是被工具强制约束的。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Windows 终端注入技术攻坚]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Windows终端注入技术攻坚.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Windows终端注入技术攻坚.html"/>
+        <updated>2026-05-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[在多 Agent 对证循环中，路由层需要把指令注入到 CC / Codex 的终端窗口。]]></summary>
+        <content type="html"><![CDATA[在多 Agent 对证循环中，路由层需要把指令注入到 CC / Codex 的终端窗口。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[路由层选型与事件驱动设计]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/路由层选型与事件驱动设计.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/路由层选型与事件驱动设计.html"/>
+        <updated>2026-05-28T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[最早的路由层是一个自建 Python HTTP 服务：]]></summary>
+        <content type="html"><![CDATA[最早的路由层是一个自建 Python HTTP 服务：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Skills 体系与 Agent 协议设计]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/Skills体系与Agent协议设计.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/Skills体系与Agent协议设计.html"/>
+        <updated>2026-05-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[最开始在 project-archive 包中设计了 5 个 skill，构成完整的 Agent 协作体系：]]></summary>
+        <content type="html"><![CDATA[最开始在 project-archive 包中设计了 5 个 skill，构成完整的 Agent 协作体系：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[归档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/docs-archive.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/docs-archive.html"/>
+        <updated>2026-05-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[满足以下任一条件时触发：]]></summary>
+        <content type="html"><![CDATA[满足以下任一条件时触发：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[多 Agent 对证循环架构通览]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/对证循环架构通览.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/对证循环架构通览.html"/>
+        <updated>2026-05-26T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[对证循环（Concordance Loop） 是一种 peer-review 式的多 Agent 协作模式。三个角色各司其职：]]></summary>
+        <content type="html"><![CDATA[对证循环（Concordance Loop） 是一种 peer-review 式的多 Agent 协作模式。三个角色各司其职：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[{项目名} · 当前状态]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/STATUS更新规则-系统提示词.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/STATUS更新规则-系统提示词.html"/>
+        <updated>2026-05-25T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[项目根目录有 docs/STATUS.md，这是多 agent 共享的当前状态文件。]]></summary>
+        <content type="html"><![CDATA[项目根目录有 docs/STATUS.md，这是多 agent 共享的当前状态文件。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Samsung PM981a (MZVLB512HBJQ-000L2) NVMe SUBNQN 错误调查报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/SAMSUNG_PM981a_SUBNQN_Error_Investigation.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/SAMSUNG_PM981a_SUBNQN_Error_Investigation.html"/>
+        <updated>2026-05-08T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[固件不合规：Samsung PM981a 固件 (3L1QEXF7) 未实现强制性的 SUBNQN (Subsystem NVMe Qualified Name) 字段。]]></summary>
+        <content type="html"><![CDATA[固件不合规：Samsung PM981a 固件 (3L1QEXF7) 未实现强制性的 SUBNQN (Subsystem NVMe Qualified Name) 字段。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio · Codex 接管提示词]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_CODEX-HANDOVER-2026-05-23.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_CODEX-HANDOVER-2026-05-23.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这是一个面向求职展示的智能家居 Studio 演示系统。核心场景：在浏览器里管理小米设备、发送红外按键、ADB 操控手机/电视。不是生产级产品。]]></summary>
+        <content type="html"><![CDATA[这是一个面向求职展示的智能家居 Studio 演示系统。核心场景：在浏览器里管理小米设备、发送红外按键、ADB 操控手机/电视。不是生产级产品。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio · 项目转交（2026-05-22）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_HANDOVER-2026-05-22.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_HANDOVER-2026-05-22.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这是面向找工作的演示系统。不是生产级产品，不是学术探索。目标是：做一个能拿给面试官看、能讲得出设计思路、能现场跑得动的演示系统。]]></summary>
+        <content type="html"><![CDATA[这是面向找工作的演示系统。不是生产级产品，不是学术探索。目标是：做一个能拿给面试官看、能讲得出设计思路、能现场跑得动的演示系统。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio · 交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_HANDOVER.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_HANDOVER.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[详细精神记录在 C:\Users\a1\.claude\projects\D--files-HomeSense-Stdio\memory\projectintent.md]]></summary>
+        <content type="html"><![CDATA[详细精神记录在 C:\Users\a1\.claude\projects\D--files-HomeSense-Stdio\memory\projectintent.md]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[启动]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_HomeSense-HANDOVER.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_HomeSense-HANDOVER.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[﻿# HomeSense Studio · Claude Code 转交文档]]></summary>
+        <content type="html"><![CDATA[﻿# HomeSense Studio · Claude Code 转交文档]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio · 小米登录链路交接文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_MI-LOGIN-HANDOVER-2026-05-17.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_MI-LOGIN-HANDOVER-2026-05-17.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这份文档只聚焦一件事：]]></summary>
+        <content type="html"><![CDATA[这份文档只聚焦一件事：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3 新项目 Stdio 架构旧文档 2026 04 29至05 22 PROJECT STATUS 2026 05 04]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_PROJECT-STATUS-2026-05-04.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_PROJECT-STATUS-2026-05-04.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[﻿# HomeSense Studio · 项目进度文档]]></summary>
+        <content type="html"><![CDATA[﻿# HomeSense Studio · 项目进度文档]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio · 架构理解报告]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_architecture-understanding-2026-05-19.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_architecture-understanding-2026-05-19.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[三个支柱叠加才是完整：]]></summary>
+        <content type="html"><![CDATA[三个支柱叠加才是完整：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ExecutorGateway 架构说明]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_executor-gateway-architecture-zh.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_executor-gateway-architecture-zh.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[HomeSense Studio 的 Workflow 不应该直接耦合某一个 CLI、某一个设备协议，或者某一个外部 Agent。]]></summary>
+        <content type="html"><![CDATA[HomeSense Studio 的 Workflow 不应该直接耦合某一个 CLI、某一个设备协议，或者某一个外部 Agent。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[3 新项目 Stdio 架构旧文档 2026 04 29至05 22 memory mi login handover doc]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_memory_mi-login-handover-doc.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_memory_mi-login-handover-doc.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[name: mi-login-handover-doc]]></summary>
+        <content type="html"><![CDATA[name: mi-login-handover-doc]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[mi-cli 主线说明]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_mi-cli-mainline-zh.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_mi-cli-mainline-zh.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[mi-cli 是 HomeSense Studio V1 的唯一米家控制核心。HA 和 hami-cli 只保留为历史参考，不再作为当前家庭娱乐演示链路的活跃依赖。]]></summary>
+        <content type="html"><![CDATA[mi-cli 是 HomeSense Studio V1 的唯一米家控制核心。HA 和 hami-cli 只保留为历史参考，不再作为当前家庭娱乐演示链路的活跃依赖。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Skill / Executor 架构说明]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_skill-executor-architecture-zh.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_skill-executor-architecture-zh.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[HomeSense Studio 里 Skill 和 Executor 是两层不同能力。]]></summary>
+        <content type="html"><![CDATA[HomeSense Studio 里 Skill 和 Executor 是两层不同能力。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Studio Plus 接管测试清单 v1]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_takeover-test-plan-v1-zh.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_takeover-test-plan-v1-zh.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这份项目代码可以要，而且建议保留。]]></summary>
+        <content type="html"><![CDATA[这份项目代码可以要，而且建议保留。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Watch Bilibili On Toshiba TV Demo]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_watch-bilibili-demo-flow-zh.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/3-新项目-Stdio-架构旧文档-2026-04-29至05-22_watch-bilibili-demo-flow-zh.html"/>
+        <updated>2026-04-29T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[这条工作流是 HomeSense Studio 的第一个家庭娱乐主线演示流。它不是单纯的“打开一个 App”，而是把用户自然意图转成可追踪、可复用、可编排的设备执行链。]]></summary>
+        <content type="html"><![CDATA[这条工作流是 HomeSense Studio 的第一个家庭娱乐主线演示流。它不是单纯的“打开一个 App”，而是把用户自然意图转成可追踪、可复用、可编排的设备执行链。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[在线学习视频社区平台微服务架构设计文档]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/微服务架构设计文档.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/微服务架构设计文档.html"/>
+        <updated>2026-03-20T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[随着互联网技术的快速发展和在线教育的普及，视频学习平台已成为高校学生和自学者获取知识的重要渠道。传统的视频学习平台存在互动性不足、内容检索困难、学习效率低下等问题。本项目旨在构建一个基于微服务架构的在线学习视频社区平台，整合视频播放、弹幕互动、智能摘要、内容搜索等功能，为用户提供…]]></summary>
+        <content type="html"><![CDATA[随着互联网技术的快速发展和在线教育的普及，视频学习平台已成为高校学生和自学者获取知识的重要渠道。传统的视频学习平台存在互动性不足、内容检索困难、学习效率低下等问题。本项目旨在构建一个基于微服务架构的在线学习视频社区平台，整合视频播放、弹幕互动、智能摘要、内容搜索等功能，为用户提供…]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense Moonlight 接续大纲（当前会话）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-接续大纲-工具恢复后.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-Moonlight-接续大纲-工具恢复后.html"/>
+        <updated>2026-02-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[成功标志：exe > 10MB（当前 285184 = mock/失败产物）。参考上游参考树 release streamer 14MB。]]></summary>
+        <content type="html"><![CDATA[成功标志：exe > 10MB（当前 285184 = mock/失败产物）。参考上游参考树 release streamer 14MB。]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[HomeSense 串流架构边界（认证 / Moonlight 子进程 / Streaming）]]></title>
+        <id>https://shennian-studio.github.io/shennianposts/HomeSense-三模块边界-串流Moonlight.html</id>
+        <link href="https://shennian-studio.github.io/shennianposts/HomeSense-三模块边界-串流Moonlight.html"/>
+        <updated>2026-02-13T00:00:00.000Z</updated>
+        <summary type="html"><![CDATA[stdout（两行）：]]></summary>
+        <content type="html"><![CDATA[stdout（两行）：]]></content>
+        <author>
+            <name>深念</name>
+            <uri>https://shennian-studio.github.io/shennian/</uri>
+        </author>
+    </entry>
+</feed>
