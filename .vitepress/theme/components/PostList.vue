@@ -4,6 +4,30 @@
       <div class="list-title-row">
         <h2 class="list-title">文章</h2>
         <span class="list-count">{{ filteredPosts.length }} 篇</span>
+
+        <!-- 视图切换：卡片 / 时间轴 -->
+        <div v-if="showViewSwitch" class="view-switch" role="tablist" aria-label="视图切换">
+          <button
+            type="button"
+            class="view-btn"
+            :class="{ active: view === 'card' }"
+            role="tab"
+            :aria-selected="view === 'card'"
+            @click="view = 'card'"
+          >
+            卡片
+          </button>
+          <button
+            type="button"
+            class="view-btn"
+            :class="{ active: view === 'timeline' }"
+            role="tab"
+            :aria-selected="view === 'timeline'"
+            @click="view = 'timeline'"
+          >
+            时间轴
+          </button>
+        </div>
       </div>
 
       <div v-if="showFilters && tagOptions.length" class="tag-filter">
@@ -28,7 +52,8 @@
       </div>
     </header>
 
-    <ul v-if="pagePosts.length" class="post-items">
+    <!-- 卡片视图 -->
+    <ul v-if="view === 'card' && pagePosts.length" class="post-items">
       <li v-for="post in pagePosts" :key="post.url" class="post-item">
         <a class="post-link" :href="withBase(post.url)">
           <div class="post-head">
@@ -45,6 +70,19 @@
         </a>
       </li>
     </ul>
+
+    <!-- 时间轴视图：按年份分组 -->
+    <div v-else-if="view === 'timeline' && yearGroups.length" class="timeline">
+      <section v-for="group in yearGroups" :key="group.year" class="timeline-year">
+        <h3 class="timeline-year-title">{{ group.year }}</h3>
+        <ol class="timeline-list">
+          <li v-for="post in group.posts" :key="post.url" class="timeline-item">
+            <time class="timeline-date" :datetime="post.date">{{ post.date }}</time>
+            <a class="timeline-link" :href="withBase(post.url)">{{ post.title }}</a>
+          </li>
+        </ol>
+      </section>
+    </div>
 
     <p v-else class="post-empty">该标签下暂时没有文章。</p>
 
@@ -113,8 +151,10 @@ const props = withDefaults(
     showFilters?: boolean
     /** 是否显示分页 */
     showPagination?: boolean
+    /** 是否显示「卡片/时间轴」视图切换（博客列表页显示，首页不显示） */
+    showViewSwitch?: boolean
   }>(),
-  { showFilters: true, showPagination: true },
+  { showFilters: true, showPagination: true, showViewSwitch: false },
 )
 
 const { theme } = useData()
@@ -123,6 +163,9 @@ const route = useRoute()
 const PAGE_SIZE = 12
 
 const allPosts = posts as Post[]
+
+/** 当前视图：'card' = 卡片列表；'timeline' = 按年份分组时间轴。 */
+const view = ref<'card' | 'timeline'>('card')
 
 const pageSize = computed(
   () => Number((theme.value as { pageSize?: number }).pageSize ?? PAGE_SIZE),
@@ -167,6 +210,7 @@ function readQuery(): void {
   activeTag.value = params.get('tag') ?? ''
   const parsed = Number.parseInt(params.get('page') ?? '1', 10)
   currentPage.value = Number.isFinite(parsed) && parsed > 0 ? parsed : 1
+  view.value = params.get('view') === 'timeline' ? 'timeline' : 'card'
 }
 
 onMounted(() => {
@@ -197,6 +241,20 @@ const tagOptions = computed(() => {
 const filteredPosts = computed(() => {
   if (!activeTag.value) return allPosts
   return allPosts.filter((post) => post.tags.includes(activeTag.value))
+})
+
+/** 时间轴视图数据：按年份分组（新→旧），组内按日期新→旧。 */
+const yearGroups = computed(() => {
+  const groups = new Map<string, Post[]>()
+  for (const post of filteredPosts.value) {
+    const year = post.date.slice(0, 4) || '未知'
+    const bucket = groups.get(year)
+    if (bucket) bucket.push(post)
+    else groups.set(year, [post])
+  }
+  return [...groups.entries()]
+    .map(([year, list]) => ({ year, posts: list }))
+    .sort((a, b) => (a.year < b.year ? 1 : -1))
 })
 
 /** 首页只取前 limit 篇；其余页面走完整的标签过滤 + 分页。 */
@@ -252,8 +310,38 @@ function goToPage(page: number): void {
 
 .list-title-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 12px;
+}
+
+.view-switch {
+  display: inline-flex;
+  margin-left: auto;
+  padding: 3px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  background: var(--vp-c-bg-soft);
+}
+
+.view-btn {
+  padding: 5px 16px;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--vp-c-text-2);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.view-btn:hover {
+  color: var(--vp-c-text-1);
+}
+
+.view-btn.active {
+  background: var(--vp-c-brand-1);
+  color: var(--vp-c-white);
 }
 
 .list-title {
@@ -465,6 +553,99 @@ function goToPage(page: number): void {
   .post-head {
     flex-direction: column;
     gap: 4px;
+  }
+}
+
+/* ===== 时间轴视图 ===== */
+.timeline {
+  margin-top: 8px;
+}
+
+.timeline-year {
+  position: relative;
+  padding-left: 28px;
+}
+
+.timeline-year + .timeline-year {
+  margin-top: 28px;
+}
+
+.timeline-year::before {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 6px;
+  bottom: -6px;
+  width: 2px;
+  background: var(--vp-c-divider);
+}
+
+.timeline-year:last-child::before {
+  bottom: 0;
+}
+
+.timeline-year-title {
+  position: relative;
+  margin: 0 0 12px;
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.timeline-year-title::before {
+  content: '';
+  position: absolute;
+  left: -28px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--vp-c-brand-1);
+  box-shadow: 0 0 0 4px var(--vp-c-brand-soft);
+  transform: translateY(-50%);
+}
+
+.timeline-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.timeline-item {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 7px 0;
+}
+
+.timeline-date {
+  flex-shrink: 0;
+  width: 56px;
+  font-size: 0.8125rem;
+  color: var(--vp-c-text-3);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.timeline-link {
+  font-size: 0.9375rem;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.timeline-link:hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+@media (max-width: 640px) {
+  .view-switch {
+    margin-left: 0;
+  }
+
+  .list-title-row {
+    flex-wrap: wrap;
   }
 }
 </style>

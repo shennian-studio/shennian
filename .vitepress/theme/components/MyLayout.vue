@@ -16,10 +16,10 @@
       <HomeHero v-if="isHome" />
     </template>
 
-    <!-- 首页：最近文章；博客列表页：完整列表 + 分页 -->
+    <!-- 首页：最近文章；博客列表页：完整列表 + 分页 + 视图切换 -->
     <template #home-features-after>
       <PostList v-if="isHome" :limit="6" :show-filters="false" :show-pagination="false" />
-      <PostList v-else />
+      <PostList v-else show-view-switch />
     </template>
   </Layout>
 </template>

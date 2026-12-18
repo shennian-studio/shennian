@@ -84,7 +84,6 @@ export default defineConfigWithTheme<BlogThemeConfig>({
     nav: [
       { text: '首页', link: '/' },
       { text: '文章', link: '/blogs/' },
-      { text: '归档', link: '/archives.html' },
       { text: '关于', link: '/about.html' },
     ],
     sidebar: [],
