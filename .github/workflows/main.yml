@@ -1,6 +1,4 @@
 on:
-  push:
-    branches: [master]
   pull_request:
   workflow_dispatch:
 
@@ -13,20 +11,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: pnpm/action-setup@v4
-        with:
-          version: 12.29.0
-
       - uses: actions/setup-node@v4
         with:
           node-version: '24.14.0'
-          cache: pnpm
+          cache: npm
 
       - name: Install Dependencies
-        run: pnpm install --frozen-lockfile
+        run: npm ci
 
       - name: Typecheck
-        run: pnpm run typecheck
+        run: npm run typecheck
 
       - name: Build
-        run: pnpm run build
+        run: npm run build
