@@ -7,7 +7,7 @@
 #
 # 前置要求:
 #   1. GitHub 仓库开启 Pages: Settings → Pages → Source 选 "Deploy from a branch" → gh-pages
-#   2. gh 已登录 (gh auth login) 或 git 已配置凭据
+#   2. SSH 已配置 (ssh -T git@github.com 认证成功)
 set -e
 cd "$(dirname "$0")"
 
@@ -27,7 +27,7 @@ git init -q
 git checkout -q -b gh-pages
 git add -A
 git commit -qm "Deploy $(date +'%Y-%m-%d %H:%M')"
-git push -q -f "https://github.com/${REPO}.git" gh-pages
+git push -q -f "git@github.com:${REPO}.git" gh-pages
 cd / && rm -rf "$TMP_DIR"
 
 echo "✅ 完成: ${SITE_URL}"
