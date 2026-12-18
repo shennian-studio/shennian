@@ -320,6 +320,7 @@ function goToPage(page: number): void {
 .list-title-row {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 12px;
 }
 
