@@ -4,30 +4,6 @@
       <div class="list-title-row">
         <h2 class="list-title">文章</h2>
         <span class="list-count">{{ filteredPosts.length }} 篇</span>
-
-        <!-- 视图切换：卡片 / 时间轴 -->
-        <div v-if="showViewSwitch" class="view-switch" role="tablist" aria-label="视图切换">
-          <button
-            type="button"
-            class="view-btn"
-            :class="{ active: view === 'card' }"
-            role="tab"
-            :aria-selected="view === 'card'"
-            @click="view = 'card'"
-          >
-            卡片
-          </button>
-          <button
-            type="button"
-            class="view-btn"
-            :class="{ active: view === 'timeline' }"
-            role="tab"
-            :aria-selected="view === 'timeline'"
-            @click="view = 'timeline'"
-          >
-            时间轴
-          </button>
-        </div>
       </div>
 
       <div v-if="showFilters && tagOptions.length" class="tag-filter">
@@ -52,88 +28,104 @@
       </div>
     </header>
 
-    <!-- 卡片视图 -->
-    <ul v-if="view === 'card' && pagePosts.length" class="post-items">
-      <li v-for="post in pagePosts" :key="post.url" class="post-item">
-        <a class="post-link" :href="withBase(post.url)">
-          <div class="post-head">
-            <h3 class="post-title">{{ post.title }}</h3>
-            <time class="post-date" :datetime="post.date">{{ post.date }}</time>
-          </div>
-
-          <p v-if="post.description" class="post-description">{{ post.description }}</p>
-
-          <div class="post-foot">
-            <span v-if="post.readingTime" class="post-meta">约 {{ post.readingTime }} 分钟</span>
-            <span v-for="tag in post.tags" :key="tag" class="post-tag">{{ tag }}</span>
-          </div>
-        </a>
-      </li>
-    </ul>
-
-    <!-- 时间轴视图：按年份分组 -->
-    <div v-else-if="view === 'timeline' && yearGroups.length" class="timeline">
-      <section v-for="group in yearGroups" :key="group.year" class="timeline-year">
-        <h3 class="timeline-year-title">{{ group.year }}</h3>
-        <ol class="timeline-list">
-          <li v-for="post in group.posts" :key="post.url" class="timeline-item">
-            <time class="timeline-date" :datetime="post.date">{{ post.date }}</time>
-            <a class="timeline-link" :href="withBase(post.url)">{{ post.title }}</a>
-          </li>
-        </ol>
-      </section>
-    </div>
-
-    <p v-else class="post-empty">该标签下暂时没有文章。</p>
-
-    <nav v-if="showPagination && totalPages > 1" class="pagination" aria-label="分页">
-      <a
-        v-if="currentPage > 1"
-        class="page-link"
-        :href="pageHref(currentPage - 1)"
-        @click.prevent="goToPage(currentPage - 1)"
-      >
-        上一页
-      </a>
-      <span v-else class="page-link disabled">上一页</span>
-
-      <template v-for="(item, index) in pageItems" :key="index">
-        <span v-if="item === '…'" class="page-ellipsis">…</span>
-        <a
-          v-else
-          class="page-link page-number"
-          :class="{ active: item === currentPage }"
-          :href="pageHref(item)"
-          @click.prevent="goToPage(item)"
+    <!-- 双栏布局：左侧年份时间轴 + 右侧卡片列表 -->
+    <div class="list-body">
+      <!-- 年份侧边时间轴 -->
+      <aside v-if="showYearSidebar && yearGroups.length" class="year-sidebar" aria-label="年份时间轴">
+        <button
+          type="button"
+          class="year-item"
+          :class="{ active: activeYear === '' }"
+          @click="setYear('')"
         >
-          {{ item }}
-        </a>
-      </template>
+          <span class="year-name">全部</span>
+          <span class="year-count">{{ allPosts.length }}</span>
+        </button>
+        <button
+          v-for="group in yearGroups"
+          :key="group.year"
+          type="button"
+          class="year-item"
+          :class="{ active: activeYear === group.year }"
+          @click="setYear(group.year)"
+        >
+          <span class="year-name">{{ group.year }}</span>
+          <span class="year-count">{{ group.posts.length }}</span>
+        </button>
+      </aside>
 
-      <a
-        v-if="currentPage < totalPages"
-        class="page-link"
-        :href="pageHref(currentPage + 1)"
-        @click.prevent="goToPage(currentPage + 1)"
-      >
-        下一页
-      </a>
-      <span v-else class="page-link disabled">下一页</span>
+      <!-- 右侧：卡片列表 -->
+      <div class="card-area">
+        <ul v-if="pagePosts.length" class="post-items">
+          <li v-for="post in pagePosts" :key="post.url" class="post-item">
+            <a class="post-link" :href="withBase(post.url)">
+              <div class="post-head">
+                <h3 class="post-title">{{ post.title }}</h3>
+                <time class="post-date" :datetime="post.date">{{ post.date }}</time>
+              </div>
 
-      <span class="page-jump">
-        跳至
-        <input
-          v-model.number="jumpInput"
-          class="page-jump-input"
-          type="number"
-          min="1"
-          :max="totalPages"
-          @keyup.enter="jumpToPage()"
-          @blur="jumpInput = ''"
-        />
-        页
-      </span>
-    </nav>
+              <p v-if="post.description" class="post-description">{{ post.description }}</p>
+
+              <div class="post-foot">
+                <span v-if="post.readingTime" class="post-meta">约 {{ post.readingTime }} 分钟</span>
+                <span v-for="tag in post.tags" :key="tag" class="post-tag">{{ tag }}</span>
+              </div>
+            </a>
+          </li>
+        </ul>
+
+        <p v-else class="post-empty">该条件下暂时没有文章。</p>
+
+        <nav v-if="showPagination && totalPages > 1" class="pagination" aria-label="分页">
+          <a
+            v-if="currentPage > 1"
+            class="page-link"
+            :href="pageHref(currentPage - 1)"
+            @click.prevent="goToPage(currentPage - 1)"
+          >
+            上一页
+          </a>
+          <span v-else class="page-link disabled">上一页</span>
+
+          <template v-for="(item, index) in pageItems" :key="index">
+            <span v-if="item === '…'" class="page-ellipsis">…</span>
+            <a
+              v-else
+              class="page-link page-number"
+              :class="{ active: item === currentPage }"
+              :href="pageHref(item)"
+              @click.prevent="goToPage(item)"
+            >
+              {{ item }}
+            </a>
+          </template>
+
+          <a
+            v-if="currentPage < totalPages"
+            class="page-link"
+            :href="pageHref(currentPage + 1)"
+            @click.prevent="goToPage(currentPage + 1)"
+          >
+            下一页
+          </a>
+          <span v-else class="page-link disabled">下一页</span>
+
+          <span class="page-jump">
+            跳至
+            <input
+              v-model.number="jumpInput"
+              class="page-jump-input"
+              type="number"
+              min="1"
+              :max="totalPages"
+              @keyup.enter="jumpToPage()"
+              @blur="jumpInput = ''"
+            />
+            页
+          </span>
+        </nav>
+      </div>
+    </div>
   </div>
 </template>
 
@@ -151,10 +143,10 @@ const props = withDefaults(
     showFilters?: boolean
     /** 是否显示分页 */
     showPagination?: boolean
-    /** 是否显示「卡片/时间轴」视图切换（博客列表页显示，首页不显示） */
-    showViewSwitch?: boolean
+    /** 是否显示年份侧边时间轴（博客列表页显示，首页不显示） */
+    showYearSidebar?: boolean
   }>(),
-  { showFilters: true, showPagination: true, showViewSwitch: false },
+  { showFilters: true, showPagination: true, showYearSidebar: false },
 )
 
 const { theme } = useData()
@@ -164,15 +156,14 @@ const PAGE_SIZE = 12
 
 const allPosts = posts as Post[]
 
-/** 当前视图：'card' = 卡片列表；'timeline' = 按年份分组时间轴。 */
-const view = ref<'card' | 'timeline'>('card')
-
 const pageSize = computed(
   () => Number((theme.value as { pageSize?: number }).pageSize ?? PAGE_SIZE),
 )
 
 /** 当前激活的标签，来自 URL 查询参数 ?tag=xxx。 */
 const activeTag = ref('')
+/** 当前激活的年份，来自 URL 查询参数 ?year=xxx（'' = 全部）。 */
+const activeYear = ref('')
 /** 当前页码，来自 URL 查询参数 ?page=N。 */
 const currentPage = ref(1)
 /** 跳页输入框的值。 */
@@ -208,9 +199,22 @@ function jumpToPage(): void {
 function readQuery(): void {
   const params = new URLSearchParams(window.location.search)
   activeTag.value = params.get('tag') ?? ''
+  activeYear.value = params.get('year') ?? ''
   const parsed = Number.parseInt(params.get('page') ?? '1', 10)
   currentPage.value = Number.isFinite(parsed) && parsed > 0 ? parsed : 1
-  view.value = params.get('view') === 'timeline' ? 'timeline' : 'card'
+}
+
+/** 选择年份（'' = 全部），重置页码。 */
+function setYear(year: string): void {
+  activeYear.value = year
+  currentPage.value = 1
+  const params = new URLSearchParams(window.location.search)
+  if (year) params.set('year', year)
+  else params.delete('year')
+  params.delete('page')
+  const qs = params.toString()
+  const base = route.path
+  window.history.replaceState({}, '', qs ? `${base}?${qs}` : base)
 }
 
 onMounted(() => {
@@ -239,14 +243,17 @@ const tagOptions = computed(() => {
 })
 
 const filteredPosts = computed(() => {
-  if (!activeTag.value) return allPosts
-  return allPosts.filter((post) => post.tags.includes(activeTag.value))
+  return allPosts.filter((post) => {
+    if (activeTag.value && !post.tags.includes(activeTag.value)) return false
+    if (activeYear.value && post.date.slice(0, 4) !== activeYear.value) return false
+    return true
+  })
 })
 
-/** 时间轴视图数据：按年份分组（新→旧），组内按日期新→旧。 */
+/** 侧边栏年份分组：基于全部文章（新→旧），不受标签/年份筛选影响。 */
 const yearGroups = computed(() => {
   const groups = new Map<string, Post[]>()
-  for (const post of filteredPosts.value) {
+  for (const post of allPosts) {
     const year = post.date.slice(0, 4) || '未知'
     const bucket = groups.get(year)
     if (bucket) bucket.push(post)
@@ -314,34 +321,87 @@ function goToPage(page: number): void {
   gap: 12px;
 }
 
-.view-switch {
-  display: inline-flex;
-  margin-left: auto;
-  padding: 3px;
+.list-body {
+  display: flex;
+  align-items: flex-start;
+  gap: 32px;
+}
+
+/* 年份侧边时间轴 */
+.year-sidebar {
+  flex-shrink: 0;
+  width: 148px;
+  position: sticky;
+  top: 88px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px;
   border: 1px solid var(--vp-c-divider);
-  border-radius: 999px;
+  border-radius: var(--shen-radius);
   background: var(--vp-c-bg-soft);
 }
 
-.view-btn {
-  padding: 5px 16px;
+.year-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 7px 10px;
   border: none;
-  border-radius: 999px;
+  border-radius: 8px;
   background: transparent;
-  color: var(--vp-c-text-2);
-  font-size: 0.8125rem;
-  font-weight: 500;
   cursor: pointer;
+  font-family: inherit;
   transition: background-color 0.2s, color 0.2s;
 }
 
-.view-btn:hover {
-  color: var(--vp-c-text-1);
+.year-item:hover {
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
 }
 
-.view-btn.active {
+.year-item.active {
   background: var(--vp-c-brand-1);
   color: var(--vp-c-white);
+}
+
+.year-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.year-count {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* 右侧卡片区 */
+.card-area {
+  flex: 1;
+  min-width: 0;
+}
+
+@media (max-width: 768px) {
+  .list-body {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .year-sidebar {
+    width: 100%;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .year-item {
+    width: auto;
+  }
 }
 
 .list-title {
@@ -556,94 +616,7 @@ function goToPage(page: number): void {
   }
 }
 
-/* ===== 时间轴视图 ===== */
-.timeline {
-  margin-top: 8px;
-}
-
-.timeline-year {
-  position: relative;
-  padding-left: 28px;
-}
-
-.timeline-year + .timeline-year {
-  margin-top: 28px;
-}
-
-.timeline-year::before {
-  content: '';
-  position: absolute;
-  left: 7px;
-  top: 6px;
-  bottom: -6px;
-  width: 2px;
-  background: var(--vp-c-divider);
-}
-
-.timeline-year:last-child::before {
-  bottom: 0;
-}
-
-.timeline-year-title {
-  position: relative;
-  margin: 0 0 12px;
-  font-size: 1.125rem;
-  font-weight: 700;
-  color: var(--vp-c-text-1);
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-}
-
-.timeline-year-title::before {
-  content: '';
-  position: absolute;
-  left: -28px;
-  top: 50%;
-  width: 12px;
-  height: 12px;
-  border-radius: 50%;
-  background: var(--vp-c-brand-1);
-  box-shadow: 0 0 0 4px var(--vp-c-brand-soft);
-  transform: translateY(-50%);
-}
-
-.timeline-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.timeline-item {
-  display: flex;
-  align-items: baseline;
-  gap: 16px;
-  padding: 7px 0;
-}
-
-.timeline-date {
-  flex-shrink: 0;
-  width: 56px;
-  font-size: 0.8125rem;
-  color: var(--vp-c-text-3);
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-}
-
-.timeline-link {
-  font-size: 0.9375rem;
-  color: var(--vp-c-text-1);
-  text-decoration: none;
-  transition: color 0.2s;
-}
-
-.timeline-link:hover {
-  color: var(--vp-c-brand-1);
-  text-decoration: none;
-}
-
 @media (max-width: 640px) {
-  .view-switch {
-    margin-left: 0;
-  }
-
   .list-title-row {
     flex-wrap: wrap;
   }
