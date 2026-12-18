@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <!-- 深念品牌图标：显示器 + 像素光标，呼应头像的绿色机器人 -->
+  <!-- 外框显示器 -->
+  <rect x="6" y="8" width="36" height="26" rx="4" fill="none" stroke="#0f766e" stroke-width="3"/>
+  <!-- 屏幕内容：青绿渐变底 + 白色像素光标 -->
+  <rect x="10" y="12" width="28" height="18" rx="2" fill="#14b8a6"/>
+  <rect x="16" y="16" width="6" height="6" rx="1.5" fill="#ffffff"/>
+  <rect x="26" y="16" width="6" height="6" rx="1.5" fill="#99f6e4"/>
+  <rect x="16" y="24" width="6" height="3" rx="1.5" fill="#99f6e4"/>
+  <rect x="26" y="24" width="6" height="3" rx="1.5" fill="#ffffff"/>
+  <!-- 显示器底座 -->
+  <rect x="18" y="36" width="12" height="3" rx="1.5" fill="#0f766e"/>
+  <rect x="14" y="39" width="20" height="3" rx="1.5" fill="#0f766e"/>
+</svg>

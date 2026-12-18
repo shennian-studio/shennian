@@ -28,8 +28,8 @@ const FEED_OPTIONS: FeedOptions = {
     atom: `${SITE_URL}/feed.atom`,
   },
   author: AUTHOR,
-  image: `${SITE_URL}/horse.svg`,
-  favicon: `${SITE_URL}/horse.svg`,
+  image: `${SITE_URL}/logo.svg`,
+  favicon: `${SITE_URL}/logo.svg`,
 }
 
 /** 把文章的绝对站内路径拼成完整 URL。 */
