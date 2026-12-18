@@ -1,6 +1,8 @@
 ---
 title: 'Android 系统裁剪与优化'
 date: 2026-07-26
+description: "本文档详细记录了 ZTE B860AV1.1-T2 机顶盒 Android 系统的裁剪过程，包括 APK 删除、服务禁用、系统优化等技术。"
+tags: ["Python", "Linux", "Android", "内核", "网络"]
 ---
 
 # Android 系统裁剪与优化

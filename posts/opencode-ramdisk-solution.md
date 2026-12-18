@@ -1,6 +1,8 @@
 ---
 title: 'OpenCode + R: RAM 盘 最终解决方案'
 date: 2026-07-12
+description: "opencode.exe 是用 Bun 打包的独立可执行文件。Bun 在 Windows 上编译独立 exe 时，会将 bunfs（Bun 虚拟文件系统）的根路径硬编码为 B:/BUN/root/。这是 Bun 的设计决策 —— Windows 上需要一个驱动器字母来挂载虚拟文件…"
+tags: ["TypeScript", "Linux", "AI", "网络"]
 ---
 
 # OpenCode + R: RAM 盘 最终解决方案

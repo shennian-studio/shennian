@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 无状态与高并发设计'
 date: 2026-07-31
+description: "在弱设备（盒子/手机）组成的集群上，实现："
+tags: ["数据库", "Redis", "消息队列", "前端", "部署"]
 ---
 
 # MyBilibili 无状态与高并发设计

@@ -1,6 +1,8 @@
 ---
 title: 'Watch Bilibili On Toshiba TV Demo'
 date: 2026-04-29
+description: "这条工作流是 HomeSense Studio 的第一个家庭娱乐主线演示流。它不是单纯的“打开一个 App”，而是把用户自然意图转成可追踪、可复用、可编排的设备执行链。"
+tags: ["Android", "Agent"]
 ---
 
 # Watch Bilibili On Toshiba TV Demo

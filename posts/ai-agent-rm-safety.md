@@ -1,6 +1,8 @@
 ---
 title: 'AI Agent 时代运维安全：rm 防误删方案对比'
 date: 2026-07-29
+description: "AI 编程 Agent（OpenCode、Claude Code、Cursor、Codex 等）拥有 bash 执行权限。"
+tags: ["Python", "Linux", "ARM", "AI", "Agent"]
 ---
 
 # AI Agent 时代运维安全：rm 防误删方案对比

@@ -1,6 +1,8 @@
 ---
 title: '华为 WAS-AL00 微信数据库提取失败总结'
 date: 2026-08-12
+description: "通过临时 root (temproot) 提取微信聊天数据库 EnMicroMsg.db，规避解锁 BL 清数据的风险。"
+tags: ["Linux", "Android", "内核", "ARM", "数据库"]
 ---
 
 # 华为 WAS-AL00 微信数据库提取失败总结

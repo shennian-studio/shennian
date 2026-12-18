@@ -1,6 +1,8 @@
 ---
 title: 'Windows 再见'
 date: 2026-07-12
+description: "一块 SSD、一个系统盘、一个只想好好写代码的人。"
+tags: ["Linux"]
 ---
 
 # Windows 再见

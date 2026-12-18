@@ -1,115 +1,250 @@
 <template>
-  <div class="about-page">
-    <div class="about-content">
-      <div class="about-avatar">
-        <img src="/avator.png" alt="深念" />
+  <div class="about">
+    <div class="about-card">
+      <img class="about-avatar" src="/avator.png" width="104" height="104" alt="深念" />
+
+      <h1 class="about-name">{{ siteName }}</h1>
+      <p class="about-bio">{{ tagline }}</p>
+
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-value">{{ postCount }}</span>
+          <span class="stat-label">篇文章</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">{{ tagCount }}</span>
+          <span class="stat-label">个标签</span>
+        </div>
       </div>
-      <h1 class="about-name">深念</h1>
-      <p class="about-bio"></p>
-      <div class="about-desc">
-        <p></p>
+
+      <div v-if="socialLinks.length" class="about-links">
+        <a
+          v-for="link in socialLinks"
+          :key="link.link"
+          class="about-link"
+          :href="link.link"
+          :aria-label="link.ariaLabel"
+          target="_blank"
+          rel="noreferrer"
+        >
+          {{ link.ariaLabel }}
+        </a>
       </div>
     </div>
+
+    <section class="about-section">
+      <h2 class="section-title">关于这个博客</h2>
+      <p class="section-text">
+        这里主要记录我在后端服务、系统运维、容器化部署和 AI 工具链上的实践过程。
+        内容以真实项目遇到的问题为主：怎么定位、怎么修复、踩了哪些坑、以及最后沉淀下来的结论。
+      </p>
+      <p class="section-text">
+        文章大多来自真实项目，所以更偏工程记录而不是教程。如果某篇对你有帮助，欢迎在评论区交流。
+      </p>
+    </section>
+
+    <section class="about-section">
+      <h2 class="section-title">技术栈</h2>
+      <ul class="stack-list">
+        <li v-for="item in stack" :key="item.name" class="stack-item">
+          <span class="stack-name">{{ item.name }}</span>
+          <span class="stack-desc">{{ item.desc }}</span>
+        </li>
+      </ul>
+    </section>
   </div>
 </template>
 
-<style scoped>
-.about-page {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: calc(100vh - var(--vp-nav-height, 64px) - 80px);
-  padding: 40px 24px;
+<script lang="ts" setup>
+import { computed } from 'vue'
+import { useData } from 'vitepress'
+import { posts } from '../usePosts'
+import type { Post } from '../types'
+
+interface SocialLink {
+  link: string
+  ariaLabel?: string
 }
 
-.about-content {
-  max-width: 580px;
-  width: 100%;
+const { theme } = useData()
+
+const siteName = computed(() => (theme.value as { siteName?: string }).siteName ?? '深念')
+const tagline = computed(
+  () =>
+    (theme.value as { tagline?: string }).tagline ??
+    '记录工程实践、系统设计与踩坑过程。',
+)
+
+const socialLinks = computed<SocialLink[]>(
+  () => ((theme.value as { socialLinks?: SocialLink[] }).socialLinks ?? []) as SocialLink[],
+)
+
+const allPosts = posts as Post[]
+
+const postCount = computed(() => allPosts.length)
+
+const tagCount = computed(() => {
+  const tags = new Set<string>()
+  for (const post of allPosts) {
+    for (const tag of post.tags) tags.add(tag)
+  }
+  return tags.size
+})
+
+const stack = [
+  { name: 'Go', desc: '后端服务、网关与 CLI 工具' },
+  { name: 'Vue 3 + VitePress', desc: '博客前端与内容站点' },
+  { name: 'Docker / k3s', desc: '容器化与集群部署' },
+  { name: 'AI 工具链', desc: 'Agent、MCP 与本地模型' },
+]
+</script>
+
+<style scoped>
+.about {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+.about-card {
+  padding: 36px 28px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 18px;
+  background: var(--vp-c-bg-soft);
   text-align: center;
 }
 
 .about-avatar {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 24px;
-}
-
-.about-avatar img {
-  width: 135px;
-  height: 135px;
+  width: 104px;
+  height: 104px;
   border-radius: 50%;
-  border: 5px solid var(--vp-avator-border);
-}
-
-@keyframes avator-transform {
-  from { transform: rotate(0); }
-  to { transform: rotate(360deg); }
-}
-.about-avatar img:hover {
-  animation: 5s linear 0s infinite avator-transform;
+  border: 3px solid var(--vp-c-brand-1);
+  object-fit: cover;
 }
 
 .about-name {
-  font-size: 2.2em;
+  margin: 18px 0 8px;
+  font-size: 1.875rem;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--vp-c-text-1);
-  margin: 0 0 8px;
-  line-height: 1.2;
 }
 
 .about-bio {
-  font-size: 1.1em;
+  margin: 0 auto;
+  max-width: 420px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
   color: var(--vp-c-text-2);
-  margin: 0 0 28px;
-  font-weight: 500;
 }
 
-.about-desc {
-  text-align: left;
-  font-size: 0.95em;
+.about-stats {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.stat-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: var(--vp-c-text-3);
+}
+
+.about-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+.about-link {
+  padding: 5px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 999px;
+  font-size: 0.8125rem;
   color: var(--vp-c-text-2);
-  line-height: 1.9;
+  text-decoration: none;
+  transition: border-color 0.2s, color 0.2s;
 }
 
-.about-desc p {
-  margin: 0 0 16px;
+.about-link:hover {
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
 }
 
-.about-desc p:last-child {
-  margin-bottom: 0;
+.about-section {
+  margin-top: 40px;
 }
 
-.highlight {
-  color: var(--vp-c-text-1);
+.section-title {
+  margin: 0 0 12px;
+  font-size: 1.125rem;
   font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: var(--vp-c-brand);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
-}
-
-.highlight-link {
   color: var(--vp-c-text-1);
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: var(--vp-c-brand);
-  text-decoration-thickness: 2px;
-  text-underline-offset: 3px;
-  transition: color 0.2s;
 }
 
-.highlight-link:hover {
-  color: var(--vp-c-brand);
+.section-text {
+  margin: 0 0 12px;
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: var(--vp-c-text-2);
+}
+
+.stack-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.stack-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  background: var(--vp-c-bg-soft);
+}
+
+.stack-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--vp-c-text-1);
+}
+
+.stack-desc {
+  font-size: 0.8125rem;
+  color: var(--vp-c-text-3);
+  text-align: right;
 }
 
 @media (max-width: 640px) {
-  .about-name {
-    font-size: 1.8em;
+  .stack-item {
+    flex-direction: column;
+    gap: 2px;
   }
-  .about-page {
-    padding: 32px 20px;
-    padding-bottom:80px;
+
+  .stack-desc {
+    text-align: left;
   }
 }
 </style>

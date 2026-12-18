@@ -1,6 +1,8 @@
 ---
 title: 'Extract WeChat & QQ Chat Records (Windows)'
 date: 2026-05-03
+description: "name: extract-wechat-records"
+tags: ["Python", "Linux", "数据库", "gRPC", "网络"]
 ---
 
 ---

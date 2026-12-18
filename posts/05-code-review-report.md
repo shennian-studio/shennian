@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 代码审查报告'
 date: 2026-07-31
+description: "位置： 多个服务直接注入 RocketMQTemplate"
+tags: ["Java", "Redis", "消息队列", "gRPC", "后端服务"]
 ---
 
 # MyBilibili 代码审查报告

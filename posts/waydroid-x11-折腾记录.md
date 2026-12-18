@@ -1,6 +1,8 @@
 ---
 title: 'Waydroid X11 兼容性折腾记录'
 date: 2026-08-21
+description: "Cage 是专门为 Waydroid 设计的轻量全屏合成器："
+tags: ["Linux"]
 ---
 
 # Waydroid X11 兼容性折腾记录

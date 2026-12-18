@@ -1,6 +1,8 @@
 ---
 title: 'fnOS 内核 Bug 补丁实验记录'
 date: 2026-09-01
+description: "2026-09-01（第二轮）"
+tags: ["Linux", "内核", "Kubernetes", "Redis", "后端服务"]
 ---
 
 # fnOS 内核 Bug 补丁实验记录

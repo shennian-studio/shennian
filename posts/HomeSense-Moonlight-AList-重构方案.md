@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense 串流 & 网盘重构方案'
 date: 2026-06-25
+description: "HomeSense 是一个智能家居中枢系统，当前有两个外部依赖以 sidecar（子进程 exe）方式运行："
+tags: ["TypeScript", "Linux", "后端服务", "前端", "Agent"]
 ---
 
 # HomeSense 串流 & 网盘重构方案

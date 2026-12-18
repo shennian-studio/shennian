@@ -1,6 +1,8 @@
 ---
 title: 'MSYS2 是什么，要不要装？'
 date: 2026-06-26
+description: "MSYS2 = Windows 上的迷你 Linux 环境，提供 bash、包管理器、gcc 编译器等 Unix 工具。"
+tags: ["Python", "Linux", "内核", "前端"]
 ---
 
 # MSYS2 是什么，要不要装？

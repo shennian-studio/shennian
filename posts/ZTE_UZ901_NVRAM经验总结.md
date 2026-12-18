@@ -1,6 +1,8 @@
 ---
 title: 'ZTE UZ901 热点 NVRAM 经验总结'
 date: 2026-07-01
+description: "zteufi 守护进程管理这套机制。开机流程："
+tags: ["Android", "踩坑"]
 ---
 
 # ZTE UZ901 热点 NVRAM 经验总结

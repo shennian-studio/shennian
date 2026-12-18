@@ -1,6 +1,8 @@
 ---
 title: 'Makefile vs `go run`：Go 构建通配符的对比'
 date: 2026-08-16
+description: "用 Makefile。 它是 Go 行业的既定标准——Kubernetes、Docker、Prometheus、Hugo、etcd 等主流项目全部使用，而 go run 仅适合临时、一次性运行。"
+tags: ["Go", "Linux", "Docker", "Kubernetes", "部署"]
 ---
 
 # Makefile vs `go run`：Go 构建通配符的对比

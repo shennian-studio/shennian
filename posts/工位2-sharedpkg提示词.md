@@ -1,6 +1,8 @@
 ---
 title: '工位 2 提示词 — shared/pkg：abstraction 全量补齐 + auth/repository 提升'
 date: 2026-09-17
+description: "你在 /home/a1/mybilibili 仓库，负责提升 shared/pkg（module mybilibili/pkg，go 1.26.5）的测试覆盖率。"
+tags: ["Go", "Redis", "消息队列", "gRPC", "测试"]
 ---
 
 # 工位 2 提示词 — shared/pkg：abstraction 全量补齐 + auth/repository 提升

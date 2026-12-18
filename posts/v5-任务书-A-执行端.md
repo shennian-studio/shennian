@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense v5 — 执行端开发任务书（A 线）'
 date: 2026-09-01
+description: "把 v5/backend/cmd/executor 从\"只有 executorinfo 的空壳\"，做成一个封闭式能力仓库 MCP server——它跑在用户的 termux / 盒子上，承接云端下发的\"能力调用\"并本地执行，严禁裸 shell 权限。"
+tags: ["Go", "Android", "数据库", "后端服务", "Agent"]
 ---
 
 # HomeSense v5 — 执行端开发任务书（A 线）

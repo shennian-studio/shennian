@@ -1,6 +1,8 @@
 ---
 title: 'YL_MF601SL_D / UFI103_CT 移动物联网卡（IMSI 46024）4G 数据调试总结'
 date: 2026-08-30
+description: "修复 APN 后，日志出现："
+tags: ["Linux", "Android", "内核", "数据库"]
 ---
 
 # YL_MF601SL_D / UFI103_CT 移动物联网卡（IMSI 46024）4G 数据调试总结

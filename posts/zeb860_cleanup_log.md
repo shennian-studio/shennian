@@ -1,6 +1,8 @@
 ---
 title: 'ZTE B860AV1.1-T2 工作记录'
 date: 2026-07-27
+description: "工作站 /home/a1/ 被 ZTE 盒子的文件污染（1970年1月1日时间戳），是之前 adb push/rootfs 操作时意外带入的。"
+tags: ["Linux", "Android", "内核"]
 ---
 
 # ZTE B860AV1.1-T2 工作记录

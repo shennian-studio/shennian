@@ -1,6 +1,8 @@
 ---
 title: 'P2P 组记录'
 date: 2026-06-26
+description: "注册门槛 | GitHub/Google OAuth | 邮箱+密码（仅房主） | 无需注册 |"
+tags: ["Android", "数据库", "后端服务", "部署", "网络"]
 ---
 
 # P2P 组记录

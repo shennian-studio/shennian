@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense 串流架构边界（认证 / Moonlight 子进程 / Streaming）'
 date: 2026-02-13
+description: "stdout（两行）："
+tags: ["TypeScript", "Linux", "后端服务", "前端", "可观测性"]
 ---
 
 # HomeSense 串流架构边界（认证 / Moonlight 子进程 / Streaming）

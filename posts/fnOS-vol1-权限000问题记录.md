@@ -1,6 +1,8 @@
 ---
 title: 'fnOS `/vol1` 权限被锁 000 事件记录'
 date: 2026-08-30
+description: "官方技术团队定位（飞牛私有云论坛）："
+tags: ["Linux", "内核", "Docker", "Kubernetes", "部署"]
 ---
 
 # fnOS `/vol1` 权限被锁 000 事件记录

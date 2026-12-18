@@ -1,6 +1,8 @@
 ---
 title: '并发嵌入建库教程 —— 多 Worker 实战'
 date: 2026-07-10
+description: "本文档记录如何用 1 个本地 GPU worker + 3 个云端 API worker 并发跑嵌入，快速构建 SQLite-vec 向量库。"
+tags: ["Python", "数据库", "后端服务", "可观测性", "AI"]
 ---
 
 # 并发嵌入建库教程 —— 多 Worker 实战

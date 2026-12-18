@@ -1,6 +1,8 @@
 ---
 title: '3 新项目 Stdio 架构旧文档 2026 04 29至05 22 memory mi login handover doc'
 date: 2026-04-29
+description: "name: mi-login-handover-doc"
+tags: ["Python", "前端", "网络"]
 ---
 
 ---

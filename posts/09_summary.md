@@ -1,6 +1,8 @@
 ---
 title: '总结：ZTE B860AV1.1-T2 改造成果'
 date: 2026-07-25
+description: "通过 /system/etc/install-recovery.sh 钩子，开机自动："
+tags: ["Linux", "Android", "内核"]
 ---
 
 # 总结：ZTE B860AV1.1-T2 改造成果

@@ -1,6 +1,8 @@
 ---
 title: 'iOS 模拟器在无 Metal 显卡环境下的可行性研究报告'
 date: 2026-09-08
+description: "macOS 对显卡的支持取决于驱动是否原生集成:"
+tags: ["Linux", "网络"]
 ---
 
 # iOS 模拟器在无 Metal 显卡环境下的可行性研究报告

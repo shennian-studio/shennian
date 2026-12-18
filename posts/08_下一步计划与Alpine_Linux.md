@@ -1,6 +1,8 @@
 ---
 title: '阶段八：下一步计划与 Alpine Linux'
 date: 2026-07-26
+description: "Alpine 优势："
+tags: ["Python", "Linux", "Android", "内核", "ARM"]
 ---
 
 # 阶段八：下一步计划与 Alpine Linux

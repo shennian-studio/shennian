@@ -1,6 +1,8 @@
 ---
 title: 'Lenovo XiaoXinAir 14 — 性能模式切换记录'
 date: 2026-09-01
+description: "支持三种性能模式切换，通过 ACPI platformprofile 控制："
+tags: ["Linux", "内核", "网络"]
 ---
 
 # Lenovo XiaoXinAir 14 — 性能模式切换记录

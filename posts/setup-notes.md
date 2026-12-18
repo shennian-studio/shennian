@@ -1,6 +1,8 @@
 ---
 title: 'Lenovo Lucienne (5500U) 单 GPU 直通记录'
 date: 2026-07-19
+description: "IOMMU Group 5 包含全部 9 个设备（需整体直通）:"
+tags: ["Linux", "内核", "网络"]
 ---
 
 # Lenovo Lucienne (5500U) 单 GPU 直通记录

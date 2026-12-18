@@ -1,6 +1,8 @@
 ---
 title: '抖音网页 xdg-open 弹窗问题排查与修复文档'
 date: 2026-09-06
+description: "在 Edge / Chrome 浏览器中访问抖音网页（https://www.douyin.com）时，"
+tags: ["Linux", "后端服务", "踩坑"]
 ---
 
 # 抖音网页 xdg-open 弹窗问题排查与修复文档

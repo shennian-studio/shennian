@@ -1,6 +1,8 @@
 ---
 title: '阶段六：init.rc 钩子与启动流程'
 date: 2026-07-26
+description: "启动时机：on boot → classstart core"
+tags: ["Linux", "Android", "内核", "后端服务", "可观测性"]
 ---
 
 # 阶段六：init.rc 钩子与启动流程

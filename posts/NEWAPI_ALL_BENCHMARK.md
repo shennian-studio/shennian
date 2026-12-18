@@ -1,6 +1,8 @@
 ---
 title: 'NewAPI 全平台性能压测报告'
 date: 2026-08-10
+description: "CM201-2（Hi3798MV300 4×A53 @ 1.5GHz）和 HaiNaSi（4×A53 @ 1.5GHz）的 CPU 完全相同，但 CM201-2 峰值 497/s（20t）比 HaiNaSi 的 566/s（50t）低约 15%。"
+tags: ["Linux", "Android", "内核", "ARM", "数据库"]
 ---
 
 # NewAPI 全平台性能压测报告

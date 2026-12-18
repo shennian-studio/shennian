@@ -4,8 +4,11 @@
 set -e
 cd "$(dirname "$0")"
 
+SITE_URL="https://shennian.pages.dev/"
+VITEPRESS_BASE="/"
+
 echo "🔨 构建中..."
-npx vitepress build
+SITE_URL="${SITE_URL}" VITEPRESS_BASE="${VITEPRESS_BASE}" pnpm run build
 
 echo "🚀 部署到 Cloudflare Pages (shennian)..."
 wrangler pages deploy .vitepress/dist --project-name=shennian --branch=main --commit-dirty=true

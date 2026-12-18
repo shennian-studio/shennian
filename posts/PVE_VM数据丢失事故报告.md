@@ -1,6 +1,8 @@
 ---
 title: 'PVE VM 数据丢失事故报告'
 date: 2026-09-03
+description: "PVE 的 qm destroy 命令默认行为："
+tags: ["Linux", "AI", "踩坑"]
 ---
 
 # PVE VM 数据丢失事故报告

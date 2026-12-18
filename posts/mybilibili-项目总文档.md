@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 项目总文档（交接 · 审计 · 源码级对齐）'
 date: 2026-08-13
+description: "本项目始于一个仿 B 站（哔哩哔哩）视频平台的完整实现。最初采用 Spring Cloud 微服务架构（mybilibili-cloud，Java 17 + Spring Boot 3.2 + Spring Cloud 2023），包含 12 个后端模块、3 套前端，覆盖视频投稿…"
+tags: ["Go", "Java", "TypeScript", "Vue", "Linux"]
 ---
 
 # MyBilibili 项目总文档（交接 · 审计 · 源码级对齐）

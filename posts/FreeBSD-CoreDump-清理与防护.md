@@ -1,6 +1,8 @@
 ---
 title: 'FreeBSD Core Dump 清理与禁用笔记'
 date: 2026-09-07
+description: "GNOME 桌面里的浏览器（Epiphany）突然打不开，系统检查后一切正常（无进程阻塞、无僵尸进程），但磁盘空间被大量占用。"
+tags: ["Linux", "网络"]
 ---
 
 # FreeBSD Core Dump 清理与禁用笔记

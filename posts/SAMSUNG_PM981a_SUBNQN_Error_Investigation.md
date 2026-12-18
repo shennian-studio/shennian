@@ -1,6 +1,8 @@
 ---
 title: 'Samsung PM981a (MZVLB512HBJQ-000L2) NVMe SUBNQN 错误调查报告'
 date: 2026-05-08
+description: "固件不合规：Samsung PM981a 固件 (3L1QEXF7) 未实现强制性的 SUBNQN (Subsystem NVMe Qualified Name) 字段。"
+tags: ["Linux", "内核", "可观测性"]
 ---
 
 # Samsung PM981a (MZVLB512HBJQ-000L2) NVMe SUBNQN 错误调查报告

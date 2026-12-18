@@ -1,6 +1,8 @@
 ---
 title: 'ZTE Boot Image 逆向工程'
 date: 2026-07-26
+description: "本文档详细记录了 ZTE B860AV1.1-T2 机顶盒 boot.img 的逆向分析过程，包括 ZTE 特有格式解析、ARM64 内核分析、以及内核补丁技术。"
+tags: ["Python", "Linux", "Android", "内核", "ARM"]
 ---
 
 # ZTE Boot Image 逆向工程

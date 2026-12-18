@@ -1,6 +1,8 @@
 ---
 title: 'CC Switch 显示错误模型名的排查与解决'
 date: 2026-06-14
+description: "我用 CC Switch + 自建代理（DeepSeek Web Agent Proxy）给 Claude Code 做中转，代理后端是通义千问（Qwen）。代理本身没问题 — 响应里每个 SSE chunk 都返回 \"model\": \"qwen3.7-max\"，但 CC Swi…"
+tags: ["数据库", "AI", "Agent", "网络", "踩坑"]
 ---
 
 # CC Switch 显示错误模型名的排查与解决

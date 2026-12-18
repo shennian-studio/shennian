@@ -1,6 +1,8 @@
 ---
 title: 'Android 手机跑 Linux 服务折腾记录'
 date: 2026-06-28
+description: "public.easytier.top / public.easytier.cn DNS 解析失败，改用社区服务器："
+tags: ["Linux", "Android", "内核", "ARM", "Docker"]
 ---
 
 # Android 手机跑 Linux 服务折腾记录

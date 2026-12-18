@@ -1,6 +1,8 @@
 ---
 title: 'ccswitch "应用 &lt;agent&gt; 配置" 写入策略是"整段追加",导致 YAML duplicate 键报错'
 date: 2026-06-07
+description: "启动 &lt;agent&gt; 时报:"
+tags: ["Linux", "数据库", "部署", "AI", "Agent"]
 ---
 
 # ccswitch "应用 &lt;agent&gt; 配置" 写入策略是"整段追加",导致 YAML duplicate 键报错

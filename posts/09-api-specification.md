@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili API 规范（v1.0）'
 date: 2026-07-31
+description: "写操作支持幂等（防止重复提交）："
+tags: ["Redis", "gRPC", "后端服务", "可观测性", "AI"]
 ---
 
 # MyBilibili API 规范（v1.0）

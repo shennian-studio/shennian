@@ -1,6 +1,8 @@
 ---
 title: 'Skill / Executor 架构说明'
 date: 2026-04-29
+description: "HomeSense Studio 里 Skill 和 Executor 是两层不同能力。"
+tags: ["Android", "数据库", "前端", "AI", "Agent"]
 ---
 
 # Skill / Executor 架构说明

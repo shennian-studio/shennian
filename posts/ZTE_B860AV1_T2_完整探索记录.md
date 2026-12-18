@@ -1,6 +1,8 @@
 ---
 title: 'ZTE B860AV1.1-T2 完整探索记录'
 date: 2026-07-26
+description: "退出 screen：Ctrl+A → K → Y"
+tags: ["Python", "Linux", "Android", "内核", "ARM"]
 ---
 
 # ZTE B860AV1.1-T2 完整探索记录

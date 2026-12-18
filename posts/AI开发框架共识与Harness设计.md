@@ -1,6 +1,8 @@
 ---
 title: 'AI 开发 Harness 设计'
 date: 2026-06-27
+description: "Harness 是套在 AI 脖子上的缰绳+验证器，解决“AI 写的东西怎么保证没错”。"
+tags: ["数据库", "AI", "Agent", "网络"]
 ---
 
 # AI 开发 Harness 设计

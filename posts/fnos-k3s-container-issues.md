@@ -1,6 +1,8 @@
 ---
 title: 'fnOS 内核 Bug 导致 k3s 容器问题分析报告'
 date: 2026-09-01
+description: "2026-09-01"
+tags: ["Linux", "内核", "Kubernetes", "数据库", "Redis"]
 ---
 
 # fnOS 内核 Bug 导致 k3s 容器问题分析报告

@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Moonlight 一天落地大纲'
 date: 2026-06-27
+description: "日期：2026-06-27"
+tags: ["Python", "TypeScript", "Linux", "后端服务"]
 ---
 
 # HomeSense Moonlight 一天落地大纲

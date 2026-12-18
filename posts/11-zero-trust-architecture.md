@@ -1,6 +1,8 @@
 ---
 title: '微服务安全架构：零信任与网关职责分离'
 date: 2026-08-05
+description: "原 Java gateway 承担了过多职责："
+tags: ["Java", "Kubernetes", "数据库", "Redis", "消息队列"]
 ---
 
 # 微服务安全架构：零信任与网关职责分离

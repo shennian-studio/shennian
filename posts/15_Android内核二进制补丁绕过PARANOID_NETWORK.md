@@ -1,6 +1,8 @@
 ---
 title: 'Android 内核二进制补丁：绕过 CONFIG_ANDROID_PARANOID_NETWORK'
 date: 2026-07-30
+description: "ZTE B860AV1.1-T2 (ZX296716) 的 Android 4.4.2 内核启用了 CONFIGANDROIDPARANOIDNETWORK，强制检查进程 GID："
+tags: ["Python", "Linux", "Android", "内核", "ARM"]
 ---
 
 # Android 内核二进制补丁：绕过 CONFIG_ANDROID_PARANOID_NETWORK

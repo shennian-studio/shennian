@@ -1,6 +1,7 @@
 ---
-title: 古诗词
+title: 摘录
 layout: doc
+outline: false
 ---
 
 > 德玛西亚，人人皆可称王！

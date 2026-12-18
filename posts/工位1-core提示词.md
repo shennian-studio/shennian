@@ -1,6 +1,8 @@
 ---
 title: '工位 1 提示词 — core 模块：消灭 0% 覆盖包子包'
 date: 2026-09-17
+description: "你在 /home/a1/mybilibili 仓库，负责提升 services/core 模块（module mybilibili/core，go 1.26.5）的测试覆盖率。"
+tags: ["Go", "数据库", "gRPC", "后端服务", "测试"]
 ---
 
 # 工位 1 提示词 — core 模块：消灭 0% 覆盖包子包

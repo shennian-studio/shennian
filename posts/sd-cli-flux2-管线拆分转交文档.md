@@ -1,6 +1,8 @@
 ---
 title: 'sd-cli FLUX.2 Klein 管线拆分与缓存转交文档'
 date: 2026-07-08
+description: "目标是在 RX 590 8GB 上本地运行 FLUX.2 Klein 9B 做 NSFW 文本到图像/局部重绘（inpainting）。"
+tags: ["Python", "后端服务", "AI"]
 ---
 
 # sd-cli FLUX.2 Klein 管线拆分与缓存转交文档

@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense-Stdio 转交文档 - 2026-06-05'
 date: 2026-06-05
+description: "当前项目已经不适合作为继续堆功能的主线代码库。"
+tags: ["TypeScript", "Vue", "Android", "数据库", "后端服务"]
 ---
 
 # HomeSense-Stdio 转交文档 - 2026-06-05

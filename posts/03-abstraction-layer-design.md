@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 抽象层设计：基础设施可插拔'
 date: 2026-07-31
+description: "当前 MyBilibili 微服务版本直接依赖 Spring Cloud Alibaba 具体实现："
+tags: ["Java", "Kubernetes", "数据库", "Redis", "消息队列"]
 ---
 
 # MyBilibili 抽象层设计：基础设施可插拔

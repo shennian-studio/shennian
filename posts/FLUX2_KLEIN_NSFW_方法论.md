@@ -1,6 +1,8 @@
 ---
 title: 'FLUX.2 Klein NSFW Inpainting — 方法论'
 date: 2026-07-08
+description: "文件: stable-diffusion.cpp, common.h, common.cpp, stable-diffusion.h"
+tags: ["AI"]
 ---
 
 # FLUX.2 Klein NSFW Inpainting — 方法论

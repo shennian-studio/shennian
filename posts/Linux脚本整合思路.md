@@ -1,6 +1,8 @@
 ---
 title: 'Linux脚本整合思路 - 从Windows转Linux的脚本折腾记录'
 date: 2026-07-23
+description: "从Windows转到Linux，最大的感受就是：Windows开箱即用，Linux要写一大堆脚本。"
+tags: ["Linux", "网络"]
 ---
 
 # Linux脚本整合思路 - 从Windows转Linux的脚本折腾记录

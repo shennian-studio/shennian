@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense JARVIS — 架构讨论笔记'
 date: 2026-06-12
+description: "自用的智能家居自动化系统，形态为 NAS / 服务器，不是 SaaS，不是移动 App。"
+tags: ["Python", "TypeScript", "Vue", "Linux", "Android"]
 ---
 
 # HomeSense JARVIS — 架构讨论笔记

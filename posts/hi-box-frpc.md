@@ -1,6 +1,8 @@
 ---
 title: 'hi-box frpc 部署记录'
 date: 2026-08-14
+description: "/etc/systemd/system/frpc.service："
+tags: ["Linux", "内核", "ARM", "部署", "网络"]
 ---
 
 # hi-box frpc 部署记录

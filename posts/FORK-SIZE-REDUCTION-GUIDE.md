@@ -1,6 +1,8 @@
 ---
 title: 'Fork 仓库瘦身指南：从 90MB 到 11MB'
 date: 2026-08-12
+description: "目标：从当前 tree 中移除不需要的文件"
+tags: ["Python", "Linux", "后端服务", "网络"]
 ---
 
 # Fork 仓库瘦身指南：从 90MB 到 11MB

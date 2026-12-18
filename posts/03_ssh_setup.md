@@ -1,6 +1,8 @@
 ---
 title: 'SSH 服务配置'
 date: 2026-07-25
+description: "系统自带 dropbear v0.52（2012年版本），路径 /system/xbin/dropbear。"
+tags: ["Linux", "踩坑"]
 ---
 
 # SSH 服务配置

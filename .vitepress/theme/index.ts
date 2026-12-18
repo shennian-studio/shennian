@@ -1,42 +1,19 @@
-import Theme from 'vitepress/theme'
-import type { EnhanceAppContext } from 'vitepress'
-import { inBrowser } from 'vitepress'
-import { nextTick } from 'vue'
-import TwoslashFloatingVue from '@shikijs/vitepress-twoslash/client'
-import '@shikijs/vitepress-twoslash/style.css'
+import type { Theme } from 'vitepress'
+import DefaultTheme from 'vitepress/theme'
 
 import Archives from './components/Archives.vue'
 import AboutMe from './components/AboutMe.vue'
+import TagPage from './components/TagPage.vue'
 import MyLayout from './components/MyLayout.vue'
+
 import './custom.css'
 
-// Client-side mermaid rendering
-async function renderMermaid(): Promise<void> {
-  const elements = document.querySelectorAll<HTMLElement>('pre.mermaid')
-  if (elements.length === 0) return
-
-  const { default: mermaid } = await import('mermaid')
-  const isDark = document.documentElement.classList.contains('dark')
-  mermaid.initialize({
-    startOnLoad: false,
-    theme: isDark ? 'dark' : 'default',
-  })
-  await mermaid.run({ nodes: elements })
-}
-
 export default {
-  extends: Theme,
+  extends: DefaultTheme,
   Layout: MyLayout,
-  enhanceApp({ app, router }: EnhanceAppContext) {
+  enhanceApp({ app }) {
     app.component('Archives', Archives)
     app.component('AboutMe', AboutMe)
-    app.use(TwoslashFloatingVue)
-
-    if (inBrowser) {
-      router.onAfterRouteChanged = () => {
-        // Wait for DOM to update then render mermaid
-        nextTick(renderMermaid)
-      }
-    }
+    app.component('TagPage', TagPage)
   },
-}
+} satisfies Theme

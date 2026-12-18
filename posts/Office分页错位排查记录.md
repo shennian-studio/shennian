@@ -1,6 +1,8 @@
 ---
 title: 'Office 分页错位问题排查与解决记录'
 date: 2026-08-09
+description: "日期：2026-08-09"
+tags: ["Python", "Linux", "踩坑"]
 ---
 
 # Office 分页错位问题排查与解决记录

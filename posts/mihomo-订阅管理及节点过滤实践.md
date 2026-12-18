@@ -1,6 +1,8 @@
 ---
 title: 'Mihomo 订阅管理及节点过滤实践'
 date: 2026-07-22
+description: "创建 /usr/local/bin/proxy-switch，管理两套配置："
+tags: ["Linux", "内核", "ARM", "数据库", "网络"]
 ---
 
 # Mihomo 订阅管理及节点过滤实践

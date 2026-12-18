@@ -1,6 +1,8 @@
 ---
 title: '工位 3 提示词 — msg-danmaku：message 包提升 + danmaku 补洞'
 date: 2026-09-17
+description: "你在 /home/a1/mybilibili 仓库，负责提升 services/msg-danmaku（module mybilibili/msg-danmaku，go 1.26.5）的测试覆盖率。"
+tags: ["Go", "数据库", "Redis", "消息队列", "gRPC"]
 ---
 
 # 工位 3 提示词 — msg-danmaku：message 包提升 + danmaku 补洞

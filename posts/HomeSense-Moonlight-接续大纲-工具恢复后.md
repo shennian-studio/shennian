@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Moonlight 接续大纲（当前会话）'
 date: 2026-02-13
+description: "成功标志：exe > 10MB（当前 285184 = mock/失败产物）。参考上游参考树 release streamer 14MB。"
+tags: ["Python", "后端服务"]
 ---
 
 # HomeSense Moonlight 接续大纲（当前会话）

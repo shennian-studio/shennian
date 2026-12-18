@@ -1,6 +1,8 @@
 ---
 title: '为什么选精简版 Claude(结论)'
 date: 2026-08-02
+description: "电脑上原本装了官方 @anthropic-ai/claude-code(v2.1.215)。在折腾配置、cloaking、接管方案时,逐步清理掉并按\"精简优先\"选型。"
+tags: ["Python", "AI", "Agent"]
 ---
 
 # 为什么选精简版 Claude(结论)

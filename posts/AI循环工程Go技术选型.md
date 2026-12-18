@@ -1,6 +1,8 @@
 ---
 title: 'AI Loop Engineering — 技术选型文档'
 date: 2026-07-04
+description: "Loop Engineering 是一种 AI agent 工作流设计方法论。核心理念是：不再由人类手动逐轮 prompt agent，而是设计一个系统，让 agent 自行触发、循环迭代、直到达成目标。"
+tags: ["Go", "Linux", "前端", "AI", "Agent"]
 ---
 
 # AI Loop Engineering — 技术选型文档

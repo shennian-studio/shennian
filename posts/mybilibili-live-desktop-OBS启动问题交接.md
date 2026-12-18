@@ -1,6 +1,8 @@
 ---
 title: 'mybilibili-live-desktop OBS 端启动问题交接文档'
 date: 2026-06-12
+description: "生成时间：2026-06-12"
+tags: ["TypeScript", "Vue", "React", "后端服务", "网络"]
 ---
 
 # mybilibili-live-desktop OBS 端启动问题交接文档

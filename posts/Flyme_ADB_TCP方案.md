@@ -1,6 +1,8 @@
 ---
 title: 'Flyme 官方 root 开启 ADB TCP 方案'
 date: 2026-07-03
+description: "Flyme 官方 root 的 su 运行在 u:r:shell:s0 上下文，无法直接控制 adbd："
+tags: ["Android", "部署"]
 ---
 
 # Flyme 官方 root 开启 ADB TCP 方案

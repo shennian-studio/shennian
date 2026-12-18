@@ -1,6 +1,8 @@
 ---
 title: 'Opencode 手术方案'
 date: 2026-07-12
+description: "processor.ts 里每个 LLM turn 至少 2 次 updateMessage:"
+tags: ["TypeScript", "数据库", "AI", "Agent"]
 ---
 
 # Opencode 手术方案

@@ -1,6 +1,8 @@
 ---
 title: 'AI 编程工具的 Shell 行为分析'
 date: 2026-06-26
+description: "Claude Code 特殊：在 Windows 上永远用 bash，不用 PowerShell。"
+tags: ["Linux", "AI"]
 ---
 
 # AI 编程工具的 Shell 行为分析

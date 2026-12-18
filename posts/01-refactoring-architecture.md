@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 重构：职责划分与技术选型'
 date: 2026-08-05
+description: "当前 MyBilibili 微服务版本基于 Spring Cloud Alibaba 构建："
+tags: ["Go", "Java", "Linux", "Android", "ARM"]
 ---
 
 # MyBilibili 重构：职责划分与技术选型

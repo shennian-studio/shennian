@@ -1,6 +1,8 @@
 ---
 title: 'Wine 使用原生微软字体配置指南'
 date: 2026-08-10
+description: "Wine 解析 Windows 字体名时按以下优先级："
+tags: ["Linux", "部署"]
 ---
 
 # Wine 使用原生微软字体配置指南

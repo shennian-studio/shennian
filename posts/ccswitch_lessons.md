@@ -1,6 +1,8 @@
 ---
 title: 'CC-Switch + Claude/Codex 折腾教训记录'
 date: 2026-08-15
+description: "放在 /etc/systemd/system/claude-proxy-forward.service。fork 是关键参数（每个连接开子进程，互不阻塞）。"
+tags: ["Linux", "数据库", "AI", "网络"]
 ---
 
 # CC-Switch + Claude/Codex 折腾教训记录

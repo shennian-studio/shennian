@@ -1,6 +1,8 @@
 ---
 title: 'mybilibili-studio-web 交接文档（AI-to-AI）'
 date: 2026-06-04
+description: "mybilibili-studio-web 是 mybilibili-cloud 中的独立前端项目。"
+tags: ["TypeScript", "Vue", "React", "后端服务", "前端"]
 ---
 
 # mybilibili-studio-web 交接文档（AI-to-AI）

@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense-Studio v2 交接文档 — 2026-06-05'
 date: 2026-06-05
+description: "apps/web/src/mock-server.ts："
+tags: ["TypeScript", "Vue", "Linux", "Android", "数据库"]
 ---
 
 # HomeSense-Studio v2 交接文档 — 2026-06-05

@@ -1,6 +1,8 @@
 ---
 title: 'CPA Auto API 池方案总结'
 date: 2026-07-05
+description: "所有启用的 provider 的 model 统一命名为同一个名字（如 split-agent），子代理只调这个名字："
+tags: ["后端服务", "AI", "Agent"]
 ---
 
 # CPA Auto API 池方案总结

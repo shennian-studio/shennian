@@ -1,6 +1,8 @@
 ---
 title: 'Moonlight 自研源码分析'
 date: 2026-06-27
+description: "moonlight-web-stream 不是一个单体程序，而是三层："
+tags: ["TypeScript", "后端服务", "前端", "网络"]
 ---
 
 # Moonlight 自研源码分析

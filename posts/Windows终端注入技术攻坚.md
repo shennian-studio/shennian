@@ -1,6 +1,8 @@
 ---
 title: 'Windows 终端注入技术攻坚'
 date: 2026-05-28
+description: "在多 Agent 对证循环中，路由层需要把指令注入到 CC / Codex 的终端窗口。"
+tags: ["Python", "Linux", "内核", "消息队列", "后端服务"]
 ---
 
 # Windows 终端注入技术攻坚

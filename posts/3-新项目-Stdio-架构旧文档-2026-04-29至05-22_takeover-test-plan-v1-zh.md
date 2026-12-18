@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Studio Plus 接管测试清单 v1'
 date: 2026-04-29
+description: "这份项目代码可以要，而且建议保留。"
+tags: ["Python", "Vue", "Android", "数据库", "前端"]
 ---
 
 # HomeSense Studio Plus 接管测试清单 v1

@@ -1,6 +1,8 @@
 ---
 title: '骚操作还是瞎折腾？破解IDM弹窗，改路由器Hosts真的更香吗？'
 date: 2026-07-14
+description: "如果你在使用IDM（Internet Download Manager）的\"特别版\"，那么对下面这个画面一定不陌生："
+tags: ["网络"]
 ---
 
 # 骚操作还是瞎折腾？破解IDM弹窗，改路由器Hosts真的更香吗？

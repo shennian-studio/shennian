@@ -1,6 +1,8 @@
 ---
 title: 'EasyTier 组网折腾记录'
 date: 2026-06-28
+description: "想用 EasyTier 做异地组网，电脑和手机之间互相访问，跑 Moonlight 串流。之前折腾了好几个竞品，最后才选了 EasyTier。"
+tags: ["内核", "部署", "网络", "性能"]
 ---
 
 # EasyTier 组网折腾记录

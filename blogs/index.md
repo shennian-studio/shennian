@@ -1,6 +1,5 @@
 ---
 layout: home
-date: 2021-06-30
-title: Blogs
+title: 文章
 sidebar: false
 ---

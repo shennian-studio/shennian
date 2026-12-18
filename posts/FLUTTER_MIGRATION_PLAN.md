@@ -1,6 +1,8 @@
 ---
 title: 'Bilibili WAP → Flutter 全平台迁移计划'
 date: 2026-08-12
+description: "结论：用 mediakit 做全平台播放内核，弹幕/DLNA/PiP 自研。"
+tags: ["Java", "Vue", "Linux", "Android", "内核"]
 ---
 
 # Bilibili WAP → Flutter 全平台迁移计划

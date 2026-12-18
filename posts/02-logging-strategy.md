@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 日志问题与解决方案'
 date: 2026-07-29
+description: "MyBilibili 需要部署在弱设备上："
+tags: ["Linux", "Android", "后端服务", "部署", "可观测性"]
 ---
 
 # MyBilibili 日志问题与解决方案

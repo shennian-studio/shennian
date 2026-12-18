@@ -1,6 +1,8 @@
 ---
 title: 'tcpfwd — TCP 端口转发 (nostdlib ARM)'
 date: 2026-07-02
+description: "单线程、同步阻塞 poll 模型。每个连接串行处理（接受 → 转发 → 关闭 → 下一个）。"
+tags: ["Linux", "Android", "ARM", "部署", "网络"]
 ---
 
 # tcpfwd — TCP 端口转发 (nostdlib ARM)

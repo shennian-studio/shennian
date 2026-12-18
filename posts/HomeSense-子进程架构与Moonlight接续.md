@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense 子进程架构定调 & Moonlight 接续备忘'
 date: 2026-06-27
+description: "日期：2026-06-27"
+tags: ["Android", "重构"]
 ---
 
 # HomeSense 子进程架构定调 & Moonlight 接续备忘

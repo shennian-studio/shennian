@@ -1,6 +1,8 @@
 ---
 title: 'mybilibili 数据库层设计取舍'
 date: 2026-08-14
+description: "Go 的 database/sql 只提供 $1、$2 参数化查询这一种传参方式，没有 ${} 拼接的逃生门。开发者不可能写出 SQL 注入代码。"
+tags: ["Go", "Java", "数据库", "后端服务"]
 ---
 
 # mybilibili 数据库层设计取舍

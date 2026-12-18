@@ -1,6 +1,8 @@
 ---
 title: 'Windows RAM Disk — 缓存与日志重定向方案'
 date: 2026-07-12
+description: "SSD 的写入寿命有限（通常 150–600 TBW）。浏览器、IDE、工具链的缓存和日志会持续写入 C 盘，"
+tags: ["Java", "Docker", "网络"]
 ---
 
 # Windows RAM Disk — 缓存与日志重定向方案

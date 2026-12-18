@@ -1,6 +1,8 @@
 ---
 title: 'Wine 运行 HiTool 完全指南：从安装到中文字体修复'
 date: 2026-07-20
+description: "HiTool 是华为海思（Hisilicon）提供的 SoC 烧录/调试工具，仅支持 Windows。我们需要在 Linux 上通过 Wine 运行它，用于烧录 HI3798MV100 机顶盒。"
+tags: ["Java", "Linux"]
 ---
 
 # Wine 运行 HiTool 完全指南：从安装到中文字体修复

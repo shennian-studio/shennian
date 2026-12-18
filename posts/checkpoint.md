@@ -1,6 +1,8 @@
 ---
 title: 'Checkpoint: 微信 & QQ 聊天记录提取'
 date: 2026-07-04
+description: "创建时间： 2026-07-04"
+tags: ["数据库", "gRPC", "测试", "AI", "网络"]
 ---
 
 # Checkpoint: 微信 & QQ 聊天记录提取

@@ -1,6 +1,8 @@
 ---
 title: 'SSD 寿命洁癖(折腾原则与操作)'
 date: 2026-08-02
+description: "未动(可复用缓存,遵规):/.bun/install/cache、/.npm、/home/a1/tools/(原有工具)。"
+tags: ["Linux", "AI"]
 ---
 
 # SSD 寿命洁癖(折腾原则与操作)

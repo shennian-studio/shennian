@@ -1,6 +1,8 @@
 ---
 title: 'hi-box 网络性能调优记录'
 date: 2026-07-02
+description: "hi-box 运行 mihomo 代理、aria2 下载、openlist 文件服务、easytier VPN、frp 内网穿透等。"
+tags: ["Linux", "内核", "ARM", "后端服务"]
 ---
 
 # hi-box 网络性能调优记录

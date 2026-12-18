@@ -1,6 +1,8 @@
 ---
 title: 'Cloudflare Workers AI 服务记录'
 date: 2026-09-01
+description: "项目路径: /cf-whisper-worker/"
+tags: ["Python", "Linux", "后端服务", "部署", "AI"]
 ---
 
 # Cloudflare Workers AI 服务记录

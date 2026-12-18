@@ -1,6 +1,8 @@
 ---
 title: 'PVE LVM-Thin 存储 Trim/垃圾回收完整配置手册'
 date: 2026-09-08
+description: "Proxmox 的 local-lvm 是 thin-provisioned(精简配置)逻辑卷:"
+tags: ["Linux", "内核"]
 ---
 
 # PVE LVM-Thin 存储 Trim/垃圾回收完整配置手册

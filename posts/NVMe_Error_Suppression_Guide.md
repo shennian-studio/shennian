@@ -1,6 +1,8 @@
 ---
 title: 'Samsung PM981a NVMe 错误日志屏蔽方案实施记录'
 date: 2026-08-23
+description: "显示 1 ignored - 错误计数增长被 smartd 识别并忽略，不再触发邮件告警。"
+tags: ["Linux", "内核", "可观测性"]
 ---
 
 # Samsung PM981a NVMe 错误日志屏蔽方案实施记录

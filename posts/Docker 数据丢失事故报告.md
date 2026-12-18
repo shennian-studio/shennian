@@ -1,6 +1,8 @@
 ---
 title: 'Docker 数据丢失事故报告'
 date: 2026-06-26
+description: "2026-06-26"
+tags: ["Linux", "Docker", "数据库", "Redis", "消息队列"]
 ---
 
 # Docker 数据丢失事故报告

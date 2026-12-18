@@ -1,6 +1,8 @@
 ---
 title: 'Shell 脚本技巧笔记'
 date: 2026-07-30
+description: "Shell 脚本技巧笔记"
+tags: ["Linux"]
 ---
 
 # Shell 脚本技巧笔记

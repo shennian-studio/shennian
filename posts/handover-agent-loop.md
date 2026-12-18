@@ -1,6 +1,8 @@
 ---
 title: 'Hermes — Agent Loop 交接文档'
 date: 2026-06-08
+description: "构建一套 CC ↔ Codex 对证循环 基础设施，使两个独立 TUI agent 能通过 STATUS.md 协作，git commit 事件驱动，n8n 路由通知，simple-inject.ps1 完成窗口注入。Hermes 只做开头规划和结尾归档，不介入循环内部。"
+tags: ["Docker", "CI/CD", "AI", "Agent", "网络"]
 ---
 
 # Hermes — Agent Loop 交接文档

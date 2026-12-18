@@ -1,6 +1,8 @@
 ---
 title: 'mi-cli 主线说明'
 date: 2026-04-29
+description: "mi-cli 是 HomeSense Studio V1 的唯一米家控制核心。HA 和 hami-cli 只保留为历史参考，不再作为当前家庭娱乐演示链路的活跃依赖。"
+tags: ["Android", "后端服务", "前端", "AI", "Agent"]
 ---
 
 # mi-cli 主线说明

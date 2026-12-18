@@ -1,6 +1,8 @@
 ---
 title: 'moonlight-host 开发结论'
 date: 2026-06-28
+description: "moonlight-host.exe — 10.5 MB，单文件，无外部 DLL 依赖"
+tags: ["TypeScript", "Linux", "前端", "部署", "网络"]
 ---
 
 # moonlight-host 开发结论

@@ -1,6 +1,8 @@
 ---
 title: '阿里微服务体系与 Kubernetes：不是不能一起用，而是职责容易重叠'
 date: 2026-06-06
+description: "很多 Java 微服务项目都会采用一套典型的阿里微服务体系：Spring Cloud Alibaba、Nacos、Sentinel、RocketMQ、Seata，再加上网关、Feign、注册发现、配置中心、限流熔断等组件。"
+tags: ["Java", "Docker", "Kubernetes", "数据库", "Redis"]
 ---
 
 # 阿里微服务体系与 Kubernetes：不是不能一起用，而是职责容易重叠

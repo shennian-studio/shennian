@@ -1,6 +1,8 @@
 ---
 title: '启动'
 date: 2026-04-29
+description: "﻿# HomeSense Studio · Claude Code 转交文档"
+tags: ["Python", "TypeScript", "Vue", "React", "Linux"]
 ---
 
 ﻿# HomeSense Studio · Claude Code 转交文档

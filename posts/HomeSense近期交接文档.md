@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Studio v2 近期交接文档'
 date: 2026-06-18
+description: "日期：2026-06-18"
+tags: ["Python", "TypeScript", "Vue", "Linux", "Android"]
 ---
 
 # HomeSense Studio v2 近期交接文档

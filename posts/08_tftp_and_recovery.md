@@ -1,6 +1,8 @@
 ---
 title: 'TFTP 刷机与 Recovery 恢复'
 date: 2026-07-25
+description: "通过 u-boot 的 tftpboot 命令从电脑下载 boot.img 到内存，然后写入 eMMC。"
+tags: ["Python", "Linux", "内核", "踩坑"]
 ---
 
 # TFTP 刷机与 Recovery 恢复

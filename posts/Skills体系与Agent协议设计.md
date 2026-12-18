@@ -1,6 +1,8 @@
 ---
 title: 'Skills 体系与 Agent 协议设计'
 date: 2026-05-26
+description: "最开始在 project-archive 包中设计了 5 个 skill，构成完整的 Agent 协作体系："
+tags: ["Python", "AI", "Agent", "重构"]
 ---
 
 # Skills 体系与 Agent 协议设计

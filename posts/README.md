@@ -1,6 +1,8 @@
 ---
 title: 'ZTE B860AV1.1-T2 机顶盒改造项目文档'
 date: 2026-07-26
+description: "本项目将 ZTE B860AV1.1-T2 机顶盒改造为专用 Linux 服务器，通过逆向工程、内核补丁、系统裁剪等技术，实现了 Android 框架的禁用和系统资源的优化。"
+tags: ["Python", "Linux", "Android", "内核", "ARM"]
 ---
 
 # ZTE B860AV1.1-T2 机顶盒改造项目文档

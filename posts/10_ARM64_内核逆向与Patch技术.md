@@ -1,6 +1,8 @@
 ---
 title: 'ARM64 内核逆向与 Patch 技术'
 date: 2026-07-26
+description: "本文档详细介绍了 ARM64 内核的逆向分析方法和二进制补丁技术，以 ZTE B860AV1.1-T2 机顶盒为例。"
+tags: ["Python", "内核", "ARM"]
 ---
 
 # ARM64 内核逆向与 Patch 技术

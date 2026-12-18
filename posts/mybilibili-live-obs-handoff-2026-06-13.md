@@ -1,6 +1,8 @@
 ---
 title: 'mybilibili-live-obs 交接文档'
 date: 2026-06-13
+description: "放弃在 Streamlabs Desktop 上持续砍商业化代码 的修补路线。"
+tags: ["TypeScript", "Vue", "React", "Linux", "数据库"]
 ---
 
 # mybilibili-live-obs 交接文档

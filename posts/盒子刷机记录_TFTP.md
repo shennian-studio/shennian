@@ -1,6 +1,8 @@
 ---
 title: 'Hi3798MV100 机顶盒刷机记录：TFTP + HiTool 完整过程'
 date: 2026-07-20
+description: "原厂固件 1.7GB rootfs，精简后需要重新分区以获得更多可用空间。目标是砍掉不需要的分区（logo、recovery、backup），把空间全部给 rootfs。"
+tags: ["Linux", "内核", "踩坑"]
 ---
 
 # Hi3798MV100 机顶盒刷机记录：TFTP + HiTool 完整过程

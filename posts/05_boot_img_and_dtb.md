@@ -1,6 +1,8 @@
 ---
 title: 'Boot.img 结构与 DTB 修改'
 date: 2026-07-25
+description: "ZTE 自定义头 + Android 标准格式："
+tags: ["Python", "Linux", "Android", "内核", "踩坑"]
 ---
 
 # Boot.img 结构与 DTB 修改

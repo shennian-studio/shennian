@@ -1,6 +1,8 @@
 ---
 title: 'MemoryNote 第二大脑 - 交接文档'
 date: 2026-08-30
+description: "创建时间: 2025-08-30"
+tags: ["Python", "TypeScript", "Vue", "React", "Linux"]
 ---
 
 # MemoryNote 第二大脑 - 交接文档

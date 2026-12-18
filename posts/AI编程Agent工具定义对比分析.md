@@ -1,6 +1,8 @@
 ---
 title: 'AI 编程 Agent 工具定义对比分析：Claude Code、OpenCode、Pi、Codex'
 date: 2026-06-26
+description: "在开发 AI 编程代理（Agent）的过程中，工具定义（Tool Definition）是连接模型与执行环境的核心桥梁。不同的 Agent 框架对工具的定义方式各不相同，这给跨平台兼容性带来了挑战。"
+tags: ["Linux", "AI", "Agent"]
 ---
 
 # AI 编程 Agent 工具定义对比分析：Claude Code、OpenCode、Pi、Codex

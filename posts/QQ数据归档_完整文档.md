@@ -1,6 +1,8 @@
 ---
 title: 'QQ 数据库解密与聊天记录导出 — 技术文档'
 date: 2026-08-02
+description: "魅族 M5 Note 手机 QQ 数据备份，包含多个 SQLite 数据库（数百 MB 级），覆盖全部消息记录、好友列表、群组信息等。"
+tags: ["Python", "Linux", "Android", "数据库"]
 ---
 
 # QQ 数据库解密与聊天记录导出 — 技术文档

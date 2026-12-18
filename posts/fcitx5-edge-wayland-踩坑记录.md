@@ -1,6 +1,8 @@
 ---
 title: 'Fcitx5 + Edge + KDE Wayland 输入法踩坑记录'
 date: 2026-07-22
+description: "现象：Edge 打不出中文，其他 App 正常。"
+tags: ["Linux", "踩坑"]
 ---
 
 # Fcitx5 + Edge + KDE Wayland 输入法踩坑记录

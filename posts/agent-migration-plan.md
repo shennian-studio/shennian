@@ -1,6 +1,8 @@
 ---
 title: 'Agent 架构迁移计划'
 date: 2026-07-12
+description: "ccswitch DB 结构 (proxyrequestlogs):"
+tags: ["TypeScript", "Linux", "Docker", "数据库", "后端服务"]
 ---
 
 # Agent 架构迁移计划

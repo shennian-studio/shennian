@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense NLI 方向判定模型测试报告（MiniLMv2-XNLI）'
 date: 2026-09-02
+description: "为缓解 v2 混合检索的方向性硬伤（反义误报：熄灯→开灯、放大→调小），调研业界用 NLI（自然语言推理）模型做方向校准：判定 query 与候选意图是「蕴含 / 矛盾 / 中立」。"
+tags: ["Python", "ARM", "部署", "AI"]
 ---
 
 # HomeSense NLI 方向判定模型测试报告（MiniLMv2-XNLI）

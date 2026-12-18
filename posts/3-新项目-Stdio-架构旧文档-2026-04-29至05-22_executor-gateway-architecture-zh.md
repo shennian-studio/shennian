@@ -1,6 +1,8 @@
 ---
 title: 'ExecutorGateway 架构说明'
 date: 2026-04-29
+description: "HomeSense Studio 的 Workflow 不应该直接耦合某一个 CLI、某一个设备协议，或者某一个外部 Agent。"
+tags: ["Android", "后端服务", "AI", "Agent"]
 ---
 
 # ExecutorGateway 架构说明

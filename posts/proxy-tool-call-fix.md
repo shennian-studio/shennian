@@ -1,6 +1,8 @@
 ---
 title: 'DeepSeek Web Agent Proxy - 工具调用解析修复记录'
 date: 2026-06-26
+description: "OpenCode 通过 cc-switch → proxy → Qwen 后端发送工具调用请求时，模型输出了正确的工具调用文本（如 工具 Write\\nfilepath=\"...\"\\ncontent=\"...\"），但 OpenCode 报错："
+tags: ["Python", "后端服务", "AI", "Agent", "网络"]
 ---
 
 # DeepSeek Web Agent Proxy - 工具调用解析修复记录

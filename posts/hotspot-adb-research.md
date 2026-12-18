@@ -1,6 +1,8 @@
 ---
 title: 'ZTE UZ901 热点 + ADB 探索总结'
 date: 2026-07-02
+description: "二进制只能放 /tmp (RAM) 或 userdata (JFFS2, 244KB 空闲)"
+tags: ["Linux", "Android", "内核", "ARM", "网络"]
 ---
 
 # ZTE UZ901 热点 + ADB 探索总结

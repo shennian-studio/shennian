@@ -1,80 +1,70 @@
-import { dirname } from 'node:path'
-import { mkdir, readFile, writeFile } from 'node:fs/promises'
-import fg from 'fast-glob'
-import matter from 'gray-matter'
-import MarkdownIt from 'markdown-it'
+import { dirname, join } from 'node:path'
+import { mkdir, writeFile } from 'node:fs/promises'
 import type { FeedOptions, Item } from 'feed'
 import { Feed } from 'feed'
+import { createPostsLoader } from './data/posts'
+import type { Post } from './types'
 
-const DOMAIN = 'https://chentianxiong123.github.io'
+/** 站点域名。GitHub Pages 与 Cloudflare Pages 地址不同，构建时可用 SITE_URL 覆盖。 */
+const SITE_URL = (process.env.SITE_URL ?? 'https://shennian-studio.github.io/shennian/').replace(
+  /\/$/,
+  '',
+)
 
 const AUTHOR = {
   name: '深念',
-  email: 'rongchuancui@gmail.com',
-  link: DOMAIN,
+  link: `${SITE_URL}/`,
 } as const
 
 const FEED_OPTIONS: FeedOptions = {
   title: '深念',
-  description: "深念's Blog",
-  id: `${DOMAIN}/`,
-  link: `${DOMAIN}/`,
+  description: '记录后端服务、系统运维、容器化部署与 AI 工具链的工程实践。',
+  id: `${SITE_URL}/`,
+  link: `${SITE_URL}/`,
   copyright: 'MIT License',
   feedLinks: {
-    json: `${DOMAIN}/feed.json`,
-    atom: `${DOMAIN}/feed.atom`,
-    rss: `${DOMAIN}/feed.xml`,
+    xml: `${SITE_URL}/feed.xml`,
+    json: `${SITE_URL}/feed.json`,
+    atom: `${SITE_URL}/feed.atom`,
   },
   author: AUTHOR,
-  image: `${DOMAIN}/horse.svg`,
-  favicon: `${DOMAIN}/horse.svg`,
+  image: `${SITE_URL}/horse.svg`,
+  favicon: `${SITE_URL}/horse.svg`,
 }
 
-const md = MarkdownIt({
-  html: true,
-  breaks: true,
-  linkify: true,
-})
+/** 把文章的绝对站内路径拼成完整 URL。 */
+function absoluteUrl(url: string): string {
+  return `${SITE_URL}${url.replace(/^\//, '')}`
+}
 
-async function generateRSSItems(): Promise<Item[]> {
-  const files = await fg('posts/*.md')
-
-  const posts = await Promise.all(
-    files
-      .filter((file) => !file.includes('index'))
-      .map(async (file) => {
-        const raw = await readFile(file, 'utf-8')
-        const { data, content } = matter(raw)
-        const html = md.render(content).replaceAll('src="/', `src="${DOMAIN}/`)
-
-        return {
-          ...data,
-          date: new Date(data.date),
-          content: html,
-          author: [AUTHOR],
-          link: `${DOMAIN}/${file.replace('.md', '.html')}`,
-        } as Item
-      }),
-  )
-
-  return posts.sort((a, b) => +b.date! - +a.date!)
+async function buildItems(): Promise<Item[]> {
+  const posts = (await createPostsLoader().load()) as Post[]
+  return posts.map((post) => ({
+    title: post.title,
+    id: absoluteUrl(post.url),
+    link: absoluteUrl(post.url),
+    description: post.description,
+    content: post.description,
+    date: new Date(post.date),
+    author: [AUTHOR],
+    categories: post.tags.length ? post.tags : undefined,
+  }))
 }
 
 async function writeFeed(name: string, items: Item[]): Promise<void> {
   const feed = new Feed(FEED_OPTIONS)
-  items.forEach((item) => feed.addItem(item))
+  for (const item of items) feed.addItem(item)
 
-  const distDir = `./.vitepress/dist`
-  await mkdir(dirname(`${distDir}/${name}`), { recursive: true })
+  const distDir = './.vitepress/dist'
+  await mkdir(dirname(join(distDir, name)), { recursive: true })
 
   await Promise.all([
-    writeFile(`${distDir}/${name}.xml`, feed.rss2(), 'utf-8'),
-    writeFile(`${distDir}/${name}.atom`, feed.atom1(), 'utf-8'),
-    writeFile(`${distDir}/${name}.json`, feed.json1(), 'utf-8'),
+    writeFile(join(distDir, `${name}.xml`), feed.rss2(), 'utf-8'),
+    writeFile(join(distDir, `${name}.atom`), feed.atom1(), 'utf-8'),
+    writeFile(join(distDir, `${name}.json`), feed.json1(), 'utf-8'),
   ])
 }
 
 export async function buildBlogRSS(): Promise<void> {
-  const items = await generateRSSItems()
-  await writeFeed('feed', items)
+  await writeFeed('feed', await buildItems())
 }

@@ -1,6 +1,8 @@
 ---
 title: 'OpenCode SSD 写入优化方案'
 date: 2026-07-08
+description: "在不影响正常使用体验的前提下，最大限度减少 OpenCode 对 SSD 的写入量。"
+tags: ["数据库"]
 ---
 
 # OpenCode SSD 写入优化方案

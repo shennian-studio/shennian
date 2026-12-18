@@ -1,6 +1,8 @@
 ---
 title: 'ComfyUI + DirectML + FLUX.2 Klein 失败总结'
 date: 2026-07-07
+description: "2026-07-07"
+tags: ["Python"]
 ---
 
 # ComfyUI + DirectML + FLUX.2 Klein 失败总结

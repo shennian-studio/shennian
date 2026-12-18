@@ -1,6 +1,8 @@
 ---
 title: 'Java老兵转型TypeScript：为什么我写惯Java觉得TS项目跟屎一样难受'
 date: 2026-06-02
+description: "我写了五年 Java。Spring Boot + Maven + MyBatis + JUnit 一把梭，团队里 50 个微服务井水不犯河水。新人入职第一天就能上手，因为结构是被工具强制约束的。"
+tags: ["Python", "Java", "TypeScript", "Vue", "Android"]
 ---
 
 # Java老兵转型TypeScript：为什么我写惯Java觉得TS项目跟屎一样难受

@@ -1,6 +1,8 @@
 ---
 title: 'CC-Switch OpenCode 会话发现机制 — 代码级解析'
 date: 2026-08-13
+description: "CC-Switch 的 opencodeConfigDir 配置项无法控制 opencode 会话读取路径，设置后仍然看不到 opencode 会话。"
+tags: ["Linux", "数据库", "AI"]
 ---
 
 # CC-Switch OpenCode 会话发现机制 — 代码级解析

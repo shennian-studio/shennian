@@ -1,6 +1,8 @@
 ---
 title: 'ZTE B860AV1.1-T2 救砖记录'
 date: 2026-07-29
+description: "在 Debian chroot 环境中误删了 /system/lib/ 下的关键 .so 文件："
+tags: ["Linux", "Android", "内核", "ARM"]
 ---
 
 # ZTE B860AV1.1-T2 救砖记录

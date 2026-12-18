@@ -1,6 +1,8 @@
 ---
 title: 'Harness 工程宣言'
 date: 2026-06-12
+description: "是的，这个项目是 Harness。"
+tags: ["Python", "Docker", "数据库", "后端服务", "AI"]
 ---
 
 # Harness 工程宣言

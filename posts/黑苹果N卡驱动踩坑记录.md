@@ -1,6 +1,8 @@
 ---
 title: '黑苹果 P400 显卡驱动踩坑全记录'
 date: 2026-09-06
+description: "核心矛盾：NVIDIA WebDriver 官方最后支持到 macOS High Sierra 10.13，Sonoma 14 的 P400 只能靠 OCLP-Mod 的实验性 WebDriver 补丁，而补丁前验证有一堆槛。"
+tags: ["Python", "Linux", "内核", "可观测性", "踩坑"]
 ---
 
 # 黑苹果 P400 显卡驱动踩坑全记录

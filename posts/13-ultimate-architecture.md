@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 终极架构：从嵌入式到云'
 date: 2026-08-05
+description: "78 核总算力，月费 100 元电费，云服务器同等配置约 20000 元/月。"
+tags: ["Java", "ARM", "Docker", "Kubernetes", "数据库"]
 ---
 
 # MyBilibili 终极架构：从嵌入式到云

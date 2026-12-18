@@ -1,6 +1,8 @@
 ---
 title: 'mybilibili-go 执行计划'
 date: 2026-08-14
+description: "逐文件对比 Java 全部 62 个 Controller，Go 版已覆盖所有路由前缀，仅缺："
+tags: ["Go", "Linux", "Android", "Docker", "数据库"]
 ---
 
 # mybilibili-go 执行计划

@@ -1,6 +1,8 @@
 ---
 title: 'QQ 机器人项目方案书'
 date: 2026-07-10
+description: "搭建一个能模仿廖建军说话风格的 QQ 群聊 AI 机器人，部署在 ARM64 机顶盒上，使用小号 QQ 接入。"
+tags: ["Python", "Linux", "ARM", "数据库", "后端服务"]
 ---
 
 # QQ 机器人项目方案书

@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense L2 混合检索（v2）测试数据报告'
 date: 2026-09-02
+description: "声明：此测试有水分。 测试短语大多直接写入了意图卡片的 intents，靠 fingerprint 精确命中（等于\"背答案\"），不代表真实泛化能力。"
+tags: ["AI", "性能"]
 ---
 
 # HomeSense L2 混合检索（v2）测试数据报告

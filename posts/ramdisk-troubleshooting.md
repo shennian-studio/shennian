@@ -1,6 +1,8 @@
 ---
 title: 'R: RAM Disk 折腾记录'
 date: 2026-07-12
+description: "开机后 R: 盘符存在但为 RAW，启动脚本 mkdir 静默失败。"
+tags: ["后端服务"]
 ---
 
 # R: RAM Disk 折腾记录

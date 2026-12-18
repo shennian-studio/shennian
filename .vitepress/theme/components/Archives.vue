@@ -1,65 +1,102 @@
 <template>
-  <div class="main">
-    <div v-for="(yearList, idx) in yearGroups" :key="idx" class="year-item">
-      <div class="year">
-        {{ yearList[0].frontMatter.date.split('-')[0] }}
-      </div>
-      <a
-        v-for="article in yearList"
-        :key="article.regularPath"
-        :href="withBase(article.regularPath)"
-        class="article"
-      >
-        <div class="title">
-          <div class="title-o"></div>
-          {{ article.frontMatter.title }}
-        </div>
-        <div class="date">{{ article.frontMatter.date.slice(5) }}</div>
-      </a>
-    </div>
+  <div class="archives">
+    <section v-for="group in yearGroups" :key="group.year" class="year-group">
+      <h2 class="year-title">{{ group.year }}</h2>
+
+      <ul class="archive-list">
+        <li v-for="post in group.posts" :key="post.url" class="archive-item">
+          <a class="archive-link" :href="withBase(post.url)">
+            <time class="archive-date" :datetime="post.date">{{ post.date.slice(5) }}</time>
+            <span class="archive-title">{{ post.title }}</span>
+          </a>
+        </li>
+      </ul>
+    </section>
   </div>
 </template>
 
 <script lang="ts" setup>
 import { computed } from 'vue'
-import { useData, withBase } from 'vitepress'
-import { useYearSort } from '../utils'
+import { withBase } from 'vitepress'
+import { posts } from '../usePosts'
+import type { Post } from '../types'
 
-const { theme } = useData()
-const yearGroups = computed(() => useYearSort(theme.value.posts))
+interface YearGroup {
+  year: string
+  posts: Post[]
+}
+
+const allPosts = posts as Post[]
+
+const yearGroups = computed<YearGroup[]>(() => {
+  const groups = new Map<string, Post[]>()
+  for (const post of allPosts) {
+    const year = post.date.slice(0, 4) || '未知'
+    const bucket = groups.get(year)
+    if (bucket) bucket.push(post)
+    else groups.set(year, [post])
+  }
+  return [...groups.entries()]
+    .map(([year, list]) => ({ year, posts: list }))
+    .sort((a, b) => (a.year < b.year ? 1 : -1))
+})
 </script>
 
 <style scoped>
-.main {
+.archives {
+  max-width: 760px;
   margin: 0 auto;
-  padding: 0.5rem 1.5rem 4rem;
-  max-width: 48rem;
-}
-.year-item {
-  border-bottom: 1px dashed #c7c7c7;
-}
-.year-item:last-child {
-  border: none;
-}
-.year {
-  padding: 16px 0 8px 0;
-  font-size: 1.2rem;
-  font-weight: 600;
+  padding: 0 24px 64px;
 }
 
-.article {
+.year-group {
+  margin-bottom: 36px;
+}
+
+.year-title {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--vp-c-divider);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--vp-c-text-1);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.archive-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.archive-item + .archive-item {
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.archive-link {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin: 10px 10px;
-  color: var(--vp-c-text-2);
-  transition: border 0.3s ease, color 0.3s ease;
-}
-.article:hover {
+  align-items: baseline;
+  gap: 16px;
+  padding: 10px 4px;
   text-decoration: none;
-  color: var(--vp-c-brand);
+  transition: color 0.2s;
 }
-.date {
-  font-family: Georgia, sans-serif;
+
+.archive-link:hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: none;
+}
+
+.archive-date {
+  flex-shrink: 0;
+  width: 56px;
+  font-size: 0.8125rem;
+  color: var(--vp-c-text-3);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.archive-title {
+  font-size: 0.9375rem;
+  color: var(--vp-c-text-1);
 }
 </style>

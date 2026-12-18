@@ -1,6 +1,8 @@
 ---
 title: 'OpenCode 用量同步与聚合机制分析'
 date: 2026-08-01
+description: "OpenCode 用量同步与聚合机制分析"
+tags: ["Python", "TypeScript", "Linux", "数据库", "后端服务"]
 ---
 
 # OpenCode 用量同步与聚合机制分析

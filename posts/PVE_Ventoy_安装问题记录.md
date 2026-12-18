@@ -1,6 +1,8 @@
 ---
 title: 'PVE 通过 Ventoy 安装失败问题记录'
 date: 2026-09-02
+description: "在 FNOS 系统上使用 Ventoy 尝试从 ISO 启动安装 Proxmox VE (PVE) 时，安装失败或无法启动。"
+tags: ["Linux", "内核", "Kubernetes", "后端服务", "部署"]
 ---
 
 # PVE 通过 Ventoy 安装失败问题记录

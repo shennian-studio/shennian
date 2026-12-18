@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense v5 — 云大脑开发任务书（B 线）'
 date: 2026-09-01
+description: "把 v5/backend 从\"能编译的源码\"变成一台真正跑起来的云端服务：gateway 起服务、开 WebSocket 面、能把家庭大脑（agent）的推理连上 MCP 执行端。这是\"云端沙箱大脑\"的第一个可运行版本。"
+tags: ["Go", "内核", "AI", "Agent", "网络"]
 ---
 
 # HomeSense v5 — 云大脑开发任务书（B 线）

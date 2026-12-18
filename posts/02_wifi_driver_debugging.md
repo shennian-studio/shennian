@@ -1,6 +1,8 @@
 ---
 title: 'WiFi 驱动调试与连接'
 date: 2026-07-25
+description: "加载后 dmesg 输出："
+tags: ["Linux", "内核", "踩坑"]
 ---
 
 # WiFi 驱动调试与连接

@@ -1,6 +1,8 @@
 ---
 title: 'KVM/QEMU 虚拟机翻车全记录'
 date: 2026-07-20
+description: "AMD APU 的 IOMMU 分组极其不合理，几乎所有重要设备都捆在一起："
+tags: ["Linux", "内核", "踩坑"]
 ---
 
 # KVM/QEMU 虚拟机翻车全记录

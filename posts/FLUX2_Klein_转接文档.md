@@ -1,6 +1,8 @@
 ---
 title: 'FLUX.2 Klein 转接文档'
 date: 2026-07-09
+description: "主流程改为 Codex Skill + sd-cli 原子 stage。"
+tags: ["Python", "AI", "Agent"]
 ---
 
 # FLUX.2 Klein 转接文档

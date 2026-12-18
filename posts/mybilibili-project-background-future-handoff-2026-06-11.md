@@ -1,6 +1,8 @@
 ---
 title: 'mybilibili-cloud 项目背景与未来方向交接'
 date: 2026-06-11
+description: "mybilibili-cloud 是一个仿 B 站的视频平台学习项目，目标不是只做一个静态页面，而是把“用户端、移动端、后台管理、投稿审核、播放、弹幕、评论、搜索推荐、直播、AI、对象存储、消息队列、微服务治理”等能力尽量串成一个能实际运行和演示的完整系统。"
+tags: ["Java", "Docker", "Kubernetes", "数据库", "Redis"]
 ---
 
 # mybilibili-cloud 项目背景与未来方向交接

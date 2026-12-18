@@ -1,6 +1,8 @@
 ---
 title: 'PVE VM 关机超时问题记录'
 date: 2026-09-03
+description: "在 Proxmox VE (PVE) 上对 VM 执行 qm shutdown 或 qm reboot 时，长时间等待后报错："
+tags: ["Linux", "Agent"]
 ---
 
 # PVE VM 关机超时问题记录

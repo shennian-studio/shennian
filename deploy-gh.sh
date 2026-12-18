@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
 # 深念博客一键部署到 GitHub Pages
 # 与 deploy-cf.sh (Cloudflare Pages) 区分：
-#   deploy-cf.sh      →  Cloudflare Pages (shennian.pages.dev)  base=/
-#   deploy-gh.sh    →  GitHub Pages (chentianxiong123.github.io/shennian/)  base=/shennian/
+#   deploy-cf.sh  →  Cloudflare Pages (shennian.pages.dev)  base=/
+#   deploy-gh.sh  →  GitHub Pages (shennian-studio.github.io/shennian/)  base=/shennian/
 # 用法: ./deploy-gh.sh
 #
 # 前置要求:
@@ -11,11 +11,12 @@
 set -e
 cd "$(dirname "$0")"
 
-REPO="chentianxiong123/shennian"
+REPO="shennian-studio/shennian"
 BASE_PATH="/shennian"
+SITE_URL="https://shennian-studio.github.io/shennian/"
 
 echo "🔨 构建中 (base=${BASE_PATH}/)..."
-VITEPRESS_BASE="${BASE_PATH}/" npx vitepress build
+VITEPRESS_BASE="${BASE_PATH}/" SITE_URL="${SITE_URL}" pnpm run build
 
 echo "🚀 推送到 GitHub Pages (gh-pages 分支)..."
 TMP_DIR=$(mktemp -d)
@@ -29,4 +30,4 @@ git commit -qm "Deploy $(date +'%Y-%m-%d %H:%M')"
 git push -q -f "https://github.com/${REPO}.git" gh-pages
 cd / && rm -rf "$TMP_DIR"
 
-echo "✅ 完成: https://${REPO%%/*}.github.io${BASE_PATH}/"
+echo "✅ 完成: ${SITE_URL}"

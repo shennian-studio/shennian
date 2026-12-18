@@ -1,6 +1,8 @@
 ---
 title: '{项目名} · 当前状态'
 date: 2026-05-25
+description: "项目根目录有 docs/STATUS.md，这是多 agent 共享的当前状态文件。"
+tags: ["Agent"]
 ---
 
 ## 当前会话状态（每次会话结束前必须更新）

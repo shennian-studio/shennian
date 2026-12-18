@@ -1,6 +1,8 @@
 ---
 title: 'fnOS + k3s 第二发：containerd 生成 resolv.conf 权限 700 导致全站 Go 服务 DNS 崩溃'
 date: 2026-09-01
+description: "上一篇记录了 fnOS 已知内核 Bug——/vol1 目录权限被系统内核锁死为 000，导致 k3s 节点 NotReady、14 个服务全部 Pending。官方确认是内核层面的 umount 冲突问题，给出的\"修复方案\"是手动 chmod + 开机自检脚本。"
+tags: ["Linux", "内核", "Docker", "Kubernetes", "数据库"]
 ---
 
 # fnOS + k3s 第二发：containerd 生成 resolv.conf 权限 700 导致全站 Go 服务 DNS 崩溃

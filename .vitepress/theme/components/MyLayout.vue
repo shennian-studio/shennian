@@ -1,74 +1,41 @@
 <template>
   <Layout>
+    <!-- 文章页：标题与元信息 -->
     <template #doc-before>
-      <Title />
-      <Category />
+      <ArticleHeader />
     </template>
+
+    <!-- 文章页底部：上下篇 + 评论 -->
     <template #doc-after>
-      <div>
-        <button @click="goBack">cd ..</button>
-      </div>
+      <ArticleNav />
       <Comments />
     </template>
+
+    <!-- 首页 hero（只在真正的首页显示，博客列表页不显示） -->
     <template #home-hero-before>
-      <HomeHero />
+      <HomeHero v-if="isHome" />
     </template>
+
+    <!-- 首页：最近文章；博客列表页：完整列表 + 分页 -->
     <template #home-features-after>
-      <Page />
-    </template>
-    <template v-if="isNotesPage" #page-top>
-      <NotesLayout />
+      <PostList v-if="isHome" :limit="6" :show-filters="false" :show-pagination="false" />
+      <PostList v-else />
     </template>
   </Layout>
-  <CopyWright />
 </template>
 
 <script lang="ts" setup>
 import { computed } from 'vue'
 import { useData } from 'vitepress'
 import DefaultTheme from 'vitepress/theme'
-import HomeHero from './HomeHero.vue'
-import CopyWright from './CopyWright.vue'
+import ArticleHeader from './ArticleHeader.vue'
+import ArticleNav from './ArticleNav.vue'
 import Comments from './Comments.vue'
-import Page from './Page.vue'
-import Category from './Category.vue'
-import Title from './Title.vue'
-import NotesLayout from './NotesLayout.vue'
+import HomeHero from './HomeHero.vue'
+import PostList from './PostList.vue'
 
 const { Layout } = DefaultTheme
 const { page } = useData()
 
-const isNotesPage = computed(() => page.value.relativePath.startsWith('notes/'))
-
-function goBack(): void {
-  history.back()
-}
+const isHome = computed(() => page.value.relativePath === 'index.md')
 </script>
-
-<style scoped>
-button {
-  display: inline-block;
-  position: relative;
-  color: var(--vp-c-color-d);
-  cursor: pointer;
-  font-size: 1.2em;
-  font-weight: bold;
-}
-
-button::after {
-  content: "";
-  position: absolute;
-  width: 100%;
-  transform: scaleX(0);
-  height: 2px;
-  bottom: 0;
-  left: 0;
-  background-color: var(--vp-c-color-d);
-  transform-origin: bottom right;
-  transition: transform 0.25s ease-out;
-}
-button:hover::after {
-  transform: scaleX(1);
-  transform-origin: bottom left;
-}
-</style>

@@ -1,6 +1,8 @@
 ---
 title: '系统内存与 Swap 优化记录'
 date: 2026-07-29
+description: "日期：2026年7月29日"
+tags: ["Linux", "内核", "Docker", "网络", "性能"]
 ---
 
 # 系统内存与 Swap 优化记录

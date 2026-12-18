@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Moonlight 先砍登录 改动说明'
 date: 2026-06-27
+description: "HomeSense Moonlight 先砍登录 改动说明"
+tags: ["后端服务", "前端"]
 ---
 
 ## 已按「先砍登录再说」做的改动

@@ -1,35 +1,27 @@
 {
   "name": "shennian",
   "version": "1.0.0",
-  "main": "index.js",
-  "author": "clark-cui <cuirongchuan@163.com>",
-  "license": "MIT",
+  "private": true,
   "type": "module",
-  "devDependencies": {
-    "@shikijs/vitepress-twoslash": "^3.23.0",
-    "@types/markdown-it": "^14.1.2",
-    "@types/node": "^25.9.4",
-    "dayjs": "^1.11.21",
-    "fast-glob": "^3.3.3",
-    "feed": "^4.2.2",
-    "gray-matter": "^4.0.3",
-    "markdown-it": "^14.2.0",
-    "markdown-it-mathjax3": "^4.3.2",
-    "mermaid": "^11.15.0",
-    "shiki": "^3.23.0",
-    "typescript": "^5.9.3",
-    "vitepress": "^1.6.4",
-    "vue": "^3.5.38"
-  },
+  "license": "MIT",
+  "packageManager": "pnpm@12.29.0",
   "engines": {
     "node": ">=24.14.0"
   },
   "scripts": {
     "dev": "vitepress dev",
     "build": "vitepress build",
-    "serve": "vitepress serve"
+    "serve": "vitepress preview",
+    "preview": "vitepress preview",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "check": "pnpm run typecheck && pnpm run build"
   },
-  "dependencies": {
-    "gitalk": "^1.8.0"
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "feed": "^4.2.2",
+    "typescript": "^5.9.3",
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.38",
+    "vue-tsc": "3.4.2"
   }
 }

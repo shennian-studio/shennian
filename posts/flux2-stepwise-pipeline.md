@@ -1,6 +1,8 @@
 ---
 title: 'FLUX.2 Klein 9B 分步管线方案'
 date: 2026-07-07
+description: "一次只加载一个模型，中间结果存内存，最后才写磁盘。"
+tags: ["Linux", "AI", "性能"]
 ---
 
 # FLUX.2 Klein 9B 分步管线方案

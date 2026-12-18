@@ -1,6 +1,8 @@
 ---
 title: 'mybilibili 微服务基础设施恢复报告'
 date: 2026-06-26
+description: "2026-06-26"
+tags: ["Docker", "数据库", "Redis", "消息队列", "后端服务"]
 ---
 
 # mybilibili 微服务基础设施恢复报告

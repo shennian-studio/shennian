@@ -1,6 +1,8 @@
 ---
 title: 'A 卡在 Windows Docker 下做 FFmpeg GPU 转码为什么这么难？'
 date: 2026-06-08
+description: "我最近在做一个类 B 站的视频系统，后端服务里有一条视频处理流水线："
+tags: ["Linux", "Docker", "数据库", "Redis", "消息队列"]
 ---
 
 # A 卡在 Windows Docker 下做 FFmpeg GPU 转码为什么这么难？

@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense v3 交接文档'
 date: 2026-08-29
+description: "HomeSense = 云边协同的智能家居 AI 管家 SaaS。"
+tags: ["Python", "React", "Android", "内核", "数据库"]
 ---
 
 # HomeSense v3 交接文档

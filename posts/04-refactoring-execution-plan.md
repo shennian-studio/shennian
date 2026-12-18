@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 重构执行计划'
 date: 2026-08-05
+description: "从 Spring Cloud Alibaba 微服务重构为云原生标准架构："
+tags: ["Go", "Java", "Linux", "Android", "ARM"]
 ---
 
 # MyBilibili 重构执行计划

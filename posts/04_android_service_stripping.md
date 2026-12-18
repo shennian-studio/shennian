@@ -1,6 +1,8 @@
 ---
 title: 'Android 服务裁剪与内存优化'
 date: 2026-07-25
+description: "将盒子从 Android 系统变为纯 Linux 服务器，释放被 Java 框架占用的内存。"
+tags: ["Linux", "Android", "内核", "后端服务", "性能"]
 ---
 
 # Android 服务裁剪与内存优化

@@ -1,6 +1,8 @@
 ---
 title: 'NewAPI Go Binary 性能测试汇总'
 date: 2026-06-30
+description: "测试环境: hi3798mv100 | 4×Cortex A53 @1.5GHz | 723MB RAM | Ubuntu 20.04"
+tags: ["Go", "Linux", "内核", "ARM", "数据库"]
 ---
 
 # NewAPI Go Binary 性能测试汇总

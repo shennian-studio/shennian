@@ -1,6 +1,8 @@
 ---
 title: '魅族 M5 Note 深度清理 + 救砖记录'
 date: 2026-06-30
+description: "一次性 pm uninstall -k --user 0 删除了 80+ 个 MIUI 系统包，包括 com.miui.daemon、com.miui.securitycenter、com.miui.powerkeeper、com.miui.sysopt 等核心组件。"
+tags: ["Linux", "Android", "内核", "ARM", "踩坑"]
 ---
 
 # 魅族 M5 Note 深度清理 + 救砖记录

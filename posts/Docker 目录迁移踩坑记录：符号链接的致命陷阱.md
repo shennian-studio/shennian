@@ -1,6 +1,8 @@
 ---
 title: 'Docker 目录迁移踩坑记录：符号链接的致命陷阱'
 date: 2026-06-26
+description: "想把 Docker Desktop 从 C 盘迁移到 D:\\devtools\\Docker，统一管理所有开发工具。目标结构："
+tags: ["Docker", "数据库", "踩坑"]
 ---
 
 # Docker 目录迁移踩坑记录：符号链接的致命陷阱

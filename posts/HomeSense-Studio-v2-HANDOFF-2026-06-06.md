@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense-Studio v2 交接文档 — 2026-06-06'
 date: 2026-06-06
+description: "当前开发服务已重启过："
+tags: ["Python", "TypeScript", "Vue", "Linux", "Android"]
 ---
 
 # HomeSense-Studio v2 交接文档 — 2026-06-06

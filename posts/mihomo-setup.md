@@ -1,6 +1,8 @@
 ---
 title: 'Mihomo 代理服务 - 机顶盒 (192.168.31.82)'
 date: 2026-07-21
+description: "WiFi / 有线网络设置代理为 192.168.31.82:7890 (HTTP/SOCKS5 混合端口)。"
+tags: ["Linux", "ARM", "Docker", "数据库", "后端服务"]
 ---
 
 # Mihomo 代理服务 - 机顶盒 (192.168.31.82)

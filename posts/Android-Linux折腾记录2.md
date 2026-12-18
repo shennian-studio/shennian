@@ -1,6 +1,8 @@
 ---
 title: 'One API Android APK 方案完整文档'
 date: 2026-06-29
+description: "Android 原生二进制（通过 ProcessBuilder 启动）的 DNS 问题："
+tags: ["Go", "Python", "Java", "React", "Linux"]
 ---
 
 # One API Android APK 方案完整文档

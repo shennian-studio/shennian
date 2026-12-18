@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Studio · 架构理解报告'
 date: 2026-04-29
+description: "三个支柱叠加才是完整："
+tags: ["Python", "TypeScript", "Android", "内核", "数据库"]
 ---
 
 # HomeSense Studio · 架构理解报告

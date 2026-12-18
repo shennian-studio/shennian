@@ -1,6 +1,8 @@
 ---
 title: '微服务抽取路线图：从胖单体到 ARM 集群'
 date: 2026-08-16
+description: "一个二进制 core 装 21 域：core/video/search/social/live/admin/ai/analytics/moderation/meeting/profile/studio/subtitle/support。进程内广播器（danmaku/notific…"
+tags: ["Java", "ARM", "Docker", "数据库", "Redis"]
 ---
 
 # 微服务抽取路线图：从胖单体到 ARM 集群

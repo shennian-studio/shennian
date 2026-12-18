@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 技术选型最终决定'
 date: 2026-08-05
+description: "部署： 老电脑单节点即可；需要高可用时 3 节点"
+tags: ["Java", "Kubernetes", "数据库", "Redis", "消息队列"]
 ---
 
 # MyBilibili 技术选型最终决定

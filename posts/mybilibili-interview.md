@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 面试话术'
 date: 2026-08-05
+description: "MyBilibili 面试话术"
+tags: ["数据库", "Redis", "部署"]
 ---
 
 # MyBilibili 面试话术

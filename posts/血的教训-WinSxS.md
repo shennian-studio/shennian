@@ -1,6 +1,8 @@
 ---
 title: 'WinSxS 是系统组件库，绝对不能删'
 date: 2026-07-18
+description: "WinSxS (Windows Side-by-Side) 是 Windows 的系统组件存储库。"
+tags: ["内核", "前端"]
 ---
 
 # WinSxS 是系统组件库，绝对不能删

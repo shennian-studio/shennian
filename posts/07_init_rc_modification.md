@@ -1,6 +1,8 @@
 ---
 title: 'Init.rc 改造与 Ramdisk 解包'
 date: 2026-07-25
+description: "修改 init.rc，删除 Android 服务，添加纯 Linux 启动钩子。"
+tags: ["Python", "Linux", "Android", "内核", "踩坑"]
 ---
 
 # Init.rc 改造与 Ramdisk 解包

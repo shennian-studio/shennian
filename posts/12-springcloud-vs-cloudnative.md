@@ -1,6 +1,8 @@
 ---
 title: 'Spring Cloud vs 云原生：两种架构对比'
 date: 2026-08-05
+description: "你当前 Spring Cloud 的架构放在云服务器上完全没问题，问题在于你要跑盒子："
+tags: ["Java", "Kubernetes", "Redis", "消息队列", "gRPC"]
 ---
 
 # Spring Cloud vs 云原生：两种架构对比

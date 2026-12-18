@@ -1,6 +1,8 @@
 ---
 title: 'KDE代理配置踩坑记录 - 原来要写kioslaverc'
 date: 2026-07-23
+description: "给proxy.sh脚本添加KDE系统代理支持，结果折腾了半天都不生效。"
+tags: ["Linux", "网络", "踩坑"]
 ---
 
 # KDE代理配置踩坑记录 - 原来要写kioslaverc

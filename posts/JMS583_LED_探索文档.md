@@ -1,6 +1,8 @@
 ---
 title: 'JMS583 USB-NVMe 桥接芯片 LED 控制探索文档'
 date: 2026-07-29
+description: "本文档记录了对 ITGZ 品牌 JMS583 USB-NVMe 硬盘盒固件的分析过程，目标是实现："
+tags: ["网络"]
 ---
 
 # JMS583 USB-NVMe 桥接芯片 LED 控制探索文档

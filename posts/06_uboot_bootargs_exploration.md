@@ -1,6 +1,8 @@
 ---
 title: 'U-Boot 启动参数探索'
 date: 2026-07-25
+description: "通过 printenv 查看："
+tags: ["Linux", "内核", "ARM", "踩坑"]
 ---
 
 # U-Boot 启动参数探索

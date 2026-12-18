@@ -1,6 +1,8 @@
 ---
 title: '华为手机 Termux 开机自启动 sshd 记录'
 date: 2026-08-01
+description: "chmod 755，目录 /.termux/boot/ 不存在需先 mkdir -p"
+tags: ["Java", "Linux", "Android", "ARM", "网络"]
 ---
 
 # 华为手机 Termux 开机自启动 sshd 记录

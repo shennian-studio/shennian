@@ -19,7 +19,8 @@
   },
   "include": [
     ".vitepress/**/*.ts",
-    ".vitepress/**/*.vue"
+    ".vitepress/**/*.vue",
+    "tags/**/*.ts"
   ],
   "exclude": [
     "node_modules",

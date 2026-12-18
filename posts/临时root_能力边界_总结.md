@@ -1,6 +1,8 @@
 ---
 title: '临时 root (Temproot) 能力边界分析'
 date: 2026-08-12
+description: "临时 root 指通过内核漏洞（如 CVE-2019-2215）在不解锁 bootloader、不刷机、不修改系统分区的情况下，在当前运行会话中获得 root 权限。重启后恢复原状，不留持久痕迹。"
+tags: ["Linux", "Android", "内核", "数据库"]
 ---
 
 # 临时 root (Temproot) 能力边界分析

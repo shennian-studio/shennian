@@ -1,6 +1,8 @@
 ---
 title: 'FreeBSD 15.1 驱动 + GNOME 桌面折腾全记录'
 date: 2026-09-07
+description: "FreeBSD 的 rc.conf 里正确变量名是 defaultrouter，不是 defrouter！"
+tags: ["Linux", "内核", "数据库", "网络", "性能"]
 ---
 
 # FreeBSD 15.1 驱动 + GNOME 桌面折腾全记录

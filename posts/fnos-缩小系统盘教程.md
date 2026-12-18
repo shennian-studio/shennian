@@ -1,6 +1,8 @@
 ---
 title: 'FnOS 缩小系统盘教程'
 date: 2026-08-24
+description: "Win11 和 FnOS 共用 IP 192.168.31.225，必须用 HostKeyAlias 区分主机密钥，避免 knownhosts 冲突。"
+tags: ["Linux", "内核", "部署", "网络", "踩坑"]
 ---
 
 # FnOS 缩小系统盘教程

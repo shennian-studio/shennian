@@ -1,6 +1,8 @@
 ---
 title: 'CC-Switch 会话日志聚合与同步机制'
 date: 2026-08-10
+description: "CC-Switch 内置三种级别的会话日志/使用数据同步机制，用于统一追踪各 AI 编码助手的 token 消耗和费用。"
+tags: ["TypeScript", "React", "数据库", "后端服务", "AI"]
 ---
 
 # CC-Switch 会话日志聚合与同步机制

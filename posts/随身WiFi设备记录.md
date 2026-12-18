@@ -1,6 +1,8 @@
 ---
 title: 'ZTE 4G LTE 随身 WiFi 探索记录'
 date: 2026-06-30
+description: "这是一台 ZTE 4G LTE WiFi 热点棒（随身 WiFi / MIFI），不是 Android 设备。拆开就是一个小 U 盘大小的 4G 上网卡 + WiFi 热点。"
+tags: ["Linux", "Android", "内核", "ARM", "网络"]
 ---
 
 # ZTE 4G LTE 随身 WiFi 探索记录

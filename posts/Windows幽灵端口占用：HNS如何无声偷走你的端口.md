@@ -1,6 +1,8 @@
 ---
 title: 'Windows 幽灵端口占用：HNS 如何无声地偷走你的端口'
 date: 2026-06-27
+description: "事情发生在调试一个本地 Python 代理服务（deepseek-web-agent）时。用 uvicorn 启动 FastAPI 服务，绑定 127.0.0.1:48391，结果报错："
+tags: ["Python", "Linux", "内核", "AI", "Agent"]
 ---
 
 # Windows 幽灵端口占用：HNS 如何无声地偷走你的端口

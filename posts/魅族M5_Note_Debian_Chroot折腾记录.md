@@ -1,6 +1,8 @@
 ---
 title: '魅族 M5 Note Debian Chroot 折腾记录'
 date: 2026-08-04
+description: "PC 从 GitHub raw 下载 Anlinux 的 Debian ARM64 rootfs (78MB), 速度只有 50-100KB/s,"
+tags: ["Linux", "Android", "内核", "ARM", "后端服务"]
 ---
 
 # 魅族 M5 Note Debian Chroot 折腾记录

@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Moonlight 转接文档（2026-06-27）'
 date: 2026-06-27
+description: "结论（体积）：本地 14.3MB vs 官方 36.8MB 不等于编译失败；target（MSVC vs GNU）+ release 链接/strip 策略不同。交接文档验收是 >10MB 且非 285KB mock——当前 streamer 达标。"
+tags: ["Agent", "网络", "踩坑"]
 ---
 
 # HomeSense Moonlight 转接文档（2026-06-27）

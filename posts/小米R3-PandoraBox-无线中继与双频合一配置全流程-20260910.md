@@ -1,6 +1,8 @@
 ---
 title: '小米路由器 R3 (PandoraBox) 无线中继 + 双频合一 配置全流程'
 date: 2026-09-10
+description: "基本网络信息（恢复出厂后默认）："
+tags: ["Linux", "内核", "gRPC", "部署", "网络"]
 ---
 
 # 小米路由器 R3 (PandoraBox) 无线中继 + 双频合一 配置全流程

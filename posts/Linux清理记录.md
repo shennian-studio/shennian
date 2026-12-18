@@ -1,6 +1,8 @@
 ---
 title: 'Linux 清理记录 — 血的教训'
 date: 2026-07-18
+description: "刚接触 Linux，以为删软件就像 Windows 一样，点卸载就完事了。"
+tags: ["Linux", "内核", "网络"]
 ---
 
 # Linux 清理记录 — 血的教训

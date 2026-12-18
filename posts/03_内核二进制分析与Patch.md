@@ -1,6 +1,8 @@
 ---
 title: '阶段三：内核二进制分析与 Patch'
 date: 2026-07-26
+description: "ARM64 使用 ADRP+ADD 指令对来加载字符串地址："
+tags: ["Python", "Linux", "内核", "ARM"]
 ---
 
 # 阶段三：内核二进制分析与 Patch

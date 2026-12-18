@@ -1,6 +1,8 @@
 ---
 title: 'Docker Desktop 打不开容器了？Windows 上 `\\.\pipe\dockerDesktopEngine` ENOENT 的完整排查与修复'
 date: 2026-06-07
+description: "今天下午我在本机跑 new-api（Docker 容器，端口 3000），突然 docker compose 报了一个看起来很吓人的错："
+tags: ["Python", "Linux", "Docker", "后端服务", "前端"]
 ---
 
 # Docker Desktop 打不开容器了？Windows 上 `\\.\pipe\dockerDesktopEngine` ENOENT 的完整排查与修复

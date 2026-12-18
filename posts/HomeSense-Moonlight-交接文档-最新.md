@@ -1,6 +1,8 @@
 ---
 title: 'HomeSense Moonlight 交接文档（最新）'
 date: 2026-06-27
+description: "已执行且与旧稿不一致的事实（以仓库为准）："
+tags: ["Python", "TypeScript", "Linux", "后端服务", "前端"]
 ---
 
 # HomeSense Moonlight 交接文档（最新）

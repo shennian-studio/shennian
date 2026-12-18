@@ -1,6 +1,8 @@
 ---
 title: 'ZTE B860AV1.1-T2 硬件与分区分析'
 date: 2026-07-25
+description: "INI 格式，存储 safemode 监控数据："
+tags: ["Android", "内核", "ARM", "可观测性"]
 ---
 
 # ZTE B860AV1.1-T2 硬件与分区分析

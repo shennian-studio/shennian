@@ -1,6 +1,8 @@
 ---
 title: 'MyBilibili 企业级部署方案'
 date: 2026-08-05
+description: "在无云服务器、只有本地 12 台设备的环境下，构建一个接近企业级的部署体系，同时保持方案可迁移到真实云环境。"
+tags: ["Linux", "Android", "ARM", "Docker", "Kubernetes"]
 ---
 
 # MyBilibili 企业级部署方案

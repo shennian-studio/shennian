@@ -1,6 +1,8 @@
 ---
 title: '阶段五：OTA 分析与签名'
 date: 2026-07-26
+description: "Android OTA 使用 JAR 签名格式："
+tags: ["Linux", "Android", "内核", "ARM"]
 ---
 
 # 阶段五：OTA 分析与签名

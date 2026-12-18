@@ -1,6 +1,8 @@
 ---
 title: 'Java GraalVM Native Image vs JRE 对比'
 date: 2026-08-04
+description: "结论： 硬盘体积相当（Native 反而小 90MB）。真正差距在 运行时内存（2.4GB → 240MB）和 启动速度（半分钟 → 瞬间）。"
+tags: ["Java", "Redis", "后端服务", "AI"]
 ---
 
 # Java GraalVM Native Image vs JRE 对比

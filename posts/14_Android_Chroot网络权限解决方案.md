@@ -1,6 +1,8 @@
 ---
 title: 'Android Chroot 网络权限问题完全解决指南'
 date: 2026-07-29
+description: "在 Android 设备上 chroot 进入 Linux 发行版（如 Debian/Ubuntu）后，网络相关程序（apt-get、ping、curl 等）报错："
+tags: ["Linux", "Android", "内核", "网络"]
 ---
 
 # Android Chroot 网络权限问题完全解决指南
