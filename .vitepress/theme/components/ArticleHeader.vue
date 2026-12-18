@@ -2,7 +2,7 @@
   <header class="article-header">
     <h1 class="article-title">{{ title }}</h1>
 
-    <div class="article-meta">
+    <div v-if="date || readingTime > 0 || tags.length" class="article-meta">
       <time class="meta-item" :datetime="date">
         <svg class="meta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <rect x="3" y="4" width="18" height="18" rx="2" />
