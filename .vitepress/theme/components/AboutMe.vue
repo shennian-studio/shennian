@@ -115,6 +115,8 @@ const stack = [
 }
 
 .about-avatar {
+  display: block;
+  margin: 0 auto;
   width: 104px;
   height: 104px;
   border-radius: 50%;
